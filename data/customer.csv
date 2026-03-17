@@ -1,0 +1,2042 @@
+ID,FNAME,LNAME,EMAIL,PHONE,ADDRESS1,ADDRESS2,CITY,STATE,ZIP,COUNTRY
+11,Tom,Owen,,,9900 Mossy Rock CT,,Huntersville,NC,28078-8286,US
+12,Edward,Tolley,,,4715 Hwy 69 North,,Paris,TN,38242,US
+13,Paul,Tanton,,,"Leprecon, Inc.",18255 North 21st Place,Phoenix,AZ,85022-1455,US
+14,Jane,Thompson,,,3859 N. Humboldt Blvd\r\nApt 10,,Milwaukee,WI,53212,US
+15,Greg,Armstrong,,,2965 Voelkel,,Pittsburgh,PA,15216-2036,US
+16,Court,Skinner,,,310 Donohoe Street,,East Palo Alto,CA,94303-1813,US
+19,Jeff,Harris,,+8 8258 9162,5 Middle Avenue,,Paralowie,South Australia,5108,Australia
+20,Andrew,Keil,,447771776950,Fujitsu Services (6th Floor),Lovelace Road,Bracknell,Berkshire,RG18 3AZ,United Kingdom
+21,Dragica,Zadravec,,385915889001,Drage Ivanisevica 3,,Zagreb,,10090,HR
+22,Dainis,Leinerts,,352661821516,"108-110, rue de MÃ¼hlenbach",,Luxembourg,,L-2168,LU
+23,Ravi,Duvvuri,,,16 Strawberry Road,,Bloomington,IL,61704,US
+24,Gilles,Peskine,,+33 140581312,12 rue Beaugrenelle,,Paris,,75015,France
+25,Antti,Piirainen,,-1630928,Selmankatu 4,,Lappeenranta,,53300,Finland
+26,Peter,Cantelon,,613-730-4762,171 Belmont Ave,,Ottawa,Ontario,K1S 0V6,Canada
+27,Grant,Hutchison,,441382643643,13 Rockfield Crescent,,Dundee,,DD2 1JF,GB
+28,Oleksandr,Bogomolec-Barash,,380939364647,"str. Akademika Bogomoltsa, 2, ap.17",,Kyiv,,1024,Ukraine
+30,Andrew,Hobson,,01275 542770,52 Walton Road,,Clevedon,Somerset,BS21 6AG,United Kingdom
+31,Antti,Nissinen,,358405613165,TuuhainmÃ¤enkatu 1,,Lappeenranta,,53850,Finland
+32,Gregg,Narber,,,1161 Purdue Drive,,Longmont,CO,80503,US
+33,Peter,da Silva,,,PO BOX 720711,,Houston,TX,77272-0711,US
+34,Juhan,Raud,,37255519600,Neeme Tee 7,,KÃ¤smu,,45601,EE
+35,James,Lungwitz,,,21603 NE 102nd St.,,Vancouver,WA,98682,US
+36,Glenda,L,,,793 Ericksen Ave.NE #214E,,Bainbridge Island,WA,98110,US
+37,Bryan,Morlidge,,780-440-0730,8829 - 91 St NW,,Edmonton,,T6C 3N3,Canada
+38,John,Harrison,,,2455 Coral Ridge Pl NE,,ROCHESTER,MN,55906,US
+39,Bob,Goolsby,,,PO Box 1328,,Alameda,CA,94501,US
+40,Brian,Ellison,,,810 Owens Lake Drive,,San Jose,CA,95123,US
+41,Masafumi,Takaki,,-6249,Momoi 4-17-11-205,,Suginami-ku,TOKYO,167-0034,Japan
+42,Mark,Stephen,,,3653 W. Linden Street,,Allentown,PA,18104,US
+43,James,Smith,,,PO Box 165,,Ash,NC,28420,US
+44,Reign,Lester,,,159 W. California Ave,,Columbus,OH,43202,US
+45,Malcolm,Loftus,,447971071259,140 London wall,,London,London,EC2Y 5DN,GB
+46,Jamie,Gegerson,,,11404 Links Dr,,Reston,VA,20190,US
+47,Robert,Meagher,,,30 Knotwood Drive,,Greenfield,NH,03047,US
+48,ANTHONY P.,KELLOUGH,,,1330 Yellowbud Place,,Washington Ct. Hse.,OH,43160-2456,US
+49,Kevin,Shaw,,,130 Inverness Plaza\r\n#126,,Birmingham,AL,35242,US
+50,Stephen,Doherty,,,223A Jersey Street,,San Francisco,CA,94114,US
+51,Joe,Saul,,,5080 Ann Arbor-Saline Rd.,,Ann Arbor,MI,48103,US
+52,James,Schultz,,,9 Brookside Pl,,Winchester,MA,01890,US
+53,Ian,McLachlan,,06 3725895,415 Bluff-Rangitumau Rd. R D 11,,Masterton,,5871,NZ
+54,Todd,Goodman,,,33 Clark St. Apt. 2,,Medford,MA,02155,US
+55,Robert,Miller,,,907 Red Bud,,Duncanville,TX,75137-2327,US
+56,Jessie,Armendt,,,200 E Fillmore,,Phoenix,AZ,85004,US
+58,casper,cline,,,22 kline blvd,,frederick,MD,21701,US
+59,Cynthia,Adams,,,1635 Briggs Chaney Rd,,Silver Spring,MD,20905,US
+60,Lisa,Hertel,,,The Cogitation Zone,93 Greenwood Rd,Andover,MA,01810,US
+61,Alan,Stewart,,416367301,PO Box 7111,,richmond,VIC,3121,AU
+62,Tim,Lewis,,-1631,246 Cole Road,,Guelph,Ontario,N1G 3K4,CA
+63,John D,Christensen,,,P.O. Box 22,,West Glover,VT,05875,US
+64,Tom,Kauffman,,,15896 County Road 14,,Middlebury,IN,46540,US
+65,David,Clark,,,Cargo Cult Books & Notions,2625 Alcatraz Ave. #503,Berkeley,CA,94705,US
+66,Paul,S,,,1713 Deerwood Drive,,Danville,IL,61832,US
+67,George,Kenney,,,17407 Burma Street,,Encino,CA,91316,US
+68,Ron,Kihara,,,2046 Westbrook ln,,Livermore,CA,94550,US
+69,John,Hiestand,,,P.O. Box 227,,Hillsboro,OH,45133,US
+70,Vincent R,Coffey,,,601 north village avenue,,rockville centre,NY,11570-1637,US
+71,Anthony,Hayes,,61439974513,11 Wilshire St.,,Dickson,A.C.T.,2602,AU
+72,Stephen,Booth,,441142363730,112 Causeway Head Road,,Sheffield,,S17 3DW,GB
+73,Tanya,Washburn,,,24 Wadsworth Street,,Allston,MA,02134,US
+74,Kenyon,Holder,,,3349 Montezuma Rd,,Montgomery,AL,36106,US
+75,elicia,edwards,,,46 nichols st,,haverhill,MA,01830,US
+76,Ruth,Lichtwardt,,,MASFFC dba KC in 2016,PO Box 414175,Kansas City,MO,64141-4175,US
+77,Paula,Bowie,,,92 Glen Street,,Somerville,MA,02145,US
+78,Graeme,Riddle,,+613 9459 5757,158 Brown Street,,Heidelberg,Victoria,3084,AU
+79,Stephen,Burridge,,613-526-0408,1467 Mattagami St.,,Ottawa,ON,K1T2T8,CA
+80,Chris,Benson,,441912819992,25 Queens Road,,Newcastle upon Tyne,,NE2 2PQ,GB
+81,Jack,McKiernan,,,1126 Bunker Rd.,,E. Dummerston,VT,05346,US
+82,Keith,Zubot-Gephart,,8664382101,G. Michaels Consulting Ltd,11211 76 Ave NW,Edmonton,Alberta,T6G 0K2,CA
+83,Sam,Gerber,,02 93375703,18 Ethel St,,Vaucluse Sydney,,2030,AU
+84,Aaron,Lav,,,Feline Systems,5202 S. Dorchester #3,Chicago,IL,60615,US
+85,david,joy,,,51 hillcrest lane,,colchester,VT,05446,US
+86,Curt,Rebold,,,P.O. Box 62,,Steward,IL,60553,US
+87,Michael,Carter,,613-768-9546,185 Lincoln Heights Road,,Ottawa,ON,K2B 5L7,CA
+88,John,Keesee,,,6608 Marguerite Ln,,Little Rock,AR,72205-5138,US
+89,Mark,Armbrust,,,Mountain Engineering,1233 Sherman Dr.,Longmont,CO,80501,US
+90,Donald,Moran,,,The Moran Company,858 Centrillion Dr,McLean,VA,22102,US
+91,John,Wenger,,,9847 West H Ave,,Kalamazoo,MI,49009,US
+92,Michael,Griffiths,,7789040282,56 Kensington Avenue,,Old Colwyn,Conwy,LL29 9ST,GB
+93,Robert,Osborne,,,P. O. Box 8623,,Brea,CA,92822,US
+94,V,Kakia,,61 407 376 367,PO Box 1359,,Runaway Bay,Queensland,4216,AU
+95,Alison,Cichowlas,,,19 Chester St,,Somerville,MA,02144,US
+96,Michele,Dainiak,,,6500 Hardy St,,Merriam,KS,66202,US
+97,Colleen,Reed,,,9424 Mountjoy Rd,,Marshall,VA,20115,US
+98,Deanne,Fountaine,,6138990495,1819 Moy Ave,,Windsor,ON,N8W 2M3,CA
+99,David,Kirkpatrick,,,321 Church St SE,,Minneapolis,MN,55455,US
+100,Ronald,Oakes,,,11155 CALENDA RD,,SAN DIEGO,CA,92127,US
+101,Jennifer,Meaders,,,131 236TH PL SW,,Bothell,WA,98021,US
+102,Ysabet,MacFarlane,,902-802-8837,5623 Carriageway Crescent,,Halifax,Nova Scotia,B3K 5K4,CA
+103,Kelley,O'Hanlon,,,9607 163rd Place NE,,Redmond,WA,98052,US
+104,Amanda,Santos,,,6010 E Valley Forge,,San Antonio,TX,78233,US
+105,Andrea,Scott,,,1103 Haley Place,,College Station,TX,77845,US
+106,Lauren,Mitchell,,,1847 Wisconsin Street,,Oshkosh,WI,54901,US
+107,Patrick,Connors,,,4511 W Beverly Ln,,Glendale,AZ,85306,US
+108,Jennifer,Woods,,,401 8th St,,New Glarus,WI,53574,US
+109,George,Hodgkins,,,2106 Vermont View Dr,,Watervliet,NY,12189,US
+110,Deanna,Rodriguez,,,1010 Brighton Dr,,Wheaton,IL,60189,US
+111,Jennifer,Kilmer,,,9610 163rd PL NE,,Redmond,WA,98052,US
+112,Amanda,Sanders,,,2107 Fuente Court,,Antioch,CA,94509,US
+113,Danielle,Beauchesne,,403 896 3925,5627 49 Ave,,Lacombe,AB,T4L 1M8,CA
+114,Sarah,Chung,,6047791820,1201 - 11871 Horseshoe Way,,Richmond,BC,V7A 5H5,CA
+115,Carl,Rigney,,,4847 Hopyard Rd # 4-386,,Pleasanton,CA,94588-3360,US
+116,Danielle,Nelson,,,4579 Union Road,,Cheektowaga,NY,14225,US
+117,Sean,Collins,,,1600 Villa st #281,,Mountain View,CA,94041,US
+118,Gregory,McCausland,,442890284760,91 Ardenlee Avenue,,Belfast,,BT6 0AD,GB
+119,Elisabeth,Barlow,,,160 Luisa Court,,Chaska,MN,55318,US
+120,Marisha,Munroe,,,3251 Chapmman Road,,Alpine,NY,14805,US
+121,Katherine,Malloy,,,8018 Brightfield Road,,Ellicott City,MD,21043,US
+122,Jennifer,Rutherford,,,"801 D Street, #2",,Davis,CA,95616,US
+123,Elise,Matthesen,,,3641 Bloomington Ave,,Minneapolis,MN,55407,US
+124,Jouni,Kunnari,,358503686030,Verkkotie 3 F 25,,Joensuu,,80160,FI
+125,Rhydwyn,Mcguire,,61 403714366,31 ferry rd,,Glebe,New south wales,2037,AU
+126,Naomi,Black,,902-429-3890,2717 Gladstone St - Apt 1206,,Halifax,Nova Scotia,B3K 0A4,CA
+127,Deb,Anderson,,,725 NE 201st ST,,Shoreline,WA,98155,US
+128,JC,Bottraud,,33688236374,"1016, route de la Combette",,St Martin d Uriage,,38410,FR
+129,Laura,Davidson,,,7581 SW Vlahos Dr,,Wilsonville,OR,97070,US
+130,Cosmo M,Di Francesco,,,11012 Canyon Road East,,Puyallup,WA,98373-3002,US
+131,Hans,Ranke,,+49 89 7193158,Guardinistr. 69,,Muenchen,,81375,DE
+132,Elise,Harris,,61426556514,261 Raleigh St,,Thornbury,,3071,AU
+133,Heidi,Smith,,,11738 25th Ave,,Olympia,WA,98513,US
+134,Courtney,Eckhardt,,,521 S Weller St #520,,Seattle,WA,98104,US
+135,Shiyiya,LeCompte,,,1620 Middle Rd Apt 805,,Conway,AR,72032,US
+136,David,Friedman,,,78 Lower Rocky Point Rd,,Sound Beach,NY,11789,US
+137,Brian,Williams,,,3329 Monterey Ave,,Davis,CA,95618,US
+138,Christine,Bell,,,1290 S. Edgewater Drive,,Eau Claire,WI,54701,US
+139,Mark,Van Name,,,10024 Sycamore Road,,Raleigh,NC,27613,US
+140,Donald,Cox,,,1229 Alicante Dr.,,Pacifica,CA,94044-4306,US
+141,Daniel,Franklin,,447728564494,Flat G/1,,Glasgow,,M20 2PG,GB
+142,Deborah,Geisler,,,135 River Street,,Middleton,MA,01949,US
+143,Connor,Bliss,,,2062 BRIDLINGTON LN APT A,,COLUMBUS,OH,43229,US
+144,Melanie,O'Leary,,(204) 918-4451,51 Sandale Drive,,Winnipeg,Manitoba,R2N 1A3,CA
+145,Jennifer,Sparenberg,,,44 G Ridge Rd,,Greenbelt,MD,20770,US
+146,Morva,Bowman,,204-475-1493,300 Harvard Avenue,,Winnipeg,Manitoba,R3M 0K8,CA
+147,Elizabeth,Hartung,,,767 Windrow Way,,Magnolia,DE,19962,US
+148,Nina,Farag,,,520 White Oak Ave,,Brandon,,33510,US
+149,Benjamin,Sparrow,,,1460 Valley View Drive,,Coralville,IA,52241,US
+150,Chris,Warren,,,Purple Valley Games,410 Boulger Rd,Stamford,VT,05352,US
+151,Joyce,Frost,,,3425 S. 176th S. #212,,Seatac,WA,98188,US
+152,Jennifer,D'Ambrosio,,,45 Roma Avenue,,Staten Island,NY,10306,US
+153,Jacob,Edwards,,61433959446,14 Fenimore Street,,Brisbane,Qld,4122,AU
+154,Holly,Boutilier,,902-490-2989,Halifax Public LIbraries-HRM,60 Alderney Drive,Dartmouth,Nova Scotia,B2Y 4P8,CA
+155,Lexie,Cenni,,,16 Periwinkle Lane,,Hamilton,NJ,08619,US
+156,Earl,Dean,,,704 Orlean Circle,,Lexington,KY,40517,US
+157,Oron,Yavetz,,(972)523120060,Nissim Aloni 10 (Derech Ha'yain),,Tel Aviv,,6291924,IL
+158,David,Hudson,david.hudson62@outlook.com,(not provided),18 Wimbrick Crescent,,Ormskirk,Lancashire,L39 4TB,United Kingdom
+159,Derek,Johnson,,,1102 S Pine St,,Georgetown,TX,78626,US
+160,Philippe,Charuest,,5147358769,3310 Edouard Montpetit,,Montreal,quebec,H3T1K5,CA
+161,Neil,Pollard,,+61 408 136 716,PO Box 692,,Williamstown,Victoria,3016,AU
+162,Anthony,Froissant,,33605339830,17 allée Edgar Brandt,,Châtillon,,92320,FR
+163,Jennifer,Laface,,780-720-8112,5013 Thibault Way,,Edmonton,Alberta,T6R 3R4,CA
+164,Howard,Carter,,,howard.r.carter@gmail.com,1410 Creston Hills,Pearland,TX,77581,US
+165,Gesine,Lohr,,,1226 High Street,,Alameda,CA,94501,US
+166,Kathleen,Diehl,,,4190 Dixie Canyon Ave.,,Sherman Oaks,CA,91423,US
+167,Gerda,Shank,,,428 N Tioga St,,Ithaca,NY,14850,US
+168,Timothy,Kyger,,,2116 Grand Blvd,,Pearland,TX,77581-3402,US
+169,Brian,Oldham,,,321 HIGH SCHOOL ROAD NE SUITE D3 #743,,BAINBRIDGE ISLAND,WA,98110,US
+170,Alexander,Duinker,,475883120,Quartier Peytot,,BEAUMONT,,7110,FR
+171,Andrew,Hatchell,,,13200 Strickland Rd Ste 114 PMB 333,,Raleigh,NC,27613,US
+172,Joshua,Burton,,613-532-3028,Barr Engineering,Suite 500,Calgary,Alberta,T2P 3E8,CA
+173,Scott,Lynch,,,347 West 9th St.,,New Richmond,WI,54017,US
+174,Richard,Libott,,,17150 Burbank Blvd. #25,,Encino,CA,91316,US
+175,ann,bonk,,,2147 north abbeywood court,,palatine,IL,60074-1445,US
+176,Dennis,Anthony,,,3325 W Hillside Ave Apt G,,Visalia,CA,93291,US
+177,Paul,Dellinger,,,150 Nottingham Drive,,Wytheville,VA,24382,US
+178,Ronald J.,Hedges,,,484 Washington Avenue,,Hackensack,NJ,07601,US
+179,Thomas,Clegg,,33647461098,Les Lissards,,Strenquels,,46110,FR
+180,Michael,Bringmann,,,10000 Mirage Cove,,Ausin,TX,78717,US
+181,Eugene,Berl,,,20-10 Halstead Terrace,,Fair Lawn,NJ,07410,US
+182,Marvin,Fagel,,,1219 Olesen Drive,,Naperville,IL,60540-8276,US
+183,ANTHONY P,KELLOUGH,,,1330 Yellowbud Place,,Washington Ct. Hse.,OH,43160-2456,US
+184,Mike,Martischewsky,,,264 Senior Circle,,Lompoc,CA,93436,US
+185,Tania,Silver,,242615478,PO Box 240,,Dapto,NSW,2530,AU
+186,Jean-Daniel,BREQUE,,33581978620,10 rue Francois Villon,,BLAGNAC,,31700,FR
+187,Chris,McLaren,,,1342 Military Road PMB 937875,,Niagara Falls,NY,14304,US
+188,Norris H.,Hart,,,PO Box 844,,Carlsborg,WA,98324-0844,US
+189,Dave,Roberts,,+44 (0) 7929374493,97 Sharp Street,,Hull,E. Yorks,HU5 2AE,GB
+190,Joseph,Karpierz,,,726 Westfield Course,,Geneva,IL,60134,US
+191,Gary,Cohen,,613-726-1760,19 Moorcroft Road,,Nepean,Ontario,K2G0M6,CA
+192,John,Soltau,,,2348 Deerfield Ct.,,Greenwood,IN,46143,US
+193,James,Corrick,,,4402 East Cooper Circle,,Tucson,AZ,85711-4260,US
+194,Richard,Robinson,,,12449 SW 55th Place,,Portland,OR,97219,US
+195,Todd,Baker,,,11 Tranquility Trl,,Lancaster,NY,14086,US
+196,Nicholas,Faller,,,PO Box 495,,Hancock,MI,49930,US
+197,John,Fraraccio,,,916 Mercer Avenue,,Brick,NJ,08723,US
+198,Charla,J,,,5956 NW 61st St,,Oklahoma City,OK,73122,US
+199,oscar,Malan,,613.546.9799,156  Princess St,,Kingston,Ontario,K7L 1B1,CA
+200,PATRICIA,KERN,,,64-27 ELIOT AVE,,MIDDLE VILLAGE,NY,11379,US
+201,Stephen,Weil,,1133549481847,25 Rue Principale,,Adriers,,86430,FR
+202,Joseph,Wrzos,,,7 Cedarwood Lane,,Saddle River,NJ,07458-2604,US
+203,Mark,Levy,,,19500 Turnberry Way,,Aventura,FL,33180,US
+204,Michael,Taylor,,,5510 NE 70th St,,Seattle,WA,98115,US
+205,Wayne,van Staden,,61434305265,21 woolcott ave,,wahroonga,NSW,2076,AU
+206,Kincade,Webb,,,15 Basin St,,Newburyport,MA,01950,US
+207,Keith,Kahla,,,370 Ocean Parkway 9B,,Brooklyn,NY,11218,US
+208,Trevin,Matlock,,,7765 Calle Casino,,Rancho Cucamonga,CA,91730,US
+209,John,Gillis,,,John Gillis/Architects,22200 W 178 Terrace,Olathe,KS,66062,US
+210,Edwin A,Levine,,,230 Davis St,,Athens,GA,30606,US
+211,Roger,Higgins,,,1 North Bishops Street,,Chicago,IL,60607-1823,US
+212,David,Walker,,,5741 SOM Center Rd,,Solon,OH,44139,US
+213,Edward,Miller,,,430 Wildwood Court,,Marshfield,WI,54449,US
+214,Steven,Pasternak,,,2606 Highland Road,,Roanoke,VA,24014,US
+215,Janet,Daugherty,,,14525 Debbenham Ln,,Chesterfield,MO,63017,US
+216,Stephen,Kelly,,,7938 Shefford Pl,,Dublin,OH,43016,US
+217,Walter,Dauerer,,,37 Bryant St.,,Poughquag,NY,12570,US
+218,Galen,Whipple,,,10628 W Cornell pl,,Denver,CO,80227,US
+219,John,Larsen,,,146 Green St.,,Sellersville,PA,18960,US
+220,jay,christensen,,,3681 chevy chase drive,,la canada flintridge,CA,91011,US
+221,Gary S,Mattingly,,,7501 Honey Ct,,Dublin,CA,94568,US
+222,Jonathan,Fussner,,,"990 Windgate St., S.",,Salem,OR,97302,US
+223,Timothy,O'Neil,,,3407 Patterson Drive,,Amarillo,TX,74109,US
+224,Robert,Moore,,,3608 Berwick Lane,,Bedford,TX,76021,US
+225,Lysander,Reid-Powell,,,"5730 Nicodemus Lane, SW",,Albuquerque,NM,87105,US
+226,Dale,Rowe,,,3318 Bronson Blvd,,Kalamazoo,MI,49008,US
+227,Beverly,Hritz,,,629 Oakhill Ln,,Greensburg,PA,15601,US
+228,John,Martin,,,3487 Hardscrabble Road,,Alexandria,OH,43001,US
+229,Reto,Morosani,,,P. O. Box 1045,,Litchfield,CT,06759,US
+230,Dennis,Bier,,,Children's Nutrition Research Center,1100 Bates St.,Houston,TX,77030-2600,US
+231,Marilyn,Green,,,11279 SW Corbin Bch Rd,,Vashon,WA,98070,US
+232,Kjell,Rojvall,,,ABB Inc,3 Independence Way,Princeton,NJ,08540,US
+233,tom,hunter,,,1806 villa st,,mountain view,CA,94041,US
+234,Mihail,Neagu,,647-204-0105,137 John Street,,Oakville,Ontario,L6K 1H3,CA
+235,Fabrice,Doublet,,682840713,36 BIS COURS BRiAND,,Charleville-Mézières,,8000,FR
+236,Svend,Kreiner,,4526365215,Dahliahaven 30,,Virum,,2830,DK
+237,DAVID,Raziq,,,18211 BULVERDE RD #17103,,SAN ANTONIO,TX,78259,US
+238,Carl,Eshbaugh,,,"Eshbaugh, Waters, Strange-Boston & Kern",800 S. Gay Street,Knoxville,TN,37929,US
+239,Elin,Guenther,,,1129 W Culver Street,,Phoenix,AZ,85007,US
+240,Sean,Brooks,,,126 Berkeley Street,,Lawrence,MA,01841,US
+241,JACK,REMS,,,DARK CARNIVAL BOOKSTORE,3086 CLAREMONT AVE.,BERKELEY,CA,94705,US
+242,Robert E.,Lumpkin,,,6653 Sheffield Lane,,Willowbrook,IL,60527,US
+243,Charles,Convery,,,330 East 58th St Apt 3G,,New York,NY,10022,US
+244,gloria,jameson,,,ybp library services,999 maple street,contoocook,,03229,US
+245,John,McFarland,,,704 Red Fern Rd,,Tallahassee,FL,32308,US
+246,Paul,Tierney,,7889974245,37 Godmond Hall Drive,,Manchester,,M28 1YF,GB
+247,Thomas,Lonegan,,,8578 Amazon River Circle,,Fountain Valley,CA,92708-5510,US
+248,Russell,Wothe,,,3288 NIMROD Rd.  RR.11,,Traverse City,MI,49685-7874,US
+249,Shae,Mitine,,,8825 Newey Circle,,Midwest City,OK,73110,US
+250,A M,Santos,,,108 NE 57th Ave,,Portland,OR,97213,US
+251,Gareth,Griffiths,,44 1372 221950,BridgeHead Software,215 Barnett Wood Lane,Ashtead,Surrey,KT21 1LQ,GB
+252,Christine,Peters,,,312 McBrien Rd,,Chattanooga,TN,37411,US
+253,Terry,Hazen,,,21460 Bear Creek Road,,Los Gatos,CA,95033,US
+254,Patricia,Reuss,,,7405 Epling Road,,Glenn Dale,MD,20769,US
+255,Jone,LaBombard,,,98 Pine Hill Rd,,Hollis,NH,03049,US
+256,Mary Cay,Martin,,,724 Rye Ridge Road,,Fountain,CO,80817,US
+258,Steve,Stiles,,,8631 Lucerne Road,,Randallstown,MD,21133,US
+259,Steven,Blunk,,,3840 Broadway St. Apt. 30,,Boulder,CO,80304-1242,US
+260,Howard,Keevert,,,2008 W. 7gh Place,,Elk City,OK,73644,US
+261,Bruce,Heiman,,,2120 Ticonderoga Dr.,,San Mateo,CA,94402-4045,US
+262,William,Taylor,,780-628-2025,"RR 3, Site 320, Box 21",,Stony Plain,Alberta,T7Z 1X3,CA
+263,Bryan,Hollerbach,,,16627 Sugar Bottome Road,,Ste. Genevieve,MO,63670,US
+264,T S,Seethaler,,,444 Chesea Crossing,,San Jose,CA,95138,US
+265,Ivory,Hung,,(886)939065022,Valentine International Ltd. (Dynalife),"8F, No. 149 Ta Tung Road Section 2",Hsichih City,,22183,TW
+266,Michael,Riley,,,13104 Nottingdale Dr.,,Woodbridge,VA,22193,US
+270,X,X,,,X,,X,XX,00000,XX
+272,Jay,Trefethen,,,551 Upper Plain,,Bradford,VT,05033,US
+273,Benjamin,Zuhl,,,2239 Highland Ave,,Falls Church,VA,22046,US
+274,Julie,Reed,,,4604 Fenwick Ct,,Kent,WA,98032,US
+275,Tom,Gaines,,,Austin Public Library,,Austin,TX,78702,US
+276,Geoff,Miles,,021 0312004,8b Glenwood Grove,,Wellington,,6037,NZ
+277,Martin,Webb,,7595453913,45 Allen House Park,,Woking,Surrey,GU22 0DB,GB
+278,Suzan,Brendze,,,21 Washburn pk,,Rochester,NY,14620,US
+279,Theresa,Malloy,,,42344 61st St. W,,lancaster,CA,93536,US
+280,Geoff,Wells,,61431676949,12 Abbeville Terrace,,Marion,,5043,AU
+281,joseph,olson,,,2433 sommers ave,,madison,WI,53704,US
+282,timothy,o'shaughnessy,,,66 huntington bay road,,huntington,NY,11743,US
+283,Donald,Keller,,,441 East 12th Street #2H,,New York,NY,10009,US
+284,Robert Bruce,Sabiston,,49388390,Spokenword Research,55 Routley Crescent,UPPER HUTT,,5018,NZ
+285,Silviu,Tamasdan,,,73 Pond Road,,Easton,CT,06612,US
+286,Morgan,McGuinness,,61408869076,88 Mount View Avenue,,Blue Mountains,New South Wales,2779,AU
+287,Casey,Burchby,,,1222 Gordon Ave.,,Reno,NV,89509,US
+288,Jack,Whitney,,,18 Main St.,,Queensbury,NY,12804,US
+289,Andrew,Brockert,,,85 Royal St,,Lowell,MA,01851,US
+290,Nancy,Wallace,,6475056801,24 Second St,,Toronto,Ontario,M8V2X2,CA
+291,Eric,Lotos,,,4 Ludlow Ave,,Saint Paul,MN,55108,US
+292,Fred,Galvin,,,3004 Oxford Road,,Lawrence,KS,66049-2829,US
+293,Scott,Kurtz,,,208 West 23rd Street,,New York,NY,10011,US
+294,Tessa,Hatheway,,403-575-5596,Box 608,,Milk River,Alberta,T0K 1M0,CA
+295,Matthias,Weeks,,,2 N. Riverside Plaza,,Chicago,IL,60606,US
+296,Richard,Gombert,,,348 Lee Circle,,Sagamore Hills,OH,44067,US
+297,Nina,Niskanen,,358407196519,Aleksis Kiven Katu 43 B 41,,Helsinki,,520,FI
+298,Shara,White,,,115 Wind Chase Drive,,Madisonville,TN,37354,US
+299,Ron W Bounds,Bounds,,,423  Terhune Road,,Princeton,NJ,08540,US
+300,William,Shibuya,,55-11-998104220,"Rua Fortunato Antônio de Camargo, 300",,Ibiúna,SP,18150-000,BR
+301,John,Jamerson,,,434 Windsor Court,,Ewing,NJ,08638,US
+302,Edward,Bowditch,,,LANGTON/EBF/AIR,C/O WOODLAND GROUP-MEDIA 560-596 BERCIK STREET STE # 1,ELIZABETH,NJ,60007,US
+303,Angela,Owen,,447813636843,12 Green Road,,Didcot,Oxfordshire,OX118SX,GB
+304,Sherry,Winters,,,St John's College,92 Dysart Road,Winnipeg,MB,R3T 2M5,CA
+305,Raluca,Balasa,,,2062 Annette Court,,Burlington,ON,L7M 3W1,CA
+306,John-Henri,Holmberg,,+46 73 429 8764,Lingonvägen 10,,Viken,,SE26362,SE
+307,Marian,Makins,,,Center for Programs in Contemporary Writing,University of Pennsylvania,Philadelphia,PA,19104,US
+308,Kimberley,Evangelista,,,480 W Burgundy St,,Highlands Ranch,CO,80129,US
+309,Yasuo,Hiroshima,,090-6287-3844,haraozima 856-1-204,,Okayama,,703-8235,JP
+310,David,Haddock,,+44 1223 796449,84 Foxhollow,,Cambridge,,CB23 8ES,GB
+311,SCIENCE FICTION SOCIETY,Samuel Orloff,,,208 Student Union Building,,Amherst,MA,01003,US
+312,Adam,Vocale,,,PO Box 2218,,Greenvale,VIC,3059,AU
+313,David,Rush,,,1622 Tina Dr,,Murphysboro,IL,62966,US
+314,Michael,Baker,,,4641 Gayle Circle,,Corpus Circle,TX,78413,US
+315,Jim,Pattison,,5198960483,8-50 Bryan Crt,,Kitchener,ON,N2A 4N4,CA
+316,Alastair,McGregor,,447917036433,6 Sidney Elson Way East Ham,,London,,E6 6DH,GB
+317,Grant,Moulton,,,c/o Invention Planet LLC,3535 Industrial Drive,Santa Rosa,CA,95403,US
+318,D,Franklin,,447715383113,3/3 14 Eglinton Court,,Glasgow,,G5 9NE,GB
+319,David,Munn,,,1952,4025 B Sand Trap Ave.,Little River,SC,29566,US
+320,Martin,Stever,,,321 High School Rd NE Ste D3 PMB 582,,Bainbridge Island,WA,98110,US
+321,Tom,Hall,,+44 1223 242647,Anglia Ruskin University,"Dept MPA, Hel245",Cambridge,,CB1 1PT,GB
+322,Robert,Groover,,,Groover and assoc PLLC,121 W. South Commerce St,Wills Point,TX,75169,US
+323,Thomas,Broch,,4540704189,Digevangen 8,,Gistrup,,9260,DK
+324,richard,evers,,,7519 21st ave ne,,seattle,,98115,US
+325,Matt,Berger,,,9545 White Carriage Dr.,,Wake Forest,NC,27587,US
+326,Charles A.,Levy,,,4023 Brown Ave,,Oakland,CA,94619,US
+327,James,Longmire,,0403 751 405,81 Eileen Street,,GOSNELLS,Western Australia,6110,AU
+328,Ashley,Pollard,,442087407985,"32, gainsborough Ct.",,Shepherds Bush,London,W12 8HS,GB
+329,Chris,Willrich,,,202 Orchard Glen Court,,Mountain View,CA,94043,US
+330,Jeffrey,Jakowlew,,,351 Beechwood Avenue,,Middlesex,NJ,08846,US
+331,Jessica,Pershing,,,15016 W 74th St,,Shawnee,KS,66216,US
+332,Jessica,Sprehn,,,9744 Country Club Rd,,Piqua,OH,45356,US
+333,John,Cullen,,447718799889,45 Glenforth Street,,London,,SE10 0JQ,GB
+334,Roald,Andresen,,4741505439,Hubrov. 13B,,Skien,,N3742,NO
+335,Neil,Schachter,,,333 East 79th Street (12X),,New York,NY,10075,US
+336,Peter,Kappesser,,,617 Lodi St Apt 3,,Syracuse,NY,13203,US
+337,Yvonne,Dyson,,(02)5310 6380,2/24 Albert Street,,Orange,N.S.W.,2800,AU
+338,George,Berguno,,447500861774,129 Elm Road,,New Malden,Surrey,KT3 3HP,GB
+339,Ildiko,Akey,,,40 Beaver Brook Rd.,,Canton,MA,02021,US
+340,Jon W,Spead,,,Post Office Box 21496,,Bullhead City,AZ,86439-1496,US
+341,Vivian,Heidtman,,,301 E Vienna St,,clio,MI,48420,US
+342,Diana,Loi,,96384576,Blk 319B,Anchorvale Drive #14-96,Singapore,,542319,SG
+343,Bill,McIninch,,,26 Margo Rd,,Brighton,MA,02135,US
+344,Amy,Brooke,,+ 64 3 545 1737,177 Collingwood St,,Nelson,Nelson,7010,NZ
+345,Clement,Segura,,,1466 Elmwood Ct,,Chula Vista,CA,91915,US
+346,Leah,Alaani,,,134 Salem Street,,Malden,MA,2148,US
+347,Tania,Silver,,242615478,PO Box 240,,Dapto,New South Wales,2530,AU
+348,Samuel,Horner,,,5216 S Genesee Road,,Grand Blanc,MI,48439,US
+349,Robert,Alivojvodic,,,Remetski Banjscak 4 A,10000,Zagreb,,,HR
+350,CAROLYN,RICE,,,78 S 19TH ST,,PITTSBURGH,PA,15203,US
+351,Steffan,Arndt,,,13914 MATTIE HAINES ROAD,,MOUNT AIRY,MD,21771,US
+352,Eric,Schultheis,,,2124 Kittredge St pmb-J,,Berkeley,CA,94704,US
+353,Stef,Jones,,,1372 Rosewood Ave.,,San Carlos,CA,94070,US
+354,Helen,Montgomery,,,7665 N Sheridan Road,,Chicago,IL,60626,US
+355,Barry,Stanford,,,1806 Oak Creek Ln Apt A,,Bedford,TX,76022,US
+356,Laura,Martin-Gomez,,33422330,"74, rue Brauhauban",,Tarbes,,65000,FR
+357,Rebecca,Baldwin,,,Spiegel & McDiarmid LLP,1875 Eye St. NW,Washington,DC,20006,US
+358,Christophe,Duchet,,33672499057,5 allÃ©e de Lanester,,Rennes,Bretagne,35700,FR
+359,Carol,DiCerto,,,"80 County St., Apt. 7A",,Norwalk,CT,06851,US
+361,Stephanie,Campbell-Herron,,,757A Nichols Point Rd,,Bridgeport,NY,13030,US
+362,Joe,Coluccio,joe@joecoluccio.com,412-287-0896,152 Orchard Drive,,Pittsburgh,PA,15235,US
+363,Markus,Wegmann,,not necessary,Fridlimattstrasse 9,,Binz,,8122,CH
+364,Franklin,Wang,,,1677 Gallinger Court,,Folsom,CA,95630,US
+365,Ed,Doherty,,,11 Winter St,,Derby,CT,06418-1315,US
+366,Graeme,Talboys,,441465831523,32 Foreland,,Girvan,Ayrshire,KA26 0NQ,GB
+367,Charles,Daly,,,2A Bennington Lane,,Whiting,NJ,08759,US
+368,Bruce,Blackman,,,448 Parkside,,Buffalo,NY,14216,US
+369,Ian,Moody,,442380812928,Drove House,,Romsey,,SO51 6AJ,GB
+370,James,Pruden,,419-206-5615,423 Spieker Terrace,,Toledo,OH,43605,US
+371,Margaret,Macdonald,,,30043 N. Waukegan Rd.,,Lake Bluff,IL,60044,US
+372,Tim,Szczesuil,,,18 Oak Hill Road,,Littleton,MA,01460,US
+373,David,Head,,2392291289,53 Prince Albert Road,,Southsea,Hampshire,PO4 9HS,GB
+374,Satoshi,Ohyama,,,1-19-813 Mouridai,,Atsugi,Kanagawa,243-0037,JP
+375,Martin,Zieff,,,Alcion Ventures,1 Post Office Sq #3150,Boston,MA,02109,US
+376,Richard,Langley,,,638A N University Drive,,Nacogdoches,TX,75961,US
+377,Fred,Isaacs,,,114 Pierce Rd,,Watertown,MA,2472,US
+378,Gerald,Sitoski,jo-rene@shaw.ca,,748 Union Street,,Prince George,BC,V2M 355,CANADA
+379,Tiffa,Berry,,,11103 Franklin Avenue,,Franklin Park,IL,60131,US
+380,Mike,Griffiths,,7789040282,56 Kensington Avenue,,Colwyn Bay,Conwy,LL29 9ST,GB
+381,Brian,Biliack,,,4606 E Marilyn Rd,,Phoenix,AZ,85032,US
+382,Lionel,Davoust,,33607487803,74 bis rue de Saint Brieuc,,Rennes,,35000,FR
+383,Neal,Chuang,,,400 Starboard Side Ln Apt 301,,Webster,NY,14580,US
+384,Glynn,Crain,,,13706 Bluff Meadow,,San Antonio,TX,78216,US
+385,Christopher,Adolph,,,726 N 87th St,,Seattle,WA,98103,US
+386,Anthony,Austen,,243005937,LE BAS CHAMPORAIN,,ST DENIS DE GASTINES,,53500,FR
+387,William,Plott,,,190 Crestview Circle,,Montevallo,AL,35115,US
+388,Robert,Raditya,,,1232 cornwall lane,,Tampa,FL,33615,US
+389,Art,Yahn,,,1922 47th Ave,,San Francisco,CA,94116,US
+390,Peter,Meyer,,,483 Auburn St,,Auburndale,MA,01466-1801,US
+391,Andrew,Bugenhagen,,,7660 Lankershim Blvd. #226,,North Hollywood,CA,91605,US
+392,Anne,Baugh,,,5505 Pelham Rd,,Durham,NC,27713,US
+393,Rodney,O'Connor,,2086687040,7B FOXLEY HILL ROAD,,PURLEY,SURREY,CR8 2HD,GB
+394,Luke,Pinette,,,1601 Miriam Ave,,Austin,TX,78702,US
+395,Mark,Parkhurst,,,14919 Windmill Ter,,Silver Spring,MD,20905,US
+396,Steven,Nadel,,,1615 Blake St,,Berkeley,CA,94703,US
+397,Durant,Scholz,,,37 Newport Dr,,NANUET,NY,10954,US
+398,Diarmid,Lucey,,,"PO Box 900
+244 Spring Street",,Tannersville,NY,12485,US
+399,Jan Pieter,Kunst,,31206121941,Suze Robertsonstraat 73,,Amsterdam,,1062 BV,NL
+402,Rudolf,Schlatte,,+47 45062704,Schleppegrells gate 11,,Oslo,,556,NO
+403,David,Harmon,,,2111 Michie Drive #10,,"Charlottesville, VA",VA,22901,US
+404,Claire,Connelly,,,2317 n orange dr e,,Upland,CA,91784,US
+405,Richard,Ohnemus,,,1850 E. Jabbra Ave.,,Coeur d'Alene,ID,83815,US
+406,Dianne,Wightman,,,10199 Canadeo Circle,,Elk Grove,CA,95757,US
+407,William,Reed,,,10912 Blossom Ave.,,Parma Hts.,OH,44130-4425,US
+408,Alison,Bacon,,,19 Morford Place,,Red Bank,NJ,07701,US
+409,Justin,Izbinski,,,24 Stoddard St.,,Northampton,MA,01060,US
+410,Stanley,Barsky,,,5 Sinclair Cr 1105,,Teaneck,NJ,07666,US
+411,Dr. Harvill,Eaton,,,515 Hunting Hills Drive,,Mt. Juliet,TN,37122,US
+412,Kevin,Maroney,,,Burrowing Wombat Press,206 Valentine Street,Yonkers,NY,10704-1814,US
+413,Jonathan,Stephens,,9056646640,14 Randall Ave.,,Stoney Creek,Ontario,L8G1W5,CA
+414,Paul,Giguere,,,7 Pickwick Way,,Wayland,MA,01778,US
+415,Dr. Christopher,Kovacs,,,c/o Dave Grubbs,,Groton,MA,01450,US
+416,Robert,Luoma,,,clubhouse pickup,,Somerville,MA,02145,US
+417,Wilma,Meier,,,1988 Via Appia,,Walnut Creek,CA,94598,US
+418,Mark,Pitman,,,135 Woodward Hill Rd.,,Francestown,NH,03043,US
+419,Anthony,Lewis,,,24 Wheeler Lane,,Natick,MA,01760,US
+420,Chris,Edwards,,,PO Box 172,,Lemoyne,PA,17043,US
+421,Kevin,Kateluzos,,,2198 Hasting Drive,,Mechanicsburg,PA,17055,US
+422,Margaret,Gentile,,,5232 Avalon Way,,Shrewsbury,MA,01545,US
+423,Gordon,McGregor,,613-264-9150,24 Gore St.W,,Perth,Ontario,k7h2l8,CA
+424,Patricia,Wortman,,,1711 Blue Hills Dr.,,Roanoke,VA,24012,US
+425,Jon,Jackson,,,8000 Tomahawk Road,,Prairie Village,KS,66208,US
+426,Bonnie,Raymond,,,92 Chopps Cross Road,,Woolwich,ME,04579,US
+427,YBP Library Services,,,603-746-8950,999 Maple Street,,Contoocook,NH,03229,US
+428,Ron,Vineberg,,613 225-6056,1505 Fisher Ave.,,Ottawa,Ontario,K2C 3M8,CA
+429,Nicole,LeBoeuf-Little,,,2938 Kalmia Ave,,Boulder,CO,80301-5902,US
+430,Jacque,Marshall,,,3365 Chisholm Trail #204,,Boulder,CO,80301,US
+431,Laura,Mixon-Gould,,,1625 Cornell Dr. SE,,Albuquerque,NM,87106-3305,US
+432,Emilly,McLeay,,430071766,7 Lovelace Street,,Preston,VIC,3072,AU
+433,Mark,Dirksen,,,702 W. Green St.,,Champaign,IL,61820,US
+434,Paul,Bickart,,,3609 Military Rd NW,,Washington,DC,20015,US
+435,mark,spieller,,,111 Arroyo Court # 1,,San Mateo,CA,94402,US
+436,P J,Evans,,,9800D Topanga Cyn Bl 247,,Chatsworth,CA,91311,US
+437,Neil,Holford,,7788871462,26 The Grove,,Birmingham,,B437AY,GB
+438,Julia,Hendricks-Mueller,,,377 N Broadway 610,,Yonkers,NY,10701,US
+439,Martin,Dudley,,447808173028,53 South Avenue,,Kidlington,Oxfordshire,OX5 1DQ,GB
+440,E L,Pamenter,,905-88-7296,Furby House Books,65 Walton Street,Port Hope,Ontario,L1A 1N2,CA
+441,Fred,Kiesche,,,79 Bennington Parkway,,Franklin Park,NJ,08823,US
+442,Ruthanna,Emrys Gordon,,,5801 42nd Avenue,,Hyattsville,MD,20781,US
+443,Creath,Thorne,,,15704 County Road 312,,Savannah,MO,64485,US
+444,Douglas,Weinfield,,,Williams & Connolly,725 12th ST NW,Washington,DC,20005,US
+445,Jakub,Mscichowski,,778 387 7801,56-2719 St. Michael Street,,Port Coquitlam,British Columbia,V3B 5R4,CA
+446,Leslie Kay,Swigart,,,PO Box 661733,,Los Angeles,CA,90066,US
+447,Richard,Rose,,,3908 W. Grace St.,,Richmond,VA,23230,US
+448,Linda,Murphy,,,2047 East 13th Street,,Tulsa,OK,74104,US
+449,Martin,Green,,6421675188,PO Box 105 153,,Auckland,,1143,NZ
+450,Sharon,Sbarsky,,,15 Wellington,,Arlington,MA,02476,US
+451,Borderland,Books,,,1740 Haight Street,,San Fancisco,CA,94117,US
+452,Hampus,Eckerman,,46734497276,Lilla SÃ¤llskapets VÃ¤g 24,,SkÃ¤rholmen,Stockholm,12761,SE
+453,Art Boots,Coleman,,,12806 Lady Fairfax Cir,,Herndon,VA,20170,US
+454,Prince William Public Library System,Materials Service Div/ACQ,,,Prince William Public Library System,13083 Chinn Park Drive,Prince William,VA,22192,US
+455,Sharon,Ellsworth-Nielson,,,263 S. 1000 E.,,Salt Lake City,UT,84102,US
+456,Hope,Rudolph,,902-499-9276,307-10 Horizon Court,,Dartmouth,Nova Scotia,B3A 0A4,CA
+457,Michael,Bargerstock,,,70 Scott Ridge Road,,Harmony,PA,16037,US
+458,John,Day,,,102 Carillon Dr,,Madison,WI,53705-4615,US
+459,Fred,Lerner,,,81 Worcester Avenue,,White River Junction,VT,05001,US
+460,Paul,Snook,,,14 Mill Pond Road,,Brentwood,NH,03833-6139,US
+461,James,Reston,,,116 Yellowstone Rd,,PLYMOUTH MTNG,PA,19462,US
+462,Chris,Stout,,,P.O. Box 517,,Armada,MI,48005,US
+463,Doug,Lane,,,902 Walling St.,,Houston,TX,77009,US
+464,Dorman,Shindler,,61410229704,n/a,25 Dalmeny Way,Mernda,Victoria,3754,AU
+465,Charles,Samaha,,,834 39th Avenue North,,St. Petersburg,FL,33703,US
+466,Jeff,Madge,,9057952544,7165 Frontier Ridge,,Mississauga,Ontario,L5N 7R2,CA
+467,Daniel,Barron,,403-850-3573,202 - 1305 Glenmore Trail S.W.,,Calgary,AB,T2V 4Y8,CA
+468,Tamzen,Cannoy,,,2134 Ardis Dr,,San Jose,CA,95125,US
+469,Stephen,Swanson,,,12000 71st Place North,,Maple Grove,MN,55369,US
+470,Paul,Shiple,,,4124 State Route 600,,Gibsonburg,OH,43431,US
+471,Robert,Lerose,,,628 Meadowbrook Road,,Uniondale,NY,11553,US
+472,Gordon,Hopkins,,,1126 C St,,Fairbury,NE,68352,US
+473,Robert,Bly,,,31 Cheyenne Drive,,Montville,NJ,07045,US
+474,Louis,Valenti,,,625 Buffalo Ave,,LINDENHURST,NY,11757,US
+475,Earl,Wells,,,1400 Johnsonville Road,,Johnsonville,NY,12094,US
+476,Thomas,Nelson,,,1893 S Gwin,,McKinleyville,CA,95519,US
+477,Jason,Davis,,,317 S 5th St,,Burbank,CA,91501,US
+478,Paul,Riddell,,,Texas Triffid Ranch,2334 West Buckingham Road,Garland,TX,75042,US
+479,Curt,Snyder,,,37 Solar Way,,Morrisonville,NY,12962,US
+480,Alejandro,Riera,,,"844 W. Gunnison St., Apt. 2E",,Chicago,IL,60640,US
+481,Rod,Searcey,,,36 Meadow Avenue,,Cornwall-on-Hudson,NY,12520,US
+482,Rick,Ollerman,,,61 Forest Glen Road,,Littleton,NH,03561,US
+483,John,Speakman,,,P.O. Box 1424,,Travis AFB,CA,94535,US
+484,Steven,Barber,,,1061 E CLAIBORNE DR,,LONG BEACH,CA,90807,US
+485,Michael,Devitt,,,8410 NW Beech Street,,Kansas City,MO,64153-1654,US
+486,Jennifer,Kelley,,,3609 Davis Street,,Skokie,IL,60076,US
+487,Ronald A,Lee,,,3037 High Rigger Dr.,,Nashville,TN,37217,US
+488,David,Dunn,,,3904 Oak Park Circle,,Waterloo,IA,50701,US
+489,Joan,Zuckerman,,,17 Barnsley Crescent,,Mt. Sinai,NY,11766,US
+490,Galen A,Tripp,,,I.O.O.P.N.G.A.T.,1724 Pierce St.,San Mateo,CA,94403,US
+491,John,Spinetti,,,361 West Side Road,,Goshen,CT,06756-1239,US
+492,Stuart,Somershoe,,,40711 North Robinson Drive,,Anthem,AZ,85086,US
+493,Robert,Roehm,,,2127 Eastern Pkwy Apt 1,,Louisville,KY,40204,US
+494,Michael,Zuzel,,,245 Deborah Drive,,Talent,OR,97540,US
+495,Joseph,Walker,,,3650 E Tamarron Dr,,Bloomington,IN,47408-2822,US
+496,Todd,Cassel,,,6126 W. Spur Drive,,Phoenix,AZ,85083,US
+497,martha,hart,,,21781 Ventura Boulevard,,woodland hills,CA,91364,US
+498,John,Betancourt,,,6520 80th St,,Cabin John,MD,20818,US
+499,Peter,Rosengarten,,,46 Willowbrook Drive,,Springfield,MA,01129,US
+500,Lars,Klores,,,11 W. Masonic View,,Alexandria,VA,22301,US
+501,Jason,Quinn,,9025262266,79 Clementsport Rd. P.O.Box 126,,Clementsport,Nova Scotia,B0S 1E0,CA
+502,Sven,Magotsch,,491721343128,Suhrfeldstr. 14,,Bremen,,28207,DE
+503,Aron,Insinga,,,41 Dublin Ave.,,Nashua,NH,03063,US
+504,Gary,Clark,,,79 Broken Circle,,Davis,CA,95618,US
+505,David,Loftus,,,3939 SW Bond Ave.,,Portland,OR,97239,US
+506,David,Kavin,,,848 North McCadden Place,,Los Angeles,CA,90038,US
+507,Michael,Dobkins,,,PO Box 665,,Seal Beach,CA,90740,US
+508,Scott V.,Norris,,,2325 Cogswell Drive,,Lansing,MI,48906-3614,US
+509,Bruce,Farr,,,4608 Morris Court,,Santa Rosa,CA,95495,US
+510,james,durante,,,210 n van buren st,,e dundee,IL,60118,US
+511,Maria,Zambrana,,,P.O. Box 168,,Garden,MI,49835,US
+512,Joel,Cotter,,,22 Chateau Place,,Asheville,NC,28805,US
+513,Richard,Moore,,,4203 Owens St,,Wheat Ridge,CO,80033,US
+514,Andy,Walsh,,403777514,Walshy Creative,1/22 cremorne road,sydney,NSW,2090,AU
+515,Steven,Showfer,,,40802 Lenox Park Drive,,Novi,MI,48377,US
+516,George,Beahm,,,4759 Winterberry Ct,,Williamsburg,VA,23188-7254,US
+517,Chris M.,Barkley,,,10864 Lake Thames Drive,,Cincinnati,OH,45242,US
+518,Laura,Buffard,,,1261 Lakeside Dr. Apt. 2203,,Sunnyvale,CA,94085,US
+519,Dirk,Manning,,,27100 Oakmead Drive,,Perrysburg,OH,43551,US
+520,Jeffrey,Barnes,,,1907 Constitution Drive,,Fairmont,WV,26554,US
+521,Frank,Andrews,,,Ecolab Inc,370 Wabasha St,Saint Paul,MN,55102,US
+522,Robb,McAllister,,,N9877 Abbey Road,,Crivitz,WI,54114,US
+523,Gary,Wallen,,,75 Mountain Gate Road,,Ashland,MA,01721,US
+524,D. Geordie,Howe,,604-941-0708,2955 Keets Drive,,Coquitlam,British Columbia,V3C 4S6,CA
+525,Richard,Katze,,,52 Phelps Rd,,Framingham,MA,01702,US
+526,Tuan,Vu,,,9621 Reseda Blvd. #203,,Northridge,CA,91324,US
+527,Kate,Savage,,,84 Commonwealth Ave,,Dedham,MA,01016,US
+528,Sandra,Odell,,,2880 NE 72nd St.,,Bremerton,WA,98311,US
+529,Colleen,Lashway,,,6121 Pahukula Pl,,Honolulu,HI,96821,US
+530,Jon,Manzo,,,Hanson & Manzo,6808 University Avenue,Middleton,WI,53562,US
+531,Nicholas,Mamatas,,,2447 Derby Street,,Berkeley,CA,94705,US
+532,Bill,Burns,,,23 Kensington Ct,,Hempstead,NY,11550,US
+533,Thomas,Randall,,,8707 Victoria Road,,Springfield,VA,22151,US
+534,Thomas,Kucera,,(204)261-3974,31 Wadham Bay,,Winnipeg,Manitoba,R3T 3K2,CA
+535,Terence,Chua,,+65 90265163,1 Ang Mo Kio Avenue 9,,Singapore,,569758,SG
+536,Alison,Zernik,,,3325 Culloden Way,,Birmingham,AL,35242,US
+537,William,Wright,,61395340163,1 Park Street,,St Kilda West,Victoria,3182,AU
+538,Steve,Davidson,,,4125 8th Court,,Lantana,FL,33462,US
+539,Eric,Hart,,5521996427073,Rua Almirante Salgado 365 apto 403,,Rio de Janeiro,RJ,22240-170,BR
+540,Jonathan K.,Stephens,,905-664-6640,14 Randall Ave.,,Stoney Creek,Ontario,L8G 1W5,CA
+541,Robert,Scheffel,,,20 Clearview Dr,,Spencerport,NY,14559-1118,US
+542,Wendy,Mackey,,,"Cushing Memorial Library, Texas A&M",5000 TAMU,College Station,TX,77843-5000,US
+543,Paul,Foth,,,7107 Bryant Ave N,,Brooklyn Center,MN,55430-1207,US
+544,John,Corsetti,,,734 Centervale Dr.,,Kissimmee,FL,34747,US
+545,John,Gillespie,,,Popcorn Packers,25 Route 31 South PMB 1006,Pennington,NJ,08534,US
+546,Walter,Cuirle,,,3017 Fayette Rd,,Kensington,MD,20895,US
+547,Joe,Morris,,,741 Ponce de Leon Ct Apt 16,,Atlanta,GA,30308,US
+548,George R.R.,Martin,,,102 San Salvador,,Santa Fe,NM,87501,US
+549,David,Ray,,,13230 SE 55th Pl.,,Bellevue,WA,98006,US
+550,Ian,Hagemann,,,1136 13th Ave Apt 108,,Seattle,WA,98122,US
+551,John,Yankovich,,,7 Commander Court,,Palm Coast,FL,32137,US
+552,Susan,Barrafato,,,2936 SW 9th Place,,Cape Coral,FL,33914,US
+553,Steve,Richards,,,6 Tall Tree Way,,Georgetown,MA,01833,US
+554,Patrick,Hulman,,,5189 davantry Drive,,Dunwoody,GA,30338,US
+555,Kenneth,Kretzer,,,475 Delfrate Rd.,,Huntington,VT,05462,US
+556,Mike,Ciaraldi,,,10 Fenwick St,,Worcester,MA,01602,US
+557,Nick,Wineriter,,,9950 SW 102nd Place,,Ocala,FL,34481,US
+558,Thomas,Galloway,,,2205 Bridgepointe Pkwy,,San Mateo,CA,94404,US
+559,Craig,Moran,,,2120 Vermont Ave NW,,Washington,DC,20001,US
+560,Robert J,Whitaker,,,5482 Hay Poinnt Landing,,Smyrna,DE,19977,US
+561,carl,jurgens,,,76 south shores drive,,decatur,IL,62521,US
+562,Janice,Eisen,,,2510 SE 58th Ave,,Portland,OR,97206-1439,US
+563,Dennis,Henley,,,6343 N Minnehaha Ave,,Chicago,IL,60646-4120,US
+564,Jay,Tracy,,079 755 7217,Im Heuried 58,,Zurich,,8055,CH
+565,james,killough,,,4986 dowling cove,,Memphis,TN,38118,US
+566,Russell,Andrew,,,5105 Dominica Lane,,Fort Worth,TX,76244,US
+567,dono,doni,,,sansan 12,,san diego,CA,92110,US
+568,Kathryn,Hollander,,,2012 W Rogers Ave,,Baltimore,MD,21209,US
+569,Melissa,Hicks,,,10 Milton DR,,WYNDHAM VALE,VIC,3024,AU
+570,Sarah,Cuypers,,,Eikenlei 7,,Brasschaat,,2930,BE
+571,Shauna,Forrister,,,Box 834,,Outlook,SK,S0L2N0,CA
+572,Andrea,Budac,,,149 Foxboro Way,,Sherwood Park,Alberta,T8A 5Y6,CA
+573,Anne,Vespry,,,114 Viewmount Drive,,Ottawa,Ontario,K2G 3B7,CA
+574,Daniel,Hall,,,702-1343 Hollis Street,,Halifax,Nova Scotia,B3J 1T8,CA
+575,Erin,Kowalski,,,9331 101A Avenue NW,,Edmonton,AB,T5H0C4,CA
+576,Corinna,Roeder,,,Sachsenstr. 28a,,Oberhausen,,46149,DE
+577,Anke,Wehner,,,Goltsteinstr. 146 Souterrain,,Köln-Bayenthal,,50968,DE
+578,Daniël,Ravia,,,Vendelhof 10,,Schiedam,,3119DM,NE
+579,Patricia,Riley,,,Woudstraat 3,,Gouda,,2802KK,NE
+580,Jalea,Clements,,,Valley View Weavers Close,,Dursley,,GL11 4LR,UK
+581,Jaimie,Vandenbergh,,,13 Perseverance Street  Baildon,,Shipley,,BD17 6LZ,UK
+582,Paul,Castle,,,512 Clifton Road,,Aberdeen,,AB24 4EL,UK
+583,Marshall,McGowan,,,P. O. Box 750563,,Petaluma,CA,94975,US
+584,Sigrid,Ellis,,,2182 DUDLEY AVE,,SAINT PAUL,MN,55108,US
+585,Sara,Glassman,,,1503 Valley Ave,,Birmingham,AL,35209-1205,US
+586,Kelly,Dunlap,,,5564 MARSHALL ST.,,OAKLAND,CA,94608,US
+587,David,Northover,,,2529 Horsham Rd Apt K11,,Hatboro,PA,19040,US
+588,Shawna,Jacques,,,20221 Aurora Ave N Apt 311,,Shoreline,WA,98133,US
+589,Kisha M,Delain,,,6211 Carol Dr NE,,Fridley,MN,55432,US
+590,Thomas,Gryn,,,4106 Brewster Way,,Waldorf,MD,20601,US
+591,Jeliza,Patterson,,,12345 Lake City Way NE # 369,,Seattle,WA,98125-5401,US
+592,Paul,Grzelak,,,350 Fifth Street,,South Amboy,NJ,08879,US
+593,Lorraine,Thomas,,,11A Jay St #2,,Cambridge,MA,02139,US
+594,Shelley,Kennon,,,1927 Windy Hill,,Kirkwood,MO,63122,US
+595,Cindy,Deichmann,,,6701 DELMAR BLVD,,ST LOUIS,MO,63130,US
+596,Laura,Watkins,,,2211 Blake St,,Berkeley,CA,94704,US
+597,Jenn,Mercer,,,Jenn Mercer Translation,7531 Mine Valley Rd,Raleigh,NC,27615,US
+598,Jessica,Tuttle,,,1283 4th St,,Blaine,WA,98230-5004,US
+599,Elyse M.,Grasso,,,1192 Red Ash Ln,,Boulder,CO,80303-9500,US
+600,Beth,Zyglowicz,,,4819 Crestview Ave,,Indianapolis,IN,46205,US
+601,Mary,Cox-Marcellin,,,3457 Dragoo Park Dr.,,Modesto,CA,95350,US
+602,Melissa,Carr,,,13 Royal Crest Dr. #2,,Marlborough,MA,01752,US
+603,Honey,Clark,,,322 Collegeville Rd,,Collegeville,PA,19426,US
+604,Emily,Weichbrod,,,1729 14th st,,Monroe,WI,53566,US
+605,Karen,Kisner,,,438 Raymond Ave,,San Jose,CA,95128,US
+606,Jennifer,Murphy,,,500 WASHINGTON ST APT 508,,QUINCY,MA,02169,US
+607,Lily,Connors,,,4993 Proctor Road,,Castro Valley,CA,94546,US
+608,Elizabeth,Janes,,,PO Box 482,,Canaan,NY,12029-0482,US
+609,Rachel,Scott,,,Unit 15281 Box 1002,,APO,AP,96205,US
+610,Sophia,Asbury,,,2902 E Rosser Ave Apt 12,,Bismarck,ND,58501,US
+611,Jacque,Howell,,,1401 61st St. S,,Gulfport,FL,33707,US
+612,Spencer,Hill,,,502 Indian Rock Rd,,Lebanon Church,VA,22641,US
+613,Daniel,Sugalski,,,6 HAMLET ST,,NEWTON,MA,02459,US
+614,Sarah,Frost,,,231 29th St Apt. 26,,Oakland,CA,94611,US
+615,Sirius,Books,,,5757 Morse Drive,,Oakland,CA,94605,US
+616,Kelly,Henley,,,12201 Conrad Rd.,,Austin,TX,78727,US
+617,Kristine,Kearney,,,1175 Peachtree St NE Ste 1425,,Atlanta,GA,30361-3556,US
+618,Katherine,Siemon,,,102 Commercial Ave Unit 1,,New Brunswick,NJ,08901,US
+619,Wendy,Ashmun,,,506 29th Ave,,Seattle,WA,98122,US
+620,Jennifer,Smith,,,9315 W Haven NW,,Albuquerque,NM,87114,US
+621,Amy,Streifel,,,2914 SW 214th Ave,,Aloha,OR,97003-1335,US
+622,Carol,Guess,,,815 Bluebird Cir,,Mays Landing,NJ,08330,US
+623,Nancy,Kindraka,,,820 CHEROKEE AVE,,ROYAL OAK,MI,48067,US
+624,Heather,Murphy,,,1714 Ella Street,,Cincinnati,OH,45223,US
+625,James,Birdsall,,,407 Reiten Rd,,Kent,WA,98030,US
+626,Celaine,Prezel,,,2934 Cascade Way,,Gainesville,GA,30504,US
+627,Otter Elizabeth,Perry,,,2020 Cambridge,,Montrose,CO,81401,US
+628,Stolze,Freelance,,,1465 Ashton Court,,Aurora,IL,60504,US
+629,Cindy,Misenhimer,,,1882 BAYLEY DR APT 173,,LAFAYETTE,IN,47905,US
+630,Joanna,Staebler-Kimmel,,,4114 NE 14th Pl Unit A,,Renton,WA,98059,US
+631,Michael,Avinger,,,116 Hudson Hills Rd.,,Pittsboro,NC,27312,US
+632,Linda,Sims,,,78 Brookview Lane,,Pottstown,PA,19464-2993,US
+633,Erica,Werfel,,,9602 Sutherland Rd,,Silver Spring,MD,20901,US
+634,Fei,Leung,,,330 W 20th Street,,Long Beach,CA,90806,US
+635,Amy,Sykes,,,2741 Brantley Drive,,Apex,NC,27539,US
+636,Amanda,Mills,,,66 Harrison Dr,,Daleville,AL,36322,US
+637,Harold,Hotchkiss,,,4103 Canterbury Dr.,,Erie,PA,16506,US
+638,Laura,Helton,,,2472 Forest Leaf Pkwy,,Wildwood,MO,63011,US
+639,Marian,Collentine,,,2555 Glendale Circle,,Smyrna,GA,30080,US
+640,Constance,Anderson,,,956 N 42nd St  Unit C,,Seattle,WA,98103,US
+641,Brooks,Moses,,,198 College Ave.,,Mountain View,CA,94040,US
+642,Catherine,Ezell,,,357 River Bluff Dr. W.,,Manchester,TN,37355,US
+643,David,Aquilina,,,34 Cedar St #2,,Malden,MA,02148,US
+644,Sulis,Minerva,,,Aquae Sulis Soaps,570 Oakridge Way,Greenwood,IN,46142,US
+645,Edith,St John,,,220 Montgomery Ste 448,,San Francisco,CA,94104,US
+646,Amanda,Shapiro,,,1951 9th Ave,,Oakland,CA,94606,US
+647,Jay,Aldrich,,,621 E Dale St,,Colorado Springs,CO,80903,US
+648,Ralph,Melton,,,216 Bevington Rd,,Pittsburgh,PA,15221,US
+649,Lee,Billings,,,3715 Ascot Lane,,Houston,TX,77092,US
+650,Heather,Rasmussen,,,400 SOUTH ST,,FALL RIVER,WI,53932,US
+651,Kathryn,Taylor,,,765 Iris Ave,,Sunnyvale,CA,94086,US
+652,Pamela,Kryglik,,,2613 Rohe Drive,,Kingsville,MD,21087,US
+653,Paige,Morgan,,,5759 SW 58th Terrace,,Coral Gables,FL,33143,US
+654,Verna,Burt,,,PO BOX 893,,KAUFMAN,TX,75142-0893,US
+655,Shannon,Archambeault,,,2425 Carrington Way SE,,Marietta,GA,30067-7115,US
+656,Jamie,Graham,,,70 Morse Place,,Burlington,VT,05401,US
+657,Caroline,Zaworski,,,2928 NW Spurry Pl,,Corvallis,OR,97330,US
+658,Seng,Lee,,,1301 Fallen Acorn Cir,,CARY,NC,27519,US
+659,Cynthia,Sperry,,,114 Park Ave,,Watertown,NY,13601,US
+660,Nancy,Hansen,,,4201 12th Ave S,,Minneapolis,MN,55407-3215,US
+661,David,Garrett,,,P. O. Box 5836,,Midlothian,VA,23112,US
+662,Brian,Young,,,315 NE 57th St,,Seattle,WA,98105,US
+663,Valeria,Webb,,,1900 Sunshine Terrace SE,,Albuquerque,NM,87106,US
+664,Kristina,Marshall,,,3110 Woods Cove Ln,,Woodbridge,VA,22192-1137,US
+665,David,Bishop,,,724 N Senita Way,,Eagle,ID,83616,US
+666,Jennifer,Porter,,,"520 Pike Street, Suite 1415 c/o Whittier Trust Company",,Seattle,WA,98101,US
+667,Corin,Anderson,,,1218 Quince St.,,San Mateo,CA,94402,US
+668,Hope,Mirendil,,,3594 Voyager Cir,,San Diego,CA,92130,US
+669,Peter,Eichman,,,9506 Muirkirk Rd Apt T2,,Laurel,MD,20708,US
+670,Garret,Reece,,,5217 Old Spicewood Springs Rd Apt 1205,,Austin,TX,78731,US
+671,Douglas,Henke,,,13302 Amber Lodge Ln,,Houston,TX,77083,US
+672,Lacinda,Mennenga,,,15208 474th Ave SE,,North Bend,WA,98045,US
+673,Jenny,Rowland,,,2935 S Fish Hatchery Road #143,,Madison,WI,53711,US
+674,Anne,Williams,,,5506 Rudy Lane,,Fredericksburg,VA,22407,US
+675,Carmen,Phillips,,,33 westminster ave,,arlington,MA,02474,US
+676,Carrie,Miller,,,3131 Sheffield Place,,Concord,CA,94518,US
+677,Carol,Hewett,,,107 COOPER ST,,GLENS FALLS,NY,12801,US
+678,Jenna,Cowan,,,3679 OLD KELLY ROAD,,LOCKHART,TX,78644,US
+679,Sarah,Heile,,,113 Brigham St Unit 5F,,Hudson,MA,01749,US
+680,lex,nakashima,,,9337 Laurel Canyon Blvd,,Pacoima,CA,91331,US
+681,David,Cafaro,,,8330 Wesleyan Street,,Vienna,VA,22180,US
+682,Eve,Blair,,,1611 Winchester Rd NE,,Huntsville,AL,35811,US
+683,Elizabeth,Boskey,,,60 Clyde St # 4,,Somerville,MA,02145-3515,US
+684,Brenda,Flynn,,,18 Chestnut Street,,Stoneham,MA,02180,US
+685,Zach,Hodge,,,9220 Eastwood Ave,,Crossroads,TX,76227,US
+686,Gwendolyn,Exner,,,1015 Lexington Ave,,Greensboro,NC,27403-2923,US
+687,Elizabeth,Cole,,,3300 S. Gillenwater,,Flagstaff,AZ,86005,US
+688,Emily,Turek,,,2225 Allium place,,West Salem,OH,44287,US
+689,Miranda,Chavez,,,PO Box 1770,,Ranchos De Taos,NM,87557,US
+690,Brenda,Appleby,,,280 Alma Drive,,Hazelwood,MO,63042,US
+691,Erin,Giglio,,,2601 Penny Lane Apt 303,,AUSTIN,TX,78757,US
+692,Caroline,Herritt,,,301 W Sweet Ave Apt 12,,Moscow,ID,83843-2394,US
+693,Lisbeth,Jorgensen,,,1200 Landington Ave,,Gwynn Oak,MD,21207,US
+694,Sarah,Jones,,,395 Freeport Blvd Suite 18,,Sparks,NV,89431,US
+695,Matthew,Johnson,,,8044 S 118th St,,Seattle,WA,98178-3852,US
+696,Elisheba,Trinity,,,PO Box 3396,,Edgewood,NM,87015,US
+697,Claire,Miller,,,2131 Lakeview Dr. Apt. 1002,,Sebring,FL,33870,US
+698,Adkins,Books,,,4625 Karla Circle,,Conley,GA,30288-2202,US
+699,Chaz,Boston Baden,,,4804 E Tanglewood Ave,,Anaheim,CA,92807-1020,US
+700,Sarah,Iverson,,,1302A Summit Ave Oshkosh,,Oshkosh,WI,54901,US
+701,Nathaniel,Klinger,,,410 Center St PO Box 812,,Washington Grove,MD,20880,US
+702,Hugh,Eckert,,,810 N. Abingdon St.,,Arlington,VA,22203,US
+703,Jennifer,Bradshaw,,,708 Westwinds Dr Apt 5,,Iowa City,IA,52246,US
+704,Nicola,Fedorka,,,3018 Riverview Court,,Hopewell,PA,15001,US
+705,Selale,Kozanli,,,928 SE 14th Terrace,,Deerfield Beach,FL,33441,US
+706,Samuel,Hanes,,,2155 Stanhope Ln,,Reno,NV,89502-6547,US
+707,Martha,White,,,1265 Evergreen Dr.,,Cardiff,CA,92007,US
+708,Sherilyn,Petterson,,,2811 Ashland Drive,,Roseville,CA,95661,US
+709,Kathryn,Anderson,,,1854 Thurston Ave NE,,Olympia,WA,98506-4653,US
+710,Carmel,Maclachlan,,,14601 North Bybee Lake Court Suite NZ2895266,,Portland,OR,97203,US
+711,Seth,Blumberg,,,Metal Fatigue LLC,34173 Quaker Valley Ln.,Farmington Hills,MI,48331,US
+712,Catherine,Mahan,,,504 Folsom Lane,,Morrisville,NC,27560,US
+713,David,Ackermann,,,344 Cook Avenue East,,Saint Paul,MN,55130,US
+714,Rebecca,Altes,,,249 Fisk Street,,Pittsburgh,PA,15201,US
+715,Claudia,Brittenham,,,5410 S KIMBARK AVE,,CHICAGO,IL,60615-5208,US
+716,Christopher,Sanner,,,813 Anne Street,,Leesburg,VA,20175,US
+717,Jennifer,Friedrichsen,,,401 8th St,,New Glarus,WI,53574-9780,US
+718,Tracy,Latimer,,,39 Uilani St.,,Kihei,HI,96753,US
+719,Nancy,Barber,,,1506 Diamond Head Drive,,Decatur,GA,30033-2329,US
+720,Solomon,Foster,,,409 Nakoma dr,,Midland,MI,48640,US
+721,Heather,Valli,,,110 B Estes Drive Extension,,Carrboro,NC,27510,US
+722,Ann,Chatham,,,35 Patapsco Rd,,LINTHICUM,MD,21090-1607,US
+723,Karen,Klutzke,,,13109 Cheval Court,,Carmel,IN,46033,US
+724,Austyn,Hill,,,1530 Sylvan Way,,Louisville,KY,40205,US
+725,Jonathan,Ennis,,,619 Clifford Street,,Allentown,PA,18103,US
+726,Sarah,Norman,,,501 N. 18 St.,,Escanaba,MI,49829,US
+727,Jason,Butcher,,,1331 St James Pl,,Chelsea,MI,48118,US
+728,A K,Dawson,,,5802 Marilyn Dr,,Austin,TX,78757,US
+729,Jill,Flegg,,,c/o Katherine Barrett 55 Pratt St,,Rouses Point,NY,12979,US
+730,Erin,Stathis,,,30 SOLAR WAY,,GREENFIELD,MA,01301,US
+731,Cynthia,Rowen,,,288 Oak Tree Drive,,Santa Rosa,CA,95401,US
+732,Heather,Hofshi,,,7991 June Lake Dr,,San Diego,CA,92119,US
+733,david,barker,,,1711 amelia,,columbia,MO,65201,US
+734,Geri,Sullivan,,,37 Monson Rd,,Wales,MA,01081-9743,US
+735,Jennifer,Simonovich,,,16 NE 8th St,,Gainesville,FL,32601,US
+736,Abigail,Oliver,,,405 Science Drive,,Moorpark,CA,93021,US
+737,Amy,Dement,,,116 Alabama Ave,,Carrboro,NC,27510,US
+738,Michael,Arnell,,,308 KETCH CV,,HERMITAGE,TN,37076,US
+739,Janet,Lyles,,,611 Ash St.,,Holly,MI,48442,US
+740,Hannah,DuBose,(none),(N/A),502 Lynetree Dr,,West Chester,PA,19380,US
+741,Andrew,Millard,,,906 Division Ave S # 206,,Grand Rapids,MI,49507-1099,US
+742,David,Grubbs,,,75 Nashua Rd,,Groton,MA,01450,US
+743,Ron,Hedges,,,484 Washington Ave.,,Hackensack,NJ,07601,US
+744,Heather,Nicoll,,,9 Chandler Road,,Andover,MA,01810,US
+745,barry,adelman,,,29 denison court,,groton,CT,06340,US
+746,,"The Lotts Agency, Inc.",,,68 Jay Street Suite 201,,Brooklyn,NY,11201,US
+747,Scott,Coon,,,22404 Liberty Bell Road,,Calabasas,CA,91302,US
+748,Leo Byrne,Jenicek,,,526 E. 20th St. Apt 8A,,New York,NY,10009,US
+749,Gordon,Adams,,,640 Eastbrook Circle,,Sacramento,CA,95835,US
+750,SCOTT,SCHUMACK,,,3218 39TH AVE S,,MINNEAPOLIS,MN,55406-2212,US
+751,Terry,Cook,,,205 Pacific Ave.,,Alameda,CA,94501,US
+752,Jerome,Scott,,,1010 E. Acacia Ave.,,El Segundo,CA,90245,US
+753,Walter,Farrell,,,PO Box 448,,Northport,MI,49670,US
+754,Jessi,Malatesta,,,Ms.,915 Whittington Way,ALPHARETTA,GA,30004,US
+755,ROBERT,KERN,,,64-27 ELIOT AVE.,,MIDDLE VILLAGE,NY,11379,US
+756,Barbara,Tennison,,,221 Selrose Lane,,Santa Barbara,CA,93109,US
+757,,Amazon,,,N/A,,N/A,AA,00000,US
+758,,Ziesings.com,info@ziesings.com,,PO Box 76,,Shingletown,CA,96088,US
+759,Andrew,Bean,,2076254545,MGRWK,55 Loudoun Road,St.Johns Wood,London,NW8 0DL,GB
+760,YOANA,YOTOVA,,,18440 N 68TH ST APT 3090,,PHOENIX,AZ,85054,US
+761,John,Willson,,,Eagle Harbor Book Co,157 Winslow Way E,Bainbridge Island,WA,98110,US
+762,Jonathan,Ostrowsky,,,737 Chestnut Street,,Newton,MA,02468,US
+763,Irwin,Gaines,,,24W651 Lakewood Dr,,Naperville,IL,60540,US
+764,Angel,Onesty,,,112 Rosewood Ct.,,Palm Harbor,FL,34685,US
+765,Jennifer,Dean,,,4 Tucker Park,,Pepperell,MA,01463,US
+766,,Barnes & Noble,traffic_group@bn.com,0000000000,1 Barnes & Noble Way - Suite B,,Monroe Township,NJ,08831,US
+767,,University Book Store,booksdata@ubookstore.com,206-634-3400,4326 University Way NE,,Seattle,WA,98105,US
+768,Roger,Cox,,,2418 Old Route 422 E,,Fenelton,PA,16034,US
+769,Laura,LaRochelle,,,19 Carver Avenue,,Plymouth,MA,02360,US
+770,Brenda,Coleman,bcoleman@acgov.org,,1200 W Winton Ave #92,,Hayward,CA,94545,US
+771,,Uncle Hugo's Science Fiction Bookstore,unclehugo@aol.com,,2716 E 31st St,,Minneapolis,MN,55406-1923,US
+772,Benjamin,Wolfe,,,45 Trowbridge St Apt 3C,,Cambridge,MA,02138,US
+773,Corella,Whatley-Scott,,,702 Meridian Ave,,S Pasadena,CA,01030,US
+774,Lisa,Heermann,,,153 S Maple Ct,,Palatine,IL,60067,US
+775,Terry,Neill,,,1166 Slater Road,,New Britain,CT,06053,US
+777,,Follett School Solutions,,,1340 Ridgeview Drive,,McHenry,IL,60050-7548,US
+778,Justin,Sluyter,,,1312 Golf Club Rd,,Las Cruces,NM,88011,US
+779,Edmund,Boys,,,330 Haven Ave Apt Gh,,New York,NY,10033-5356,US
+780,Barney,Dannelke,,,319 North 8th Street,,Allentown,PA,18102,US
+781,Paul,Gamache,,250-381-7812,1000 Burnside Rd W,,Victoria,BC,V8Z 1N3,CA
+782,Peter,Ikin,,243902958,PO Box 197,,Budgewoi,NSW,2262,AU
+783,Maggie,Thompson,,,P.O. Box 85,,Iola,WI,54945,US
+784,Deborah,Yerkes,,,"1520 Senate St.
+Apt. 111",,Columbia,SC,29201,US
+785,Joseph,Straczynski,,,17555 Embassy Drive,,Encino,CA,91316,US
+786,Mark,Zimmer,,,7405 Lindemann Trl,,Madison,WI,53719,US
+787,chris,ryall,,,11574 Cohansey Rd,,San Diego,CA,92131,US
+788,Terry,Pagitt,,,4942 Michael John Road,,Denton,TX,76210,US
+789,THEODORE,ADAMS,,,13191 SUNSET POINT WAY,,SAN DIEGO,CA,92130,US
+790,,DreamHaven Books,greg@dreamhavenbooks.com,612-823-6161,2301 E 38th St,,Minneapolis,MN,55406,US
+791,Duane,Swierczynski,,,275 S. 3rd St. #305,,Burbank,CA,91502,US
+792,MARK,OWENS,,,2670 SANTIGO AVE. SE,,GRAND RAPIDS,MI,49546,US
+793,Jason,Ridler,,,2122 9th Street,,Berkeley,CA,94710,US
+794,Jarett,Kobek,,,5419 Hollywood Blvd Ste C-231,,Los Angeles,CA,90027,US
+795,Jack,Skillingstead,,,4429A 44th Avenue Southwest,,Seattle,WA,98116,US
+796,Merja,Jokinen,,358405138873,Metsurintie 27 C 20,,Kuopio,,70150,FI
+797,HENRY,WAGNER,,,131 EAST MAIN STREET,,ROCKAWAY,NJ,07866,US
+798,Maryellen,Walsh,,,106 Maryland Street,,Marshfield,MA,02050,US
+799,John,Winkelmn,,,629 Innes Street NE,,Grand Rapids,MI,49503,US
+800,Tom,Dolezal,,,1442 Chardonnay Drive,,Houston,TX,77077,US
+801,Jill,Lewis,,,14109 Stonecutter Dr,,North Potomac,MD,20878,US
+802,David,Mulligan,,,229 Westover Drive,,Cherry Hill,NJ,08034-2762,US
+803,Julianne,ALBERT,,,6529 Fall River Dr.,,San Jose,CA,95120,US
+804,Clifford,Adams,,,291 River Run Circle,,Sacramento,CA,95833,US
+805,James,Schneider,,,4686 Amherst Drive,,"Fairbanks,",AK,99709,US
+806,Philip,Elliott,,,4760 Newcomb dr,,Baton rouge,LA,70808,US
+807,Dea,Cook,,,1660 Morgan Walk,,Holly Springs,GA,30115,US
+808,Mark,Turner,,,950 7th Avenue,,Redwood City,CA,94063,US
+809,Vincent,Docherty,,31622958839,Koninginnegracht 75a,,Den Haag,,2514AH,NL
+810,Christopher,Shearer,,,1757 Kings Arms Ct,,New Cumberland,PA,17070,US
+811,Joshua,Dinges,,,1223 Stonecreek Dr,,Lawrence,KS,66049,US
+812,Timothy J,Wing,,,TWI,3 Delancey Street,Westfield,MA,01085-2415,US
+813,Lee,Orlando,,,64 East Peachtree Court,,Mount Laurel,NJ,08054,US
+814,Joey,Walker,,,5700 Kentwood Rd,,Knoxville,TN,37912,US
+815,Mayer,Brenner,,,6522 Whitworth Drive,,Los Angeles,CA,90035,US
+816,Christopher,English,,,"Lane & Associates, P.C.",2839 Hathaway Road,Richmond,VA,23225,US
+817,Donald,Blakeslee,,,890 S. Market St. Apt. 5,,Nanticoke,PA,18634,US
+818,Ira,Matetsky,,,45 Tudor City Place Apt 1910,,New YOrk,NY,10017,US
+819,Richard,Egan,,,71 Hawthorne Road,,Williamstown,MA,01267,US
+820,Joseph,Niedbala,,,"11 Underwood Park
+2",,Waltham,MA,02453-5076,US
+821,Scott,McKinley,,,30 Laurie Rd.,,Landing,NJ,07850,US
+822,James,Ward,,,305 E LASalle Ave Apt. C204,,South Bend,IN,46617,US
+823,Victoria,Schor,,,803 Hillsboro Drive,,Silver Spring,MD,20902,US
+824,Jonathan,Stewart,,,2636 Grand Avenue Apt. 331,,San Diego,CA,92109-4838,US
+825,Tom,Hensley,,,4602 Mary Ellen Ave.,,Sherman Oaks,CA,91423,US
+826,Dejan,Davidovic,,+61 435 073 902,"16 Hockley Terrace, Athelstone",,Adelaide,,5076,AU
+827,Robert,E.,,,6653 Sheffield Lane,,Willowbrook,IL,60527,US
+828,Phoebe,Gaughan,,,116 Mossoak Drive Apt. 2,,Dayton,OH,45429,US
+829,alan,blachman,,,1916 sandee crescent,,virginia beach,VA,23454,US
+830,Kelly,Doran,,,31419 54th Ave S,,Auburn,WA,98001,US
+831,Saundra,Ciccarelli,,,3240 Rushes Avenue,,Panama City,FL,32405-2789,US
+832,Jonathan,Head,,61431130672,342  Alison Road,,COOGEE,Nsw,2034,AU
+833,Keith,Ferrell,,,And Then Some!,504 Glade Farms Dr.,Glade Hill,VA,24092,US
+834,Robert,Brittingham,,,3 Westover Rd.,,Fort Worth,TX,76107,US
+835,Sarah,Ennis,,uk 07479552651,8 West Shore Inn street,,Tayport,Fife,DD6 9BN,GB
+836,Jennifer,Getty,,,7533 Bloomington Ave S,,Richfield,MN,55423,US
+837,,Midwest Library Service,buyer@midwestls.com,314-739-2999,11443 St Charles Rock Road,,Bridgeton,MO,63044-2789,US
+838,mikel,son,,,c7 blok h4,,portland,OR,97230,US
+839,Orson Scott,Card,,,401 Willoughby Blvd.,,Greensboro,NC,27408,US
+840,Richard,Hendricks,,,DeWitt Ross & Stevens,"DeWitt Ross & Stevens
+2 East Mifflin Street, Suite 600",Madison,WI,53703,US
+841,Penelope,Brown,,,11618 N Fairwood Drive,,SPOKANE,WA,99218,US
+842,Josh,Olson,,,2362 Hollyridge Dr.,,Los Angeles,CA,90068,US
+843,Mike,Strider,,,po box 1471,,Shallotte,NC,28459,US
+844,Orin,Bigman,,,21 Bel Air Drive,,Orinda,CA,94563-3221,US
+845,Howard,Elliott,,,218 South Main Street,,Findlay,OH,45840,US
+846,Peter,Wrobel,,,604 Mossy Point,,Mt. Juliet,TN,37122,US
+847,Michael,Crozier,,01302 738382,Crozier Jones,9/13 thorne Road,Doncaster,South Yorkshire,DN1 2HJ,GB
+848,Gene,Bundy,,,Eastern New Mexico University,"1500 South Avenue K, Station 32",Portales,NM,88130,US
+849,Teresa,Jennings,,,2518 S. Gourley Place,,Boise,ID,83705,US
+850,Charles,Levy,,,4023 Brown Ave.,,Oakland,CA,94619-1510,US
+851,Raeka,Qiu,,173-0103-1767,S9-903 Dangdai MOMA 1 Xiangheyuan Rd,,Beijing,,100028,CN
+852,William,Feero,,,59 Killorin rd,,Watertown,CT,06795,US
+853,John,Glenn,,6046437197,202-675 Whiting Way,,Coquitlam,BC,V3J 3S3,CA
+854,veronique,fonck,,3256204878,peter benoitstraat 1,,kortrijk,,8500,BE
+855,phil,sejnowski,,,886 eastlawn dr.,,highland hts.,OH,44143,US
+856,Fred,Goldstein,,,9745 E Colfax Ave,,Denver,CO,80010,US
+857,Philip,Jacob,,,9952 Montour st,,Philadelphia,PA,19115,US
+858,Margo,Madson,,,6013 Loomis Street,,Lakewood,CA,90713,US
+859,Kai,Meyer,,22356853364,Raiffeisenstrasse 8,,Erftstadt,,50374,DE
+860,Lorenzo,Costantin,,,230 Remingtom Drive,,St Charles,IL,60175,US
+861,,Woodland Media,jan@bookshop.se,(201) 484 1998,For Uppsala English/ Skantrans,5 Logistics Dr Dock Doors 50-55,Kearny,NJ,07032-6550,US
+862,Carol,Shapira,,,2898 160th Place NE,,Bellevue,WA,98008,US
+863,Barbara,Kirchner,,4917629347760,Orchideenweg 31,,Bonn,,53123,DE
+864,Andrew,Duncan,,,38 Teaberry Lane,,Frostburg,MD,21532,US
+865,Harvey,Wright,,,4712 Tompkins Ave,,Oakland,CA,94619,US
+866,Maureen,Flora,,,4638 US Highway 42,,Cardington,OH,43315,US
+867,Nat,Segaloff,,,7950 Bellaire Avenue,,North Hollywood,CA,91605,US
+868,David,Gerrold,,,9420 Reseda Blvd  #804,,Northridge,CA,91324,US
+869,Whatever /,The Big Idea,,,9732 Horatio Harris Creek Road,,Bradford,OH,45308,US
+870,Alice,Lewis,,,680 Vernon St Apt 12,,Oakland,CA,94610,US
+871,Beth,Gwinn,,,PO Box 22817,,Nashville,TN,37202-2817,US
+872,Mike,Resnick,,,10547 Tanager Hills Drive,,Cincinnati,OH,45249,US
+873,Andrew,Porter,,,55 Pineapple St #3J,,Brooklyn,NY,11201-6846,US
+874,Rod,Searcey,,,3642 Arbutus Street,,Palo Alto,CA,90303,US
+875,Lee & Lois,Cohen,,,1525 El Rito,,Glendale,CA,91208,US
+876,Jane,Jewell,,,218 Washington Ave,,Chestertown,MD,21620,US
+877,Harvard Book Store,Customer Orders,,,1256 Massachusetts Ave,,Cambridge,MA,02138,US
+878,Jason,Kemp,,,10657 Stanwell Pl,,San Diego,CA,92126,US
+879,Eleanor,Smith,,7875477731,60 Long Walk Road,,Aberdeen,,AB16 5QR,GB
+880,Alan,Robson,,299736335,10 Penlington Place,,Havelock North,,4130,NZ
+881,Amanda,Thornton,,,1267 Filbert Street Apt 9,,San Francisco,CA,94019,US
+882,Steve,Brown,,,Common Ground Dist.,115 FAIRVIEW RD,ASHEVILLE,NC,28803,US
+883,David,Davisson,,,1408 E. North St.,,Tampa,FL,33604,US
+884,Matthew F,Brandi,,+44 (0) 20 8882 4616,95 Selborne Road Southgate,,London,,N14 7DE,GB
+885,Brett,Taylor,,,556 Catoosa Rd,,Wartburg,TN,37887-4032,US
+886,D,Balme,,7742220385,7 Hollyshaw Terrace,,Leeds,,LS15 7BG,GB
+887,Diane,Walton,,780-907-4989,Variant Edition Comics & Culture,"10132 151 St NW,",Edmonton,Alberta,T5P 1T4,CA
+888,Dennis,Morrigan McDonough,,,"2628 Redwing Road, Apt. 10",,Fort Collins,CO,80526-2876,US
+889,Gerry,Bevan,,,401 Griffin Brook Drive,,Methuen,MA,01844,US
+890,michelle,warren,,,3 nome drive,,woodbury,NY,11797,US
+891,John,Thornton,,,891 Belmont Street,,Watertown,MA,02472,US
+892,Hamish,Bruce,,7949105892,45 mayfield road,,Edinburgh,,eh9 2nq,GB
+893,Michael,Deady,,,8 Ninth Street #502,,Medford,MA,02155,US
+894,,Borderlands Books,jfeldman@borderlands-books.com,415-824-8203,1740 Haight St,,San Fancisco,CA,94117,US
+895,Ed,Symkus,,,22 Dow Road,,West Roxbury,MA,02132,US
+896,John,Little,,5196329757,63 Robert Simone Way,,Ayr,ON,N0B1E0,CA
+897,Kevin,Lauderdale,,,4802 Erie St,,Annandale,VA,22003,US
+898,Mark,Sieber,,,194 W Lorengo Ave.,,Norfolk,VA,23503,US
+899,Charles,Knox,,,11150 Elk Run Road,,Chardon,OH,44024,US
+900,Elizabeth,Fallon,,,55 Littleton RD UNIT 12A,,Ayer,MA,01432,US
+901,Shalea,Rhodes,,,104 Forest Landing Drive,,GARNER,NC,27529,US
+902,Elizabeth,Todd,,780-381-9345,152 Brachett Crescent,,Fort McMurray,Alberta,T9K 1X1,CA
+903,Carolyn,French,,,2516 Vancouver Ave,,San Diego,CA,92104,US
+904,Joerg,Sicher,,49228550820,Bonner Comic Laden GmbH,Oxfordstr.17,Bonn,,53111,DE
+905,Daniel,Robichaud,,,10511 Harbor Canyon Dr.,,Humble,TX,77396,US
+906,Andrew,Kanik,,,107 Valley Forge Road,,Weston,,06883,US
+907,Jeffrey,Cochrane,,,21 Barnett St Apt D21,,New Haven,CT,06515,US
+908,John,Sisson,,,3565 Fenn St,,Irvine,CA,92614,US
+909,Douglas,Clark,,,The Learning Center,100 Student Success Center University of Missouri,Columbia,MO,65211,US
+910,Peter,Janes,,519-679-8100,1401-380 King St.,,London,Ontario,N6B 3L6,CA
+911,Bruce,Krobusek,,,5950 King Hill Drive,,Farmington,NY,14425,US
+912,Patricia,Masserman,,,19710 222nd Ave NE,,Woodinville,WA,98077,US
+913,Shield,Bonnichsen,,,5731 N Camino del Conde,,Tucson,AZ,85718,US
+914,Scott,Valeri,,,2125 Sherwood Ave,,Charlotte,NC,28207,US
+915,Ricky,Conner,,,245 Davis  Street,,Savannah,TN,38372,US
+916,Michael,Sweeney,,(780) 257-6800,9403 67 Ave NW,,Edmonton,Alberta,T6E 0N6,CA
+917,Mike,Jacka,,,8031 N 9th Ave,,Phoenix,AZ,85021,US
+918,Dan,Lombardo,,,4204 Greenwood Street,,Newbury Park,CA,91320,US
+919,Elizabeth,Woodley,,,9617 Staysail Ct,,Burke,VA,22015,US
+920,Stanley,Korwin,,,36W040 River Grange Rd,,Saint Charles,IL,60175,US
+921,Richard,Campbell,,,436 Smoky Cir,,Chula Vista,CA,91910,US
+922,William,Dennehy,,,1961,6819 Tahoe Pl.,El Cerrito,CA,94530,US
+923,Gary,Oliver,,,33689 SE Melody Ln,,Corvallis,OR,97333,US
+924,Bill,Horton,,,Mr.,145 Duncan Trail,Longwood,FL,32779,US
+925,Chris,Slater,,,"1695 Flowers Mill Drive, N.E.",,Grand Rapids,MI,49525,US
+926,Anthony,Adams,,,3942 N Delaware St,,Indianapolis,IN,46205,US
+927,Bob,Ingersoll,,,661 Azalea Drive,,Cleveland,OH,44143-2834,US
+928,Ryan,Liidemann,,905-216-1708,38 Market St,,Brampton,Ontario,L6X 1H5,CA
+929,Ron,Maas,,,"5014 42nd St, NW",,Washington,DC,20016,US
+930,Walter,Croft,,,7166 Surrey Pt,,Alpharetta,GA,30009-3276,US
+931,Carole,Keene,,,219 Roy St,,Houston,TX,77007-7244,US
+932,Andrew,Hackard,,,3735 Promontory Point,,Austin,TX,78744,US
+933,Roger,Burris,,,11935  E  20TH  ST,,Tulsa,OK,74128-6419,US
+934,Chris,Campbell,,419686260,The Big issue,125-127 Little Eveleigh St.,Redfern,New South Wales,2016,AU
+935,CHERYL,LYNN,,,104-51 109 STREET,,RICHMOND HILL,NY,11419,US
+936,john,palagyi,,,1665 Grandview Dr,,Hebron,KY,41048,US
+937,William,DeGeest,,,205 E 2nd St,,Miller,SD,57362,US
+938,Steve,Schultz,,,5924 Gunbarrel Ave. # B,,Boulder,CO,80301,US
+939,Anthony,Isabella,,,840 Damon Drive,,Medina,OH,44256,US
+940,Ben,Fulton,,,2670 24th Ave,,San Francisco,CA,94116,US
+941,Michael,Jones,,,1713 Realtree Way,,Antioch,TN,37013,US
+942,Liz,Schiller,,,165 N Michigan Ave #201,,Pasadena,CA,91106-1809,US
+943,Henry,Franke,,,318 Patriot Way,,Yorktown,VA,23693,US
+944,,After-Words books,,,23 E. Illinois,,Chicago,IL,60611,US
+945,Brian,Winfrey,,,10061 Riverside Dr. #303,,Toluca Lake,CA,91602,US
+946,Matthew,Martin,,,PO Box 1858,,Shelter Island,NY,11964,US
+947,Tim,McMahan,,,732 Sunset Trail,,Omaha,NE,68132,US
+948,James,Armstrong-Wood,,,"8416 Lullwater Dr,",,Dallas,TX,75218,US
+949,Christopher,Hawley,,,513 Central Ave. Apt. C,,Mountain View,CA,94043,US
+950,Matthew,Continetti,,,1430 Cola Drive,,McLean,VA,22101,US
+951,Rudy,de Swart,,31545786007,"De Binckhorst
+21",,Almelo,Overijssel,7608KN,NL
+952,Coetmor,Pierce,,7787174836,"Llannerch, Llewelyn Avenue",,Glan Conwy,Conwy,LL285LU,GB
+953,John,Farmer,,4169646818,310-90 Heath Street West,,Toronto,Ontario,M4V 1T4,CA
+954,matthew,bormuth,,,p.o.b. 3014,,cody,WY,82414,US
+955,Tim,Baldwin,,,11123 Arthurian Dream Ct,,Tomball,,77375,US
+956,Robert,Powell,,,320 Woodland Ave,,Neptune,NJ,07753,US
+957,Barb,Schroeder,,,"6700 CABOT DR
+APT J16",,NASHVILLE,TN,37209,US
+958,Suzanne,DeGaetano,,,Mac's Backs-Books on Coventry,1820 Coventry Rd.,Cleveland Heights,OH,44118,US
+959,Brett,Danalake,,395091273,2/20 Albert St,,Caulfield North,VIC,3161,AU
+960,Steve,Schleef,,,5520 Creekridge Dr,,Arlington,TX,76018-1800,US
+961,Evan,Katz,,,459 S Beverwil Drive,,Beverly Hills,CA,90212-4209,US
+962,Susan,Reynolds,,,8630 Able St NE,,Blaine,MN,55434,US
+963,Evin,Morris,,,C/O Brueggeman and Johnson P.C.,601 Union St Sutie 3501,Seattle,WA,98101,US
+964,Michael,Parry-Morris,,447500113715,21 Aylsham Drive Upton,,Wirral,,CH49 4QX,GB
+965,Richard,Arnold,,,3204 Spinnaker Point,,Forest,VA,24551,US
+966,Obadiah,Baird,,,The Book Bin,450 court st. ne,Salem,OR,97301,US
+967,John,Orr,,,73601 Daytona Ave,,Mecca,CA,92254,US
+968,Elizabeth,Cronenwett,,,30 Peaslee Rd,,Merrimack,NH,03054,US
+969,Vadym,Aizinger,,-63663159,Eythstr. 42,,Erlangen,,91058,DE
+970,Edward,Washburn,,,44 Sailly Ave,,Plattsburgh,NY,12901,US
+971,Dan,Melin,,,AFFORDABLE TREASURES,15795 LOS GATOS BLVD,LOS GATOS,CA,95032,US
+972,JACK,JONES,,,4209 GLENWOOD DRIVE,,FORT WORTH,TX,76109,US
+973,Jefferson,Boylston,,,5306 NE 53rd Ct,,Vancouver,WA,98661,US
+974,Billy,Simmons Jr,,,Automatic Water,169 Morristown Road,Bernardsville,NJ,07924,US
+975,Conrad,Felber,,7055256291,1945 Sagebrush Pl,,Sudbury,Ontario,P3A 4X6,CA
+976,Robert,Morgan,,,1057 Broadview Blvd. South Apt. 2,,Dayton,OH,45419,US
+977,Sharla,Hardy,,,328 E Monterey Ave,,Stockton,CA,95204-3721,US
+978,Greg,Ketter,,,DreamHaven Books,2301 E. 38th St.,Minneapolis,MN,55406,US
+979,Scott,Hartshorn,,,3740 E. Hidden Cove Trail,,Hernando,FL,34442,US
+980,Chris,Hansen,,,5805 Spruce Creek Woods Dr,,Port Orange,FL,32127,US
+981,Ken,Fries,,,980 Hunters Run Dr,,Henderson,NV,89002-9693,US
+982,Lynell,McAdams,,,104 Hugh Street,,Belmont,NC,28012,US
+983,Kevin,Fraaken,,,1807 West 10th Street,,Loveland,CO,80537,US
+984,Robert,Price,,,323 E 4th St,,Brooklyn,NY,11218,US
+985,Charles,Starr,,,737 SW 17th Avenue Apt 429,,Portland,OR,97205,US
+986,richard,kline,,,705 lake frances drive,,charlesto,SC,29412,US
+987,Derek,Grimmell,,,1009 Victory Avenue,,Billings,MT,59105,US
+988,Ian,Edginton,,441212415128,Mr,105 Holly Lane Erdington,Birmingham,West Midlands,B24 9JP,GB
+989,Michael,Smith,,,10517 India Hawthorn,,Las Vegas,NV,89144,US
+990,Richard,Pini,,,2600 South Road Suite 44-242,,Poughkeepsie,NY,12601,US
+991,Richmond,Weems,,,1117 Sterling Green Dr,,Morrisville,NC,27560,US
+992,William,Johnson,,,12B Country Club Lane,,MILFORD,MA,01757,US
+993,Tim,Nolan,,+44 7743857156,ICAEW 11 Copthall Avenue,,London,,EC2R 7EF,GB
+994,Jason,Sanford,,,Ohio News Media Association,"1335 Dublin Road, Suite 216-B",Columbus,OH,43215,US
+995,Bruce,Chrumka,,4032176966,Amber Telecom,64-45 Street SW,Calgary,Alberta,T3C2B1,CA
+996,Rjurik,Davidson,,61423168065,32/8-10 The Esplanade,,St Kilda,Victoria,3182,AU
+997,Jason,Pascoe,,519 742 5687,152 Claremont Avenue,,KItchener,Ontario,N2M 2P8,CA
+998,Robert,Rogoff,,,1500 Chicago Ave #502,,Evanston,IL,60201-4433,US
+999,Robert,Silverberg,,,"Box 13160, Station E",,Oakland,CA,94661,US
+1000,Appalachian State,University Bookstore,,,219 College St.,,Boone,NC,28608,US
+1001,David,Williams,,,87 Currier Rd.,,E. Falmouth,MA,02536,US
+1002,John,Matchette,,,2025 Spring Branch Dr,,Vienna,VA,22181,US
+1003,Deborah,Hayles,,(604)946-0196,PO Box 18536,,Ladner,British Columbia,V4K 4V7,CA
+1004,Heather,Pryba,,,642 Cloverdale Road,,Ohio,,43612,US
+1005,Clay,Evans,,,21 Victoria Square Xing,,Hilton Head island,SC,29926,US
+1006,Thomas,Lappie,lappite@comcast.net,,1002 S 13th Street,,Pekin,IL,61554-4956,US
+1007,Jonathan,Herbert,,1179315534,261 Wordsworth Road,,Bristol,,BS7 0EE,GB
+1008,Gian,Cervone,,,11 Lakeview Park,,Rochester,NY,14613,US
+1009,John,Waring,,,667 Cornwallis Drive,,Mount Laurel,NJ,08054,US
+1010,Jack,Krebs,,,6415 Honeysuckle Drive,,Cincinnati,OH,45230,US
+1011,Maximus,Larin,,,P.O. Box 550351,,Davie,FL,33355,US
+1012,James,Johnson,,,254 S Hanover Ave,,Lexington,KY,40502,US
+1013,STEVE,HEINRICH,,,73300 McFadden,,Armada,MI,48005,US
+1014,Albert,Jackowiak,,,4955 S. Braun St.,,Morrison,CO,80465,US
+1015,Tom,Gara,,4205334400,PO Box 89,,Stepney,South Australia,5069,AU
+1016,Paul,Maskens,,447803008554,16 Bailey Road Cowley,,Oxford,,OX4 3HY,GB
+1017,Ritch,Calvin,,,120 Harrison Drive,,Centerport,NY,11721,US
+1018,John,Butler,,,BSSP,20 Liberty Ship Way,Sausalito,CA,94965,US
+1019,Michael,Curtis,,,4696 Eastern Avenue SE,,Grand Rapids,MI,49508,US
+1020,Jon,Huff,,,12623 Oakwood Drive,,Woodbridge,VA,22192,US
+1021,Ronald,Blanford,,,14040 Old Station Rd,,Poway,CA,92064,US
+1022,Randolph,Fritz,,,1233 S Jackson Ave.,,TACOMA,WA,98465,US
+1023,Paige,Brage,,,5136 Brockie St,,Virginia Beach,VA,23464,US
+1024,Perrianne,Lurie,,,2521 Alessandro Blvd.,,Harrisburg,PA,17110,US
+1025,Simeon,Tsanev,,,550 W Surf st Apt 107,,Chicago,IL,60657,US
+1026,Brandy,Hayes,,,3 Landry Lane,,Rochester,NH,03839,US
+1027,Robert,Kessel,,,7105 Mathew Street,,Greenbelt,MD,20770-3006,US
+1028,Elizabeth,McCarty,,,2617 N Richmond St,,Chicago,IL,60647,US
+1029,Michael,Atkins,,,523 Springs Rd,,Vallejo,,94590-5143,US
+1030,R Micheal,Segroves,,,3000 US Hwy 17/92 West Lot #297,,Haines City,FL,33844,US
+1031,Greg,Provisor,,,16790 Calle Arbolada,,Pacific Palisades,CA,90272-1927,US
+1032,ADAM,FRIED,,,740 West End Avenue,,New York,NY,10025,US
+1033,Ashley,Nelson,,,3139 Sago Point Court,,Land O Lakes,FL,34639,US
+1034,Ron,Kaiser,,,14 McCormack Lane,,Moultonborough,NH,03254,US
+1035,Harlan,Ellison,,,3484 Coy Drive,,Sherman Oaks,CA,91423,US
+1036,Leah,Borden,,,7543 Amherst,,St. Louis,MO,63130,US
+1037,Gail,Standish,,,521 N. Vista St.,,Los Angeles,CA,90036,US
+1038,Robert,Varner,,,280 Old Post Lane,,Strasburg,PA,17579,US
+1039,richard,klemensen,,,3213 48th place,,des moines,IA,50310,US
+1040,Elizabeth,Naime,,,2316 N Wahsatch Ave,,Colorado Springs,CO,80907,US
+1041,Vivienne,Dunstan,,1382530109,37 Fothringham Drive Monifieth,,Dundee,Angus,DD5 4SW,GB
+1042,Nat,Segaloff,nataloff@sbcglobal.net,,7950 Bellaire Avenue,,North Hollywood,CA,91605,US
+1043,Kent,Bloom,,,1245 Allegheny Drive,,Colorado Springs,CO,80919,US
+1044,Dennis,Cripps,,,4807 SOUTH MULLEN STREET,,TACOMA,WA,98409,US
+1045,john,zugelder,,,1612 sierra ave,,springfield,OH,45503,US
+1046,Bruce,Rose,,,8816 James Ave NE,,Albuquerque,NM,87111-3231,US
+1047,Liam,Stitt,,,423 Tyee Drive #5374,,Point Roberts,WA,98281,US
+1048,Thomas,Meyer,,70737689,Sandgrabenstrasse 20,,Ammerbuch,,72119,DE
+1049,Jeffrey,Anderson,,,941 Asbury Ave,,Evanston,IL,60202,US
+1050,Rebecca,Novotny,,,Ms,1401 Ostrander ave,La Grange Park,IL,60526,US
+1051,HK,Books,,,6724 Woodstock Rd.,,Fort Worth,TX,76116,US
+1052,Sean,Kelly,,,PSC 473 Box 4596,,FPO,AP,96349,US
+1053,David,Spencer,,,41-07 42nd Streeet #4B,,Sunnyside,NY,11104,US
+1054,John,Young,,,457 Collingwood Street,,San Francisco,CA,94114,US
+1055,Terence,McVicker,,,Bats Over Books!,1745 W. Kenneth Road,Glendale,CA,91201,US
+1056,David,Nelson,,,5503 12th Avenue NE,,Seattle,WA,98105,US
+1057,Chris,Garfield,,,"180 College Park Drive
+Apt. N2",,Elyria,OH,44035,US
+1058,Claire,Momot,,6134215213,3D Harwick Crescent,,Nepean,Ontario,K2H 6R3,CA
+1059,Alvaro,Zinos-Amaro,,,104 Terrapin,,Irvine,CA,92618,US
+1060,Andrew,Brownstein,,,Mr.,6320 Bell Station Rd,Glenn Dale,MD,20769,US
+1061,Nicole,Neusch,,,11 Elmwood Ave,,West Orange,NEW JERSEY,07052,US
+1062,Stephanie,David,,,5540 Owensmouth Ave #205,,Woodland Hills,CA,91367,US
+1063,Brendan,McGowan,,,22 Birch Road,,Wellesley,MA,02482,US
+1064,Anthony,Frisch,,,959 10th ave north apt h,,Onalaska,WI,54650,US
+1065,Todd,Ramsey,,,202 Shenandoah,,Shenandoah,TX,77381,US
+1066,Eric,Portner,,,55 Green Street,,Northborough,MA,01532,US
+1067,Roger,Horiuchi,,,4522 NE Hancock St.,,Portland,OR,97213,US
+1068,Susab,zumberge,,,290 Dayton Ave 2W,,Saint Paul,MN,55102,US
+1069,Margarita,Krylovic,,,1590 woodcrest drive,,Reston,VA,20194,US
+1070,David,Nuckols,,,30A Meadowlark Lane,,Edgewood,NM,87015,US
+1071,Mary Liz,McNamarra,,,949 West End Avenue #9E,,New York,NY,10025,US
+1072,Richard,Boyd-Bell,,NZ  09 2395,"46 Cardwell Street, Onehunga",,Auckland,,1061,NZ
+1073,Jb,Lee,,,"Po Box 235
+903 Benjamin Lane",,Hugheston,WV,25110,US
+1074,William,Jackson,,,16864 Peach Ln,,NOBLESVILLE,IN,46062,US
+1075,chris,phillips,,,louisville,3201 Dinah Ct,Louisville,KY,40242-2562,US
+1076,michael,rowe,,612.9501528,2 harbour street,,cronulla,new south wales,2230,AU
+1077,michael seymour,rowe,,612.9501528,2 harbour street,,cronulla,new south wales,2230,AU
+1078,Kim,Strout,,,1807 Shady Grove Dr,,Bossier City,LA,71112-4062,US
+1079,Neal,Pope,,,P.O. Box 601,,Caseyville,IL,62232,US
+1080,Jeanne,Jackson,,,31 Rangeview Dr.,,Wheat Ridge,CO,80215-6650,US
+1081,Robert,Trocine,,,636 Cornell Ave,,Melbourne,FL,32901-7708,US
+1082,Jeffrey,Mandel,jbmquasar@gmail.com,410-533-1690,80 Union Ave Apt B3,,Clifton,NJ,07011,US
+1083,Jon,Marshall,,,2920 Thomas Drive,,Silver Lake,OH,44224,US
+1084,Jose Joaquin,Garza,,,1 Aeropost Way SJO-345646,,Miami,FL,33206-3206,US
+1085,Eli,Jorne,,,2015 Tondolea Ln,,La Canada,CA,91011,US
+1086,Thomas,Flynn,,,3501 Jack Northrop Avenue Suite #F8811,,Hawthorne,CA,90250,US
+1087,Craig,Rowley,,433402242,PO Box 454,,Yankalilla,South Australia,5203,AU
+1088,Elkan,Halpern,,,936 Walnut St,,San Carlos,CA,94070,US
+1089,Brian,Cox,,,Salesianum School,21 N Fawn Dr,Newark,DE,19711-2565,US
+1090,Randall,Hawkins,,,2671 Vuelta Grande Ave,,Long Beach,CA,90815,US
+1091,Dusty,Fleener,,,1973 White Avenue Apt 406,,Moscow,ID,83843,US
+1092,DAVID,SHERWOOD,,(01525)716629,Self,26 SteppingleyRd,FLITWICK,,MK45 1AJ,GB
+1093,Jennifer,Vanaman,,,7115 Whittney Ridge,,San Antonio,TX,78239,US
+1094,Tim,Coffman,,,1313 7th Ave N,,NASHVILLE,TN,37208,US
+1095,Jim,McCluskey,,,Sno Isle Regional Library,7312 35TH AVE. N.E.,MARYSVILLE,WA,98271,US
+1096,Nancy,Alegria,,,125 Congo St.,,San Francisco,CA,94131,US
+1097,,Follett Store #2076,,561-297-3720,Florida Atlantic Univ Bookstore,777 Glades Road,Boca Raton,FL,33431,US
+1098,Gian Carlo,Cervone,,,11 Lakeview Park,,Rochester,NY,14613,US
+1099,Matthew,Rodgers,,,142 Gloucester Hill Rd,,New Gloucester,ME,04260,US
+1100,Steven,Shatz,,,"101 West 78th Street, #7B",,New York,NY,10024,US
+1101,Joy,Murphy,,,1673 Haystack Ct Apt A,,Greenwood,IN,46143,US
+1102,Michael,Hutchins,,,4081 Megan Rd,,Duuth,GA,30096,US
+1103,,Barnes & Noble #2775,,,3040 S. Evans Street,,Greenville,NC,27834,US
+1104,James E.,Hughey,,,PO Box 812,,Bennettsville,SC,29512-0812,US
+1105,jeffrey,cyr,,,66 greenleaf street,,quincy,MA,02169,US
+1106,KIMBERLY,MARRONI,,,80 Holly Ridge Road,,North Andover,MA,01845,US
+1107,Kiran,McCloskey,,,University of Connecticut,38 Franklin St Apt 3,Vernon,CT,06066,US
+1108,Nicholas,DePasquale,,,30 Charnwood Road,,Somerville,MA,02144,US
+1109,William,Racicot,,,Pink Narcissus Press,618 Boston Ave #4C,Medford,MA,02155,US
+1110,Janice,Dumas,,,50 Walnut Ave Apt 310,,Revere,MA,02151,US
+1111,Claire,Weiler,,,HelloFresh,40 W. 25th Street Floor 7,New York,NY,10010,US
+1112,April,Rundquist,,,901 Newcombe St.,,lakewood,CO,80215,US
+1113,Gail,Fennessey,,,293 Route 103,,York,ME,03909,US
+1114,Amanda,Penn,,,PO  Box 160,,Alexander,AR,72002,US
+1115,edward,zagadinow,,,1704 lansing street,,philadelphia,pa,19111,US
+1116,Sheila,Perry,,,67 Barnard Hill Rd,,Weare,NH,03281,US
+1117,Dominik,Schmid,,64412837793,Google,1 Darling Island Road Pyrmont,Sydney,NSW,2009,AU
+1118,Jeffrey,Miller,,,7205 White Pine Dr,,Perry,MI,48872,US
+1119,Bradley,Singer,,,156 Willowdale Dr Apt 34,,Frederick,MD,21702,US
+1120,Richard,Lemieux,,418-875-1419,41 Louis-RenÃ©-Dionne,,Ste-Catherine de la J-Cartier,QuÃ©bec,G3N 2E2,CA
+1121,Dave,Wegener,,,1030 Bowen Ct SW,,Atlanta,GA,30315-2623,US
+1122,Scott,McWaters,,,644 N Main St #154,,Greenville,SC,29601,US
+1123,Jeffrey,Blair,,,548 31st street,,Oakland,CA,94609,US
+1124,Abhijeet,Patil,,,"C/O Topos Bookstore
+788 Woodward Avenue",,Ridgewood,NY,11385,US
+1125,Zolfaghar,Bahman,,,15173 Hwy. 73,,Prairieville,LA,70769,US
+1126,Tim,Martin,,,654 Holly Ave,,St Paul,MN,55104,US
+1127,Gary,Munson,,,213 Oak Ridge Drive,,Welaka,FL,32193,US
+1128,Harry,Blanchard,,,66 Ave of Two Rivers Rumson,,Rumson,NJ,07760,US
+1129,Ronald,Elliott,,,45 Pearl St. #1,,Somerville,MA,02145,US
+1130,Jim,Trombetta,,,5211 12th Street,,Los Angeles,CA,90019,US
+1131,SHERI,BELL,,,8023 ASHBORO DRIVE,,ALEXANDRIA,VA,22309-1305,US
+1132,Chung,Chan,,450261440,"Unit 2, 860 Glen Huntly Road",,Caulfield South,Outside US,3162,AU
+1133,Harry,Pauff,hlpauff@gmail.com,570-778-8263,7 Tadmore CT. Apt. 202,,Parkville,MD,21234,US
+1134,Lexie,Boris,contact@silvercatworks.com,434-823-5742,385 Laurelwood Lane,,Charlottesville,VA,22903,US
+1135,Rachel,Matz,,,54 Pilgrim Rd,SIMMONS UNIVERSITY MSC # 259,Boston,MA,02215-4127,US
+1136,Phil,Horowitz,,,"428 13th St., Fl. 11",,Oakland,CA,94612,US
+1137,Thomas,Haymore,,,PO Box 207,,St David,AZ,85630-0207,US
+1138,John,Courtade,,,8805 Wildridge Dr.,,Austin,TX,78759,US
+1139,Major Kim,Morales,,916-489-1667,1321 Rowena Way,,Sacramento,CA,95864-2654,US
+1140,Suzanne,Seyfi,,,3610 Knoll Ln Apt 118,,Colorado Springs,CO,80917,US
+1141,Cody,Ferris,,,1029 N 5th St,,Burlington,IA,52601,US
+1142,Charles,Turner,,,PO Box 25,,Tappan,NY,10983,US
+1143,Steven,Mitchell,,,425 Christopher Place,,Jefferson City,MO,65101,US
+1144,Sheila,Williams,,,309 W 86th St Apt 7B,,New York,NY,10024,US
+1145,Walter Jon,Williams,,,16 James Sanchez Lane,,Belen,NM,87002,US
+1146,Eileen,Gunn,,,525 19th Ave East,,Seattle,WA,98112,US
+1147,James Patrick,Kelly,,,35 Sachs Road,,Nottingham,NH,03290-4956,US
+1148,Jim,Burns,,,17 Avenue Road,,Trowbridge,Wiltshire,BA14 0AQ,UK
+1149,Michael,Swanwick,,,PO Box 11807,,Philadelphia,PA,19128,US
+1150,Marielle,Gomez-Kaifer,,,475 Exeter Road,,Hampton,NH,03842,US
+1151,Robert,Burston,,1761471509,4 Southland's Drive Timsbury,,Bath,ENG,BA2 0HB,GB
+1152,Bob,Brittingham,,,3 Westover Rd.,,Fort Worth,TX,76107,US
+1153,SHIP_FNAME,SHIP_LNAME,,SHIP_PHONE,SHIP_COMP,SHIP_ADDR SHIP_ADDR2,SHIP_CITY,SHIP_STATE,SHIP_ZIP,SHIP_CNTRY
+1154,Gregory,Johnson,,,4317 Stonecrest Ct,,Fort Worth,TX,76244,US
+1155,Luke,Bretscher,,,228 Clinton Ave. #2,,Oak Park,IL,60302,US
+1156,Alison,Aebig,,,6625 Oak Springs Dr.,,Oak Park,CA,91377,US
+1157,Zachary,Krishef,,,2021 Michigan Street NE,,Grand Rapids,MI,49503,US
+1158,Natalie,Smead,,,240 Maxine St NE,,Albuquerque,NM,87123,US
+1159,Jada,Fey,,,11474 Burgess Ave.,,Bridgeton,MO,63044,US
+1160,Craig,Dyson,,,8509 6th Ave SE,,Everett,WA,98208,US
+1161,D,Evans,,,611 Cowper St,,Palo Alto,CA,94301,US
+1162,Louis,Bookheim,,,6470 Edmonton Avenue,,San Diego,CA,92122,US
+1163,Brett,Zupan,,,8017 Eastern Avenue Apt 103,,Silver Springs,MD,20910,US
+1164,Floyd W,Patteson,,,573 North Paseo de Anza,,Palm Springs,CA,92262,US
+1165,Elizabeth,Laurie,,,1368 West Estes Avenue Apt 2N,,Chicago,IL,60626-5459,US
+1166,Lj,Waugh,,,190 Lund Road,,Nashua,NH,03060,US
+1167,Heather,Arnold,,,1020A Bennock Mill Road,,Augusta,GA,30906,US
+1168,Betsy,Haibel,,,140 Hamerton Ave,,San Francisco,CA,94131,US
+1169,Ember,Song,,64 022 601 6066,28 Warden Street Opoho,,Dunedin,Otago,9010,NZ
+1170,Glynn,Stewart,,2265810886,452 Old Chicopee Trail,,Kitchener,AZ,N2A 4H2,CA
+1171,Camilla,Lucero,,,2320 S Canyon Woods Lane Apartment 207,,SPOKANE,WA,99224-5691,US
+1172,Paulina,Twiggs,,,7781 Carriage House Ct,,Hudson,OH,44236,US
+1173,Miranda,Eby,,,"15000 Juanita Dr NE, Unit 303",,Kenmore,WA,98028,US
+1174,Rosemarie,Rather,,,6303 St John Ln,,El Sobrante,CA,94803,US
+1175,Molly,Patton,,,9550 e Lincoln st apt 604,,Wichita,KS,67207,US
+1176,Catherine,Tylan,,,2117 Arlington Terrace,,Alexandria,VA,22303,US
+1177,Heidi,Lambert,,,132 Mallard Glen Dr Apt. 2,,Centerville,OH,45458,US
+1178,Jonathan,Disher,,,9419 S 233rd Pl,,Kent,WA,98031-2975,US
+1179,Elizabeth,Xyr,,,Monterey College of Law,100 Col. Durham St,Seaside,CA,93955,US
+1180,MICHELLE,MONTROY,,,Mather,1603 Orrington Ave Ste 1800,Evanston,IL,60201,US
+1181,Allie,Seale,,,9009 Ranchland Hills Blvd,,Jonestown,TX,78645,US
+1182,Thomas,Chronis,,,403 Hedgerow Court,,Mountain View,CA,94041,US
+1183,Susanna,Curtis,,,"4 South Main St, Apt 205",,Norwalk,CT,06854,US
+1184,Kara,Greenberg,,,15 Sachem Road,,Greenwich,CT,06830,US
+1185,Jessica,Davis,,,1608 Wendy Way,,Richardson,TX,75081,US
+1186,Jennifer,Crispin,,,189 Elkins Lk 622 Green Hills Dr,,Huntsville,TX,77340,US
+1187,Steven,White,,,658 Grasswren Way,,Greensboro,NC,27409,US
+1188,Annamarie,Schmidt,,,The Literate Collector,16568 Hwy 99E  NE,Woodburn,OR,97071,US
+1189,Jonathan,Ryan,,,8758 Linick Drive,,Reynoldsburg,OH,43068,US
+1190,Tom,Churchill,,,Mr,7219 Mossy Creek Ln,Hanahan,SC,29410,US
+1191,Georges,Menard,,,2 NORTHSIDE PIERS Apt 22N,,BROOKLYN,NY,11249,US
+1192,Marzie,Kaifer,,,475 Exeter Road,,Hampton,NH,03842,US
+1193,Elizabeth,Nelson,,,17107 Livingston Rd,,Accokeek,MD,20607,US
+1194,Greykell,Dutton,,,7040 Lupton Dr,,Dallas,TX,75225,US
+1195,Maik,Hennebach,,++49 (0)69 97697260,Arnsburger Strasse 58b,,Frankfurt am Main,,60385,DE
+1196,Jeremy,Hull,,,3513 Cimmaron Trl,,Fort Worth,TX,76116,US
+1197,steve,feldon,,,PO Box 2918,,Redmond,WA,98073-2918,US
+1198,Breid,Foxsong,,,3061 Moore Road,,Ransomville,NY,14131,US
+1199,matt,selter,,,33819 36TH AVE SW,,federal way,WA,98023,US
+1200,Howard,To,,9054714980,34 Walkerton Dr.,,Markham,ON,L3P 1H8,CA
+1201,Patrick,Devlin,,416-466-1691,3 - 1338 Queen St. E.,,Toronto,Ontario,M4L 1C5,CA
+1202,Tim,Barth,,,103 Keenan Ave,,Goose Creek,SC,29445,US
+1203,Karen,Orzechowski,,,Free Library of Philadelphia,"2000 Hamilton St., C100 ATTN: Paul Artrip/K. Orzechowski",Philadelphia,PA,19130,US
+1204,Susan,Bolduc,,,1988 Grand Avenue,,Council Bluffs,IA,51503,US
+1205,Elaura,Hensel,,,"4545 Valley View Rd
+1S",,Edina,MN,55424,US
+1206,Mahito,Nomura,,+81 428-74-5592,"Ome-shi 6-557, Nariki",,Tokyo,,198-0001,JP
+1207,mark,roth,,,4109 Tulare Dr.,,Silver Spring,MD,20906,US
+1208,Madeline,Salter,,,817 Carrington Green Pkwy.,,McDonough,GA,30252,US
+1209,Kim,Jevic,,249468999,3 Robertson Road,,Valentine,NSW,2280,AU
+1210,Harrison,Schweiloch,,,691 Lake Street,,West Harrison,NY,10604,US
+1211,Nathan,Reidel,,,141 congress st.,,Cohoes,NY,12047,US
+1212,Rachael,Jeisy,,,8659 Cardinal Hill Road,,Rochester,IL,62563,US
+1213,Joshua,Brandt,,,390 S PASTORIA AVENUE,,SUNNYVALE,CA,94086,US
+1214,Walter,Williams,,,Dragonwell Publishing,15 Margaret Road,Sharon,MA,02067,US
+1215,Stephen,Gousie,,,746 Pearl St,,Reading,MA,01867,US
+1216,Orjan,Westin,,447986305105,10 Teasdale Close,,Royston,,SG85TD,GB
+1217,Amy,Schriever,,,539 W 1875 N,,Centerville,UT,84014,US
+1218,Miriam,Mason,,,10312 Pinyon Ave,,Tujunga,CA,91042,US
+1219,Richard,Neal,,,10597 Old Hwy 81,,Pembina,ND,58271,US
+1220,Erin,Lerch,,,25 Laurel St #1,,Roxbury,MA,02119,US
+1221,Daniel,Johnson,,,7480 w crimson ridge dr,,Tucson,AZ,85743,US
+1222,Caitlyn,Swanda,,,96144 Graylon Dr,,Yulee,FL,32097,US
+1223,Rachel,Sharkey,,,"810 W Benton St., B208",,Iowa City,IA,52246,US
+1224,Chris,Battey,,,23905 104th Ave W,,Edmonds,WA,98020,US
+1225,Steven J,Burke,,,18815 71st Ave NE,,Kenmore,WA,98028,US
+1226,Katarina,Dutton,,,39 Lexington Ave Apt #1,,Somerville,MA,02144,US
+1227,Tonda,Anderson,,,Mount Washington Family Medicine,192 Briarcliff Court,Mt Washington,KY,40047,US
+1228,Amy,Fuller,,,14111 Grayson Rd,,Woodbridge,VA,22191,US
+1229,Gary,Shaw,,,10361 Randall Road,,Union Pier,MI,49129,US
+1230,Doug,Goyette,,,50 Westfield Drive,,Holliston,MA,01746,US
+1231,Mary,Flores,,,7801 Chinawood Ave,,La Vista,NE,68128,US
+1232,Emily,Collins,,,420 W Nashville Church Rd,,Ashland,MO,65010,US
+1233,Ewan,McGregor,,+44 7917 036433,14 Clark Avenue,,Linlithgow,,EH49 7AP,GB
+1234,Jeffrey,Hecht,,,525 Auburn St,,Auburndale,MA,02466-1739,US
+1235,Andrew,Cermak,,,3293 Hebron Ct,,San Jose,CA,95121,US
+1236,Susan,Araiza,,,45561 Classic Way,,Temecula,CA,92592,US
+1237,Rich,Laux,,,714 Spring St,,Peoria,IL,61603-4135,US
+1238,David,Armand,,,14304 Colonial Grand Blvd Apt 3006,,Orlando,FL,32837,US
+1239,Ross,Roderick,,,2835 Castling Crossing,,Williamsburg,VA,23185,US
+1240,Barbara,Barrett,,0044 7909 920149,119 Cecil Road,,Norwich,,NR1 2PJ,GB
+1241,Annabelle,Kinnear,,457052533,"51 Junction road morningside
+unit 3",,brisbane,QLD,4170,AU
+1242,Justin E.A.,Busch,,,308 Prince St. #422,,St. Paul,MN,55101,US
+1243,Shervin,Dean,,,1130 Creek Rd,,Carlisle,PA,17015,US
+1244,Joe,King,,,9352 W. Yukon Dr,,Peoria,AZ,85382,US
+1245,Matthew,Lanham,,,7366 Pike 122,,Frankford,MO,63441,US
+1246,Ken,Cole,,,Mr.,6333 Whaley Drive,San Jose,CA,95135,US
+1247,Ken,Nieminski,,,10442 Winter Park Drive,,Palos Hills,IL,60465,US
+1248,Cliff,Winnig,,,247 Brooklyn Ave.,,San Jose,CA,95128,US
+1249,Lame,Excuse,,,Lame Excuse Books,12608 Wittmer Dr.,Austin,TX,78729,US
+1250,Howard,Blakeslee,,,"2065 Westwood Ct., Apt 70",,Lancaster,CA,93536,US
+1251,Jack,Armitage,,447989438377,"Oxford House
+Smithy Fold Road",,Hyde,England,SK145QY,GB
+1252,Joshua,Warner,,,2908 N River Creek Pl,,Tucson,AZ,85745,US
+1253,Ron,Korstanje,,,33 Owls Nest Lane,,Bar Harbor,ME,04609,US
+1254,Scott,Smidt,,,710 E. Custer St.,,Laramie,WY,82070,US
+1255,Kevin,Kennedy,,,"3710 N Meridian St
+Apt 811",,Indianapolis,IN,46208,US
+1256,Walter,Chisholm,,,1952,3463 STORY RD,SAN JOSE,CA,95127,US
+1257,Joseph,Goggio,,,4495 Aberton Drive,,Southaven,MS,38672-7176,US
+1258,Kimball,Johnson,,,12510 NW Riley Ct,,Platte City,MO,64079,US
+1259,eric,orzechowicz,,,414 Columbia Ct,,Greenwood,IN,46142,US
+1260,Theodore,Rodriguez-Bell,,,1169 Sutter St,,Berkeley,CA,94707,US
+1261,Frank,Stackhouse,,,Harborview Med Ctr #359895 325 Ninth Ave,,Seattle,WA,98104,US
+1262,Alan,Brennert,,,"6459 Zuma View Place, Unit 144",,Malibu,CA,90265,US
+1263,Abigail,Walzer,,,55 Allston St #1,,Medford,MA,02155,US
+1264,Ms.,Day,,,2433 Ninth Street,,Berkeley,CA,94710,US
+1265,Carina,Bissett,,,5054 Masheena Ln,,Colorado Springs,CO,80917,US
+1266,Patricia,Knuth,,,2606 Spanish Bay Dr,,Columbia,MO,65202,US
+1267,William,Bridges,,,5290 GREENCASTLE WAY,,STONE MOUNTAIN,GA,30087,US
+1268,Frank,Berthold,,,10 Chester Ave,,Woburn,MA,01801,US
+1269,George,Kelley,,,131 Dimatteo Drive,,Norht Tonawanda,NY,14120,US
+1270,Jamie,Robertson,,,"Hearst Corp 3000 Ocean Park Bl., 2nd Floor",,Santa Monica,CA,90405,US
+1271,Gary,Farmer,,,6013 E Smokehouse Trl,,Scottsdale,AZ,85266-8204,US
+1272,Erik,cooper,,,686 San Juan Ave.,,Venice,CA,90291,US
+1273,Garyn,Roberts,,,156 S. Courtney #1072,,Rhinelander,WI,54501,US
+1274,Daniel,Murphy,,,37318 Wisteria Dr,,Palmdale,CA,93551,US
+1275,Clinton,Salisbury,,,223 Hunt Ave,,Wakefield,RI,02879-3162,US
+1276,Thomas,Porter,,,24 Troy Rd,,East Greenbush,NY,12061,US
+1277,Andrew,Kelly,,,230 Park Ave.,,Saranac Lake,NY,12983,US
+1278,Doug,Young,,,232 Grand Blcd Apt 3,,San Mateo,CA,94401,US
+1279,Stephen,DiMarco,,,28 Riviera Drive,,Pinehurst,NC,28374-6817,US
+1280,Phillip,Wegner,,,703 NW 19th Street,,Gainesville,FL,32603,US
+1281,Mitch,Cram,,,100 W 39th St D2,,Baltimore,MD,21210,US
+1282,Tom,Haymore,,,P.O. Box 207,,Saint David,AZ,85630,US
+1283,Elaine,Matthews,,,2247 Pumpkin Patch Lane,,Lehi,UT,84043-5330,US
+1284,Paul,Lappen,,,214 Scott Drive,,Manchester,CT,06042,US
+1285,Carolyn,Greco,,,1039 College Ave Apt 13W,,Wheaton,IL,60187,US
+1286,Amanda,Dausman,,,109 Highland Ave Apt 2,,Somerville,MA,02143,US
+1287,Christine,Bradshaw,,421489935,Furry Down Under Inc,"66 Berrigan st
+Redbank Plains",Ipswich,QLD,4301,AU
+1288,Jeff,Prucher,,,3110 Ellis St.,,Berkeley,CA,94703,US
+1289,Michael,Tryon,,,540 Cole Ranch Rd,,Encinitas,CA,92024,US
+1290,Zora,Vonno,,491737359785,c/o CIMPA PLM Services,Notkestrasse 11 CIMPA PLM Services,Hamburg,,22607,DE
+1291,Michael,Fenton,,,111 Hildur Hill,,Bennington,VT,05201,US
+1292,Bill,Cauthers,,6137941242,6630 Sapinier St.,,Orleans,Ontario,K1C 6V4,CA
+1293,Fritz,Heidorn,,49441602878,Wulfswall 8,,Oldenburg,,26125,DE
+1294,david,smith,,,Dying Earth Books,22909 Evalyn Ave,Torrance,CA,90505-3434,US
+1295,Laurel,Wigham,,,31 Bennington Street,,San Francisco,CA,94110,US
+1296,Jennifer,Adams,,,22 Koren Lane,,Middle Island,NY,11953,US
+1297,Neil,Summerfield,,+44(0)7885729236,"10, Beech Close, Colsterworth,",,"Grantham,",,NG335NG,GB
+1298,Mark,Fishman,,,51 Grandview Road,,Arlington,MA,02476,US
+1299,Kasey,Dolin,,,7557 15th Ave SW,,Seattle,WA,98106,US
+1300,Brian,Perry,,,605 Valleyview Drive,,Endwell,NY,13760,US
+1301,Chris,Hurley,,,4005 Fire Sun,,San Antonio,TX,78244,US
+1302,Allan,Kaster,,,26411 Knobby Pines Drive,,Katy,TX,77494,US
+1303,Lee,Dalzell,,,1106 Washington St,,Americus,GA,31719-2924,US
+1304,Kathryn,Smith,,,456 Reservoir Ave.,,Manchester,NH,03104,US
+1305,Peter,Birchenough,,7494476556,19a Nicholas Road,,Bristol,,BS5 0LX,GB
+1306,Henry,Kaiser,,,1295 Brisa del Mar,,Santa Cruz,CA,95060,US
+1307,Troll,Bridge,,,5290 Greencastle Way,,Stone Mountain,GA,30087,US
+1308,John,Bridges,,,5290 Greencastle Way,,Stone Mountain,GA,30087,US
+1309,Jeremy,Andrasik,,,1825 31st Ave,,Seattle,WA,98122,US
+1310,Robert,whitaker,,,5482 hay point landing,,smyrna,DE,19977,US
+1311,Todd,Sanders,,,2224 Delaware Ave.,,Pittsburgh,PA,15218,US
+1312,Scott,Curtis,,,60 Guyette Drive,,Orleans,VT,05860,US
+1313,John,Boston,,,195 Kane Street Apt. 4,,brooklyn,NY,11231,US
+1314,Paul,Nelson,,,1208 Morgan Ave.,,San Leandro,CA,94577,US
+1315,Simon,Lovatt,,447584575905,"30 Westmead Road
+Barton under Needwood",,Burton On Trent,Staffs,DE13 8JR,GB
+1316,Michael,Bennett,,,2028 Lake Heights Rd. Nw,,Canton,OH,44708,US
+1317,David,Baynham,,,317 Henry Clay Blvd.,,Lexington,KY,40502,US
+1318,Mordechai,Beizer,,,18 Kensington Road,,Scarsdale,NY,10583,US
+1319,Christian,Sundstrom,,,1111 S Atlantic Street 109,,Seattle,WA,98134,US
+1320,Terrence,Somerville,,,9757 Mountain Laurel Way #1D,,Laurel,MD,20723,US
+1321,Gary,Banker,,,3 Hunter Lane,,Shirley,,01464,US
+1322,Sebastian,Putzke,,4915151071361,Reifenhofstr. 21,,SchwÃ¤bisch Hall,BW,74523,DE
+1323,Jay,Waggoner,,,Ebeth & Abayjay Booksellers,151 Blackhawk Place,LIMA,OH,45806,US
+1324,Alan,Wiig,,,16 Calvin St. Apt. 3,,Somerville,MA,02143,US
+1325,MICHAEL,HOM,,,"MTH RESTAURANTS, LLC.",4212 NW 144th St,Oklahoma City,OK,73134-1733,US
+1326,Scott,Hipp,,,P.O. Box 2110,,Chino Valley,AZ,86323,US
+1327,Ward,Newmeyer,,,11 DUNSTER DR,,HANOVER,NH,03755-2703,US
+1328,A. Elaine,Matthews,,,2247 Pumpkin Patch Lane,,Lehi,UT,84043-5330,US
+1329,Art,Spisak,,,3148 White Oak Cir,,Riverside,IA,52327,US
+1330,Rande G.,Jacobson,,,618 Summit Street,,Rockford,IL,61107,US
+1331,robert,mullen,,,p.o. box 2905,,casper,WY,82602,US
+1332,John,Winkelman,,,629 Innes Street NE,,Grand Rapids,MI,49503,US
+1333,Gregory,BENFORD,,,84 HARVEY COURT,84 harvey court,Irvine,CA,92617,US
+1334,Ralph,Carlson,,,1926 Burton Ave,,Burley,ID,83318,US
+1335,Bill,Hutchison,,,6044 S. Ingleside Ave. #3S,,Chicago,IL,60637,US
+1336,Eric,Jamborsky,,,P. O. Box 160446,,Nashville,TN,37216,US
+1337,Kurt,Siats,,,8012 Cloudcroft Ln,,Louisville,KY,40220,US
+1338,Margaret,Menzies,,,7 Shaker Drive,,Loudonville,NY,12211,US
+1339,Jenelle,Clark,,,73 Ridge Rd Unit C,,Greenbelt,MD,20770,US
+1340,Katherine,Pott,,,"46 Main St
+Apt. 7",,Amherst,MA,01002,US
+1341,Russell,Handelman,,,68 Ryders Lane,,Wilton,CT,06897,US
+1342,Dan,Fritz,,,1623 Wilson Avenue,,Columbia,MO,65201,US
+1343,Brian,Lockhart,,,1928 Vanstory Street,,Greensboro,NC,27403,US
+1344,Heather,Gerow,,7808315680,Box 1009,,Sexsmith,AL,T0H 3C0,CA
+1345,Kathleen E,Daly,,,1012 Wiles Dr,,Kettering,OH,45419,US
+1346,Dewey,Yeatts,,,3151 Seventh Avenue,,Whitehall,PA,18052,US
+1347,Holmes,Hiebert,,,1759 Cassell Drive,,Blue Bell,PA,19422,US
+1348,Gary,Claxton,,,1439 West 38th St.,,cleveland,OH,44113,US
+1349,Chip,Sinton,,,1115 BRANDYWINE ST,,PHILADELPHIA,PA,19123,US
+1350,Thomas,Steves,,,271 North Ridge Avenue,,Ambler,PA,19002,US
+1351,CJ,Buys,,,1628 East Jefferson Street #313,,Rockville,MD,20852,US
+1352,Nathan,Poolson,,,7925 Merrill Road Apt. 1911,,Jacksonville,FL,32277,US
+1353,Bob,Pownall,,,1614 Taylor Terrace,,Severn,MD,21144,US
+1354,Kurt,Guldentops,,,2855 Whitfield Ave,,Cumming,GA,30040,US
+1355,Erik,Stone,,,3916 S. wisteria Court,,Denver,CO,80237,US
+1356,Tom,Stone,,250 372-1923,514 Gleneagles Drive,,Kamloops,BC,V2E 1X2,CA
+1357,Charles,Perez,,,4352 Eddy Ridge Rd,,Marion,NY,14505,US
+1358,Roger,Pawson,,6138367753,19 James Lewis Avenue,,Stittsville,ON,K2S 1K5,CA
+1359,Stephen,Fernie,,,Stephen Fernie,1931 N Cleveland St #303,Arlington,VA,22201,US
+1360,Julia,Lacquement,,,12449 Regent Ave NE,,Albuquerque,NM,87112-3652,US
+1361,Rose,Secrest,,,PO BOX 639,,Whitwell,TN,37397,US
+1362,WARRICK,MACKIE,,661321612,La Ville Lambert Chez M. Denis,,Plorec-sur-Arguenon,Bretagne,22130,FR
+1363,Christi,Clogston,,,601 Country View Place,,Camarillo,CA,93010,US
+1364,Carmen,Williams,,,"739 N Oakland St
+Apt 7",,Arlington,VA,22203-2231,US
+1365,James,Pfundstein,,,227 W. Merry Ave.,,Bowling Green,OH,43402,US
+1366,Samuel,McDonald,,,424 S 5th Avenue,,HIGHLAND PARK,NJ,08904,US
+1367,Yaroslav,Barsukov,,436648181937,Gabelsbergergasse 6/6,,Vienna,Vienna,1020,AT
+1368,Miles,McDaniel,,,641 Babbling Brook Dr,,Saginaw,TX,76179,US
+1369,Chris,Olds,,,110 East Foster Ave Apartment 315,,State College,PA,16801,US
+1370,Mark,Kelly,,,135 Crestmont Dr,,Oakland,CA,94619,US
+1371,Ben,Yalow,,,3242 Tibbett Ave,,Bronx,NY,10463,US
+1372,james,mccauley,,,37 woodridge avenue,,toms river,NJ,08755,US
+1373,Niall,Harrison,,441912422240,3 Briardene Crescent,,Newcastle-upon-Tyne,Tyne and Wear,NE3 4RX,GB
+1374,Lily,Calder,,7976400985,"Flat 9, 7 Trinity Crescent",,Folkestone,Kent,CT20 2ES,GB
+1375,Kim,Nieuwoudt,,,305 S.Ridge St. P.O. Box #3863,,Breckenridge,CO,80424,US
+1376,Shane,Phillips,,,2728 Burchwood Drive,,Benton,AR,72019,US
+1377,Michael,Wessells,,,PO Box 886,,Hilliard,OH,43026,US
+1378,Amber,Watson,,,5113 Geoffrey Dr.,,Mobile,AL,36693,US
+1379,"For Prospero's Books, Hungary",WBS/AIR,,,PROSPERO'S BOOKS LTD.,560-596 Bercik Street Suite no. 1,Elizabeth,NJ,07201,US
+1380,mari,wold sannerud,,4795135773,Finstadvegen 14,,Vormsund,,2160,NO
+1381,Tom,Shea,,7826179213,lawn lane 127,,Hemel Hempstead,Hertfordshire,HP3 9HX,GB
+1382,Michael,Rosenberg,,,9 Sheridan Drive,,Short Hills,NJ,07078,US
+1383,John,McKee,,,2714 Edwards St,,Butte,MT,59701,US
+1384,Erik,Jay,,,427 Leeward Avenue,,Beachwood,NJ,08722,US
+1385,Scott,King,,,1965,307 Oxford St,Northfield,MN,55057-1550,US
+1386,David,Streitfeld,,,2517 Mira Vista Drive,,El Cerrito,CA,94530,US
+1387,Scott,Danielson,,,39 N Main St,,Hyde Park,UT,84318,US
+1388,Erin,Bellavia,,,128 WELLINGTON CT,,BUFFALO,NY,14221,US
+1389,Lauri,Weaver,,,715 BRUCE DR,,BERTHOUD,CO,80513-1143,US
+1390,Robert,Souza,,,2755 Country Dr Unit 234,,FREMONT,CA,94536,US
+1391,Beatrix,Schmidt,echayacat66@gmail.com,,c/o Amy's Bookcase,2530 San Juan Blvd,Farmingham,NM,87401,US
+1392,Doug,McLean,,,retired,834 W Cardinal Dr,Sunnyvale,CA,94087,US
+1393,Christine,Forber,,6472879590,5980 Greensboro Drive,,Mississauga,ON,L5M 5S5,CA
+1394,David,Eversole,,,687 Hafton Ct,,Maineville,OH,45039,US
+1395,Jay,Furr,,,129 Murray Dr,,Richmond,VT,05477,US
+1396,D C,Thoms,,,1902 Lydia Drive,,Lafayette,CO,80026,US
+1397,Lucius,Sorrentino,,,109 Herrick Road,,Lyndeborough,NH,03082,US
+1398,Catherine,Honor,,,1522 Hoover Ave,,Eau Claire,WI,54701,US
+1399,Daniel,Gluesenkamp,,,1415 Josephine St,,Berkeley,CA,94703,US
+1400,James,Riley,,,13634 Salk St,,Herndon,VA,20171,US
+1401,Michael,Tallan,,,"4250 Albany Dr., # F-211",,San Jose,CA,95129-1210,US
+1402,Nathan,Helfinstine,,,1343 Brookfield Dr. -,,North Tonawanda,NY,14120,US
+1403,Martin,Pyne,,,402 N Fair Oaks Ave Apt 2,,Sunnyvale,CA,94085,US
+1404,Mark,Wingenfeld,info@kathmandubooks.com,,Kathmandu Books,3244 Coleos Ct,Winter Park,FL,32792,US
+1405,Michael,Frasca,,,6924 N Rockvale Drive,,Peoria,IL,61614-2341,US
+1406,Lori,Kissell,,,58 Pendleton Rd.,,Fredericksburg,VA,22405-3036,US
+1407,Steven,Lerner,,,221 Scenic Ridge Dr,,Hendersonville,NC,28792-8063,US
+1408,Clement,Valla,,,21 Arlington Road,,West Hartford,CT,02107,US
+1409,Douglas,Vaughan,,,214 Shell Landing Rd,,Beaufort,NC,28516-7855,US
+1410,Joe,Terrell,,,18818 Rose Ln,,Mokena,IL,60448,US
+1411,Kathleen,Seal,,,1401 W Minnehaha Pkwy,,Minneapolis,MN,55419-5247,US
+1412,Elizabeth,Stone,,,37 Dartmouth St. #1R,,Somerville,MA,02145,US
+1413,Christian,Neuhaus,,,Epic,5929 Malabar Ln,Madison,WI,53711-4117,US
+1414,HervÃ©,HAUCK,,251790659,67 rue des TULIPES,,VERTOU,,44120,FR
+1415,Dennis,Robb,,6494784013,88/14 Oteha Valley Road,,Auckland,,632,NZ
+1416,EA,Macom,,,950 Crane Street Apt. 6,,Menlo Park,CA,94025,US
+1417,Dale,Moore,,,37 General Miller Road,,Peterborough,NH,03458,US
+1418,Todd,Bennett,,,951 Charlton Circle,,Salt Lake City,UT,84106,US
+1419,Catherine,Green,,,3003 Van Ness St. NW Apt. W527,,Washington,DC,20008,US
+1420,Joel,Zakem,,,2127 Eastern Pkwy.-Apt. 2,,Louisville,KY,40204,US
+1421,Anthony,Albert,,,89 Pulcifur Rd,,Mapleton,ME,04757,US
+1422,Dan,Toland,,,"1970 Commonwealth Ave
+Apt 34",,Brighton,MA,02135,US
+1423,james,roberts,,,14217sw62 street,,miami,FL,33183,US
+1424,Robert,Thornton,,,1101 Dlong Road Apt. D,,Catonsville,MD,21228,US
+1425,Angela,DeGrazio,,,1568 West 50 North,,Pleasant Grove,UT,84062,US
+1426,Jeremy,Leader,,,1965 Highland Oaks Drive,,Arcadia,CA,91006,US
+1427,Michael,Blackmore,,,271 Chestnut Avenue Apt 1,,Jamaica Plain,MA,02130,US
+1428,Christopher,Perry,,,322 Nashua Road,,Groton,MA,01450,US
+1429,Kenneth,Silberzahn,,,38 High Street,,Stoneham,MA,02180,US
+1430,Matt,Smaldone,mattsmaldone@gmail.com,,282 Glorietta Blvd,,Orinda,CA,94563,US
+1431,Cynthia,Dye,,,61 Webster St. #1,,East Boston,MA,02128,US
+1432,Nicholas,Naumes,,,114 Littrell Dr.,,Medford,OR,97504,US
+1433,adam,hoppe,,,229 Monte vista ave,,Charlottesville,VA,22903,US
+1434,Chris,Haviland,,,10720 Sexton Drive,,McKinney,TX,75072,US
+1435,Anton,van Esch,,31612855976,Ocelotplantsoen 15,,Almere,,1338BR,NL
+1436,Alyssa M,Delgado,,,618 S Swadley St,,Lakewood,CO,80228,US
+1437,Chris,Mays,,,919 Bataan Ave.,,Berkeley,CA,94710,US
+1438,Xan,Chacko,,,215 Dubois Court,,Vancouver,WA,98661,US
+1439,Carol,Fox,,,7808 Mary Sue Drive,,LOUISVILLE,KY,40291,US
+1440,Haley,Powell Kelly,,,8520 Lancashire Drive,,Springfield,VA,22151,US
+1441,Linda,Shoun,,,113 Erin Leigh Ct,,WILLIAMSBURG,VA,23185-4971,US
+1442,anne,swan,,,2203 Conway Cove,,Round Rock,TX,78664,US
+1443,Will,White,,,M,88 W. Marshall st,Hempstead,NY,11550,US
+1444,Scott,Derrick,,,3079 Monroe Park Rd,,Henderson,NV,89052,US
+1445,Tracey,Kershner,,,802 Dunaway St,,Miamisburg,OH,45342,US
+1446,JOSEPH,MANNING,,,mr,8 MEDWAY STREET,DORCHESTER,MA,02124,US
+1447,Sasha,Khan,,,59 Haverhill St Apt B,,Andover,MA,01810,US
+1448,Casimir,Potyraj,,,8490 Linwood Drive,,Ellicott City,MD,21043,US
+1449,David,Gonda,,,119 Armory Street,,Hamden,CT,06517,US
+1450,Thomas,Reising,,,13479 2800 Road,,Hotchkiss,CO,81419,US
+1451,Deborah,Barnard,,,1731 N. 128th St.,,Seattle,WA,98133,US
+1452,Dave,Garrett,,,PO Box 5836,,Midlothian,VA,23112-0031,US
+1453,William,Porter,,,15212 79TH COURT N,,LOXAHATCHEE,FL,33470,US
+1454,Wes,Browning,,,8982 Chatsworth Dr.,,Houston,TX,77024,US
+1455,Corey,Crawford,,,4417 Deerfield rd,,Knoxville,TN,37921,US
+1456,Wade,Whitlock,,,891 Walker Street,,"Aberdeen, Maryland, United States",MD,21001,US
+1457,Sarah,Paylor,,,1507 Maple Ave,,Paoli,PA,19301,US
+1458,Greg,Munson,brogary@bellsouth.net,,213 Oak Ridge Drive,,Welaka,FL,32193-2215,US
+1459,James,B.,,,"4 Bailiffs Court
+Unit 302",,Timonium,MD,21093,US
+1460,Robert,Turner,,,Cloudholm Associates,544 Charleston SE 1,Albuquerque,NM,87108,US
+1461,jacqueline,may,,,7101 old bee caves,,austin,TX,78735,US
+1462,Henley,William,,,3120 West 101st St.,,Cleveland,OH,44111,US
+1463,Amanda,Windsor,,,3121 Park St,,Columbia,SC,29201,US
+1464,Chey,Miller,,,1 Victor Square #3044,,Scotts Valley,CA,95066,US
+1465,Paul,Wesighan,,,343 Upland Avenue,,Galloway,NJ,08205,US
+1466,Karen,Rex,,,2203 Scott,,La Marque,TX,77568,US
+1467,Franki,Harrogate,,780-270-3937,11924-86 Street,,Edmonton,Alberta,T5B 3K2,CA
+1468,Christi,Koenig,,,1811 Katy Lane,,Columbia,MO,65203,US
+1469,Elle,Krout,,,1040 N. 4th St Apt 1F,,Philadelphia,PA,19123,US
+1470,Eddie,Steele,,,2012 W BLOOMFIELD RD,,PHOENIX,AZ,85029,US
+1471,Becky,Eschliman,,,1230 Xenia Ave.,,Yellow Springs,OH,45387,US
+1472,Stephen,Kaffee,,,9013 ROUEN LANE,,POTOMAC,MD,20854,US
+1473,Deborah,Levi,,,7410 SW 33rd St,,Miami,FL,33155,US
+1474,Joe,Monson,,,566 E 1090 N,,Orem,UT,84097,US
+1475,Lynne,Everett,,,P.O. Box 325,,Huonville,TAS,07109,US
+1476,Steven,Wozniak,,,530 Wisconsin Street,,San Francisco,CA,94107,US
+1477,Brandon,Stenger,,,53 Creekview Lane,,Lafayette,IN,47909,US
+1478,Barbara,Almstedt,,,31835 via flores,,San Juan Capistrano,CA,92675,US
+1479,Allen,Baum,,,2298 Cornell St,,Palo Alto,CA,94306,US
+1480,Christine,Ragan,,,62 INDIAN CLOVER DR,,THE WOODLANDS,TX,77381,US
+1481,Steven,Schwartz,,,"3024 Fruitvale Ave
+#1",,Oakland,CA,94602,US
+1482,Lloyd,Flack,,61401796783,19 Milne Street,,Ryde,NSW,2112,AU
+1483,Thomas,Bull,,398485577,3 Robyn St,,Doncaster,VIC,3108,AU
+1484,MARK,WARD,,,2614 SOCIETY DRIVE,,CLAYMONT,DE,19703,US
+1485,Patricia,Parsons,,,P.O. Box 724,,Mountain View,CA,94042,US
+1486,Judith,Bemis,,,196 CREPE MYRTLE DR,,GROVELAND,FL,34736-3605,US
+1487,john,a,,,P.O. Box 1424,,Travis AFB,CA,94535,US
+1488,Lawrence,Hyde,,,2720 Berryland Drive,,Oakton,VA,22124,US
+1489,Melissa,Robinson,,,807 Cinnaminson Avenue,,Palmyra,NJ,08065,US
+1490,Ben,Lieberman,,,1662 K Street NE Apt. 1,,Washington,DC,20002-7616,US
+1491,Michael,Sebree,,,237 Oakview Drive,,San Carlos,CA,94070,US
+1492,Patrick,Easter,,,872 E. Morningside Dr.,,Lawrenceville,GA,30043,US
+1493,Peter,Wiens,,2044881311,403 Lindenwood Drive East,,Winnipeg,Manitoba,r3p2h1,CA
+1494,Mehtab,Benton,,,801 Avondale Road,,Austin,TX,78704,US
+1495,Gregory,Tidwell,,,825 Geary Street Apt #901,,San Francisco,CA,94109,US
+1496,Michael,Benton,,,801 Avondale Road,,Austin,TX,78704,US
+1497,Maria,Cardow,,,179 Malden Ave,,Palenville,NY,12463,US
+1498,Andrew,Constantine,,432468507,194 Burwood Rd,,BELMORE,NSW,2192,AU
+1499,David,Lanteigne,,,8931 Cannstatt Dr.,,Huntsville,AL,35802,US
+1500,Kyle,Christensen,,,438 W. Black Rock Dr.,,Meridian,ID,83646,US
+1501,morgan,alexander,,,393 Augusta Ave SE,,Atlanta,GA,30315,US
+1502,Amy,Pennington,,,3650 Lindell Blvd. Pius Library Acquisitions,,Saint Louis,MO,63108,US
+1503,Sarah,Heiner,,,505 E 98th Street 106,,BLOOMINGTON,MN,55420,US
+1504,Joseph,McCabe,,,118 N Lamer St Apt. E,,Burbank,CA,91506,US
+1505,Susan,OFearna,,,1913 N West St,,FLAGSTAFF,AZ,86004,US
+1506,Patrick L.,Rowley,,,4908 N. Allamar Dr.,,Boise,ID,83704,US
+1507,Shae,Ramsey,,,61 queen anne court Apt 23,,Weymouth,MA,02189,US
+1508,Hannah,Simpkins,,,12340 Green Mountain Drive,,Knoxville,TN,37934,US
+1509,Kenneth,Honeyman,,,2234 Bending Willow Dr.,,Kettering,OH,45440,US
+1510,beth,m,,,727 LANTERN POST CT,,MILFORD,OH,45150-1428,US
+1511,Cat,Eldridge,aweegreenman@gmail.com,,PO Box 7693,,Portland,ME,04112-7693,US
+1512,Steven,Salem,,,16814 Casimir Ave,,Torrance,CA,90504,US
+1513,Andrew,Adelmann,,,c/o Designs for Learning,2233 University Ave W #450,St. Paul,MN,55114,US
+1514,Stefanie,Jacobs,,,10372 S MONSOON AVE,,YUMA,AZ,85365,US
+1515,January,Sterling,,,2695 Delk Rd SE Apt. i,,Marietta,GA,30067,US
+1516,Ken,Viola,,,13 Fieldview Road,,Andover,NJ,07821,US
+1517,Lisa,Meece,,,10831 Thistle Ridge,,Fishers,,46038,US
+1518,Ariana,Berdy,,,723 Briarvista Way NE,,Atlanta,GA,30329,US
+1519,John,Payton,,,3532 Seward St.,,Omaha,NE,68111,US
+1520,Watson,Ladd,,,1704 63rd Street Apt F,,Berkeley,CA,94703,US
+1521,William,Schafer,,,682 Trinway,,Troy,MI,48085,US
+1522,Lonnie,Somer,,,904 W Garfield St,,Seattle,WA,98119-3247,US
+1523,wayne,van,,610434305265,21 Woolcott Ave,,Wahroonga,NSW,2076,AU
+1524,Susan,Coffman,,,750 Ice Pond Road,,LEECHBURG,PA,15656,US
+1525,Mark,Wood,,,6160 Canyon Ridge Ln,,Conroe,TX,77304,US
+1526,Dale,Andersen,,780 224 2318,9819 99 Street,,Westlock,Alberta,T7P 1Y8,CA
+1527,Eva,Klages,,491789329058,Stiftsgasse 1-5,,Bonn,,53111,DE
+1528,Megan,Ross,,,616 Arlington Ave,,Cincinnati,OH,45215,US
+1529,Stacie,Taylor,,,5609 Dogwood Trail,,Eight Mile,AL,36613,US
+1530,Sharron,Harrington,,0438 182 447,8 Mari Place,,Narangba,Queensland,4504,AU
+1531,Alix,Willard,,,1509A 23rd Ave S,,Seattle,WA,98144,US
+1532,Alexandria,Shumiloff,,,127 Conner School Rd,,Fairview,WV,26570,US
+1533,Sven,Bjonness,,0044191 2858565,14 bloomsbury court gosforth,,Newcastle upon tyne,,NE3 4LW,GB
+1534,Chuck,Serface,,,4054 Lemoyne Way,,Campbell,CA,95008,US
+1535,Katherine,Magruder,,,16690 Illinois St,,Indianola,IA,50125,US
+1536,Andrew,Wayne,,,1511 Fell Ave N.E.,,Huntsville,AL,35811,US
+1537,Jeffrey,Nelson,,,2801 Parkway Drive,,Martinez,,94553,US
+1538,Ronald,Crown,,,935 Curwood Drive,,Saint Louis,MO,63126,US
+1539,Kay,Tate,,,2455 Coral Ridge Place NE,,rochester,MN,55906,US
+1540,Jon,Richards,,,2943 Sombrero Ln,,Fort Collins,CO,80525-2461,US
+1541,Jesse,Klein,,,156 Covered Wagon Trail,,West Henrietta,NY,14586,US
+1542,Craig,Weinstein,,,397 Pepper Ridge Rd.,,Stamford,CT,06905,US
+1543,Rita,Messimer,,,3928 O B CROWE DR,,DALLAS,TX,75227,US
+1544,Lisa G.,Sanders,,,"1350 Nicollet Mall, Apt 149",,Minneapolis,MN,55403,US
+1545,Roxanne,Baechler-Gill,,,1400 Northwest 59th Street #4,,Seattle,WA,98107,US
+1546,Hannah,Bartlett,,,2618 NE 100th St.,,Seattle,WA,98125,US
+1547,Nathan,Clark,,,73 Ridge Road Unit C,,Greenbelt,MD,20770,US
+1548,Anne,Rose,,,1702 Princeton Dr.,,State College,PA,16803,US
+1549,Tamara,eagles,,,719 North Division Street,,Appleton,WI,54911,US
+1550,Steven,LeBrun,,,2753 SUMMIT RIDGE RD,,ROANOKE,VA,24012,US
+1551,CECIL,MCGUIRE,,,THE MCGUIRE HOMESTEAD,318 VIEW RIDGE RD,ONALASKA,WA,98570-9442,US
+1552,Fred,Miller,,,Social Phil & Policy Fndn,1616 E Wooster St Ste 24,Bowling Green,OH,43402-3466,US
+1553,Joel,McKinnon,,,Po Box 370276,,Montara,CA,94037,US
+1554,Richard,Riley,,,--None--,23576 N MELODY LN,LAKE ZURICH,IL,60047-8857,US
+1555,cynthia,Sora,,,9 ginger drive,,Lumberton,NJ,08048,US
+1556,Amanda,Dier,,,2242 SE McMaster St,,Port St Lucie,FL,34952,US
+1557,Julia,Almstedt,,,54333 NW 70th St,,Kansas City,MO,64153,US
+1558,Joany,Lowry,,,2728 Burchwood Dr,,Benton,AR,72019,US
+1559,Robert,Barr,,,131 Devils Elbow Ln,,Hilton Head island,SC,29926,US
+1560,Jennifer,Flora,,,87 Sutton St,,Uxbridge,MA,01569,US
+1561,Debbie,Spacek,,,602 Woodside Sierra Unit 2,,Sacramento,CA,95825,US
+1562,Patricia,CArty,,,79 Crosslands Drive,,Kennett Square,PA,19348,US
+1563,William J,Mahon Jr,,,PO Box 41 28 15th St.,,Jamestown,CO,80455-0041,US
+1564,Robert,Klaehn,,,Title,1325 N. Entrada Street,Chandler,AZ,85226,US
+1565,aaron,bender,,,19350 Puritas Avenue apt 317,,Cleveland,OH,44135,US
+1566,Douglas,Robillard,,,36 Brookridge Drive,,Little Rock,AR,72205,US
+1567,Mark,Lamb,,,5562 Hobart Street #611,,Pittsburgh,PA,15217,US
+1568,Dale,Abrams,,,7512 Wilderness Way,,Fairfax Station,VA,22039,US
+1569,Aaron,Lipman,,,2314 28th St Apt 9,,Santa Monica,CA,90405,US
+1570,Rolf,Andersen,,+47 40220813,Ensjosvingen 6 C,,Oslo,,661,NO
+1571,Chester,Burkhead,,,P. O. Box 721452,,norman,OK,73070,US
+1572,Elan,Grossman,,,366 ARLENE ST,,STATEN ISLAND,NY,10314-3224,US
+1573,James,Hinsey,,,53 Dove Street,,Portsmouth,RI,02871-1803,US
+1574,Kathleen,Owen,,,54 Rio Vista St.,,North Billerica,MA,01862,US
+1575,James,Lane,,,22006 NE 114th St,,Redmond,WA,98053,US
+1576,Terri,Schubel,,,6696 Deering Circle,,Sarasota,FL,34240,US
+1577,dennis,winters,,,4 anderson blvd,,geneva,IL,60134,US
+1578,Kellie,Petruzzelli,,,9417 N Richmond Ave,,Portland,OR,97203-1650,US
+1579,Sharon,Lee,,,82 West River Road,,Waterville,ME,04901,US
+1580,Kimberly,Lorenz,,,1233 South 19th Street,,Philadelphia,PA,19146,US
+1581,Alan,Ritter,,,62 Ruth Ct,,Wantagh,NY,11793,US
+1582,Michael D.,Toman,,,604 Fremont Ave. #3,,South Pasadena,CA,91030,US
+1583,Joseph,Myers,,447743493717,3 St Stephens Place,,Cambridge,,CB3 0JE,GB
+1584,Charles,Haywood,,,4100 West 121st Street,,Zionsville,IN,46077-9202,US
+1585,Richard,Brzustowicz,,,PO Box 85355,,Seattle,WA,98145,US
+1586,Lynn,Joiner,,,Walking Creek Productions,215 Central St.,Framingham,MA,01701,US
+1587,Nancy,Palmer,,,P. O. Box 5848,,Sun City West,AZ,85376,US
+1588,Andrew,Metcalf,,,CMR 480 BOX 1016,,APO,AE,09128,US
+1589,Courtney,Zucker,,,58 Callie Ln,,Menlo Park,CA,94025,US
+1590,James,Ransom,,,436 Sixth Street,,Traverse City,MI,49684,US
+1591,Jeffrey,Starr,,,1085 N Independence Ave,,Provo,UT,84604,US
+1592,Lester,Coffman,,,107 N. Gatehouse Dr. J,,Metairie,LA,70001,US
+1593,michael,izak,,,PO Box 58605,,Renton,WA,98058,US
+1594,Peter,Maloney,,,16 Leyton Road,,Norwood,MA,02062,US
+1595,Emily,Adamo,,,823 Stratford Way Apt K,,Frederick,MD,21701,US
+1596,Mark,Paulin,,,3021 NE 72nd Dr Ste 9 PMB 225,,Vancouver,WA,98661,US
+1597,Michael,Dulude,,,"1B Colonial Dr.
+Unit 11",,Andover,MA,01810,US
+1598,Richard,DeFranco,,,1334 Bannerstone Drive,,Painesville,OH,44077,US
+1599,Paul,Annis,,0113 2681989,152 Stainbeck Road,,LEEDS,West Yorkshire,LS7 2PP,GB
+1600,Clare,Shawcross,,,9 Kingsley Terrace,,Bedford,MA,01730,US
+1601,Robert,Brown,,,105 Northpointe Dr,,Oxford,MS,38655,US
+1602,Lawrence,Lennhoff,,,147 Milk Street Unit 10,,Westborough,MA,01581,US
+1603,Robert,Nichols,,,14778 Woodland Drive,,Eden,MD,21822,US
+1604,Thomas,Durrant,,,740 S 220 E,,Smithfield,UT,84335,US
+1605,Sherri,Quental,,,88 Harmon Avenue,,Somerset,MA,02726,US
+1606,Cerena,Storm,,,1730 Salem St.,,Chico,CA,95928,US
+1607,Jason,Long,,,198 Kalorama St. Apt. A,,Staunton,VA,24401,US
+1608,JAmes,Pruden,,,423 Spieker Terrace,,Toledo,OH,43605,US
+1609,Tejal,Kuray,,,272 Ward Ave Apt 28 I,,Bordentown,NJ,08505,US
+1610,Nicholas G.,Marconi,,,1800 Miccosukee Commons Dr Apt 1207,,Tallahassee,FL,32308,US
+1611,Sam,Ruhmkorff,,,3 Ashfield Lane,,South Hadley,MA,01075,US
+1612,John,Cooper,,,2128 Fallbrooke Ct,,Tallahassee,FL,32308,US
+1613,Catherine,Rockwood,,,36 Brettwood Rd,,Belmont,MA,02478,US
+1614,Sam,McDonald,,,424 S 5th Ave,,Highland Park,NJ,08904-2613,US
+1615,Keith,Hufford,,,106 Sunset Ln,,Morganton,GA,30560,US
+1616,John,Sidelinger,,,4751 Blank Road,,Sedro Woolley,WA,98284,US
+1617,Lorrie,Comeford,,,54 Maple St,,Middleton,MA,01949,US
+1618,Richard,Coad,,,2132 Berkeley Drive,,Santa Rosa,CA,95401,US
+1619,Jeffery,Maxey,,,2310 Ridge Ave,,Orlando,FL,32803,US
+1620,Michael,Kalman,,,23245 Fairmount Blvd,,Beachwood,OH,44122,US
+1621,Joseph,Savitz,,,1825 St. Julian Place 15-D,,Columbia,SC,29204,US
+1622,Carl,Fink,,,65 Cuba Hill Rd,,Greenlawn,NY,11740,US
+1623,Peter,Danakas,cosmar@shaw.ca,,154 Sheffield Road,,Winnipeg,MB,R3Y 1P3,Canada
+1624,Jeffrey P.,Duntemann,,,6636 East Corrine Drive,,Scottsdale,AZ,85254,US
+1625,Bethany,Lawler,,,4068 Ironton Dr,,West Richland,WA,99353,US
+1626,"Burns,",Bridget,,,"394 Lincoln Place
+C5",,Brooklyn,NY,11238,US
+1627,Rand,Brittain,,,7606 Briarwood Drive,,Myrtle Beach,SC,29572,US
+1628,Alec,Heifetz,,,43-22 Queens St Apt 4114,,Long Island City,NY,11101,US
+1629,Mark,Watson,,447714899417,Bramshaw Reading Road North,,Fleet,Hampshire,GU51 4AJ,GB
+1630,Paul,Stinchfield,,,700 Graceland Ave #407,,Des Plaines,IL,60016,US
+1631,Yakov,Varganov,,,196 SPRUCE MILL LN,,SCOTCH PLAINS,NJ,07076,US
+1632,Sunshine,Buchler,,,3745 Berkeley Rd,,Cleveland Heights,OH,44118,US
+1633,John,Stehling,,,429 LOST CORNER RD,,MORGANTON,NC,28655,US
+1634,climaco,gonzales,,,11229 Keota St.,,Parker,CO,80134,US
+1635,kevin,humphries,,+44 7932 042978,"2 Beachshaw Cottages
+West Hill",,OXTED,Surrey,RH8 9JD,GB
+1636,Gloria,Wall,,,881 San Rafael Avenue,,Mountain View,CA,94043,US
+1637,Daniel,Ring,,,13409 Sir Ramsay Way,,Herndon,VA,20171-4496,US
+1638,Jerry,Stearns,,,3421 44th Ave. S.,,Minneapolis,MN,55406,US
+1639,Robert,Cohen,,,5118 N. Placita Diaz,,Tucson,AZ,85718,US
+1640,Ken,Rokos,,,--None--,23244 Cass Avenue,Woodland Hills,CA,91364,US
+1641,Mark,Lewandoski,,,598 Mannakee St,,Rockville,,20850,US
+1642,Laura,Pratt,,,302 45th St W.,,Bradenton,FL,34209,US
+1643,Kai,Werner,,,130 INDIAN SPRINGS RD A,,Williamsburg,VA,23185,US
+1644,James,Emmons,,,2831 Oakmont Drive,,Sierra Vista,AZ,85650-5149,US
+1645,Peter,Nuro,,,17360 SW Cody St.,,Aloha,OR,97007-5352,US
+1646,Verinique,chambers,,,2429 bissonnet st. #215,,houston,TX,77005,US
+1647,JOHN,JENSEN,,,631 MILL ST,,HILLSBORO,WI,54634,US
+1648,Cyrus,Chauvin,,,17829 Peters,,Roseville,MI,48066,US
+1649,TR,Tate,,,4058 S 77 St Apt 4,,Milwaukee,WI,53220,US
+1650,Kevin,Herr,,,20 Shady Nook Ave,,Catonsville,MD,21228,US
+1651,Louann,Miller,,,242 South Oak Branch Road,,Waxahachie,TX,75167-7830,US
+1652,Alexander,Brown,,,1819 Fairway St.,,Eau Claire,WI,54701,US
+1653,Eric,Hillenbrand,,,606 Sheridan Rd.,,Evansville,IN,47710,US
+1654,Stephen,Grote,,,PO Box 156,,Chinook,WA,98614,US
+1655,Eleanor,Skinner,,,8 Marinello Ter Fl 2,,Albany,NY,12209,US
+1656,Mitchell,Tasman,,,9 Hawthorne Pl Apt 3D,,Boston,MA,02114-2319,US
+1657,Roger,Richards,,,298 Buckhead Avenue NE #S-1004,,Atlanta,GA,30305,US
+1658,Stephen,Rinsler,,,14 Glen Crest Drive,,Arden,NC,28704,US
+1659,John,King,jk2475@nyu.edu,,894 Claydon Way,,Altamonte,FL,32701,US
+1660,Mark,Lillehaugen,mclillehaugen@gmail.com,,4233 South Rivershore drive,,moorhead,mn,56560,US
+1661,Aleksei,Timakov,,650096469,"Plaza Catalunya 1,  5F",,Barcelona,Catalunya,8002,ES
+1662,Andrew,Geliher,,7548094731,27 Shrigley Court Church Street,,Bollington,,sk10 5py,GB
+1663,spaceysun,SunKai,,,6215 NE 92nd Dr C/O RSE936,,Portland,OR,97253,US
+1664,Bridget,Burns,,,394 Lincoln Place C5,,Brooklyn,NY,11238,US
+1665,Brian,McCabe,,,1108 Carrie Ave,,Endicott,NY,13760,US
+1666,Margaret,Trauth,,,526 South Genois,,New Orleans,LA,70119,US
+1667,Piers,Rippey,,,625 NW Everett Street #103,,Portland,OR,97209,US
+1668,Joy,Solomon,,,"28 Cottage St
+Apt 2",,Newport,VT,05855,US
+1669,Frederick,Keller,,,406 Highway 23 South,,Sandstone,MN,55072,US
+1670,Ben,Sampson,,,4813 W Lavey Rd,,Glendale,AZ,85306,US
+1671,Wayne,Lewis,,,4803 76th St,,Lubbock,TX,79424-2148,US
+1672,Jason,Williams,,,10710A Whitman Avenue North,,Seattle,WA,98133,US
+1673,Geoff,Cohen,,,None,68 Erie Ave,Newton,MA,02461,US
+1674,andrew,wilson,,,P. O. Box 746,,Wauchula,FL,33873,US
+1675,Ann,Greenfieldt,,,13 Woodland Drive,,Yorktown Heights,NY,10598,US
+1676,Joy,Wilson,,,140 Lakewood Drive,,Gadsden,AL,35901,US
+1677,Peter,Maranci,,,"221 Park St.
+Apt 16",,North Attleborough,MA,02760,US
+1678,Heather,Sauer,,613-825-4096,9 Foxfield Dr,,Nepean,Ontario,K2J 1K5,CA
+1679,Michael,Dolzani,,,16887 Ridge Road,,North Royalton,OH,44133,US
+1680,Raymond,Babbie,,,6802 20th Ave NE,,Seattle,WA,98115,US
+1681,Jane,Jordan,,,"1835 S 57th St
+1st Floor",,Philadelphia,PA,19143,US
+1682,Hilary,Robbeloth,,,1001 N Yakima Ave Apt 106,,Tacoma,WA,98403,US
+1683,Dawn,Cavallero,,,1582 Oneil Circle,,Rochester Hills,MI,48307,US
+1684,Thaddeus,Chase,,,414 Terry Meadows Drive,,Waterville,NY,13480,US
+1685,Andrew,Page,,,14 Austin,,Irvine,CA,92604,US
+1686,Alessandro,C,,,3808 Columbus Drive,,McKinney,TX,75070,US
+1687,Stephanie,Fischer,,,CXP189824,5 South Main Street,Englishtown,NJ,07726,US
+1688,Christopher,Hogg,,,400 Oakwood PL NE,,Albuquerque,NM,87123,US
+1689,Terry,Hill,,613-825-4096,9 Foxfield Dr,,Nepean,Ontario,K2J 1K5,CA
+1690,Veronica,Dowland,,+44 7743325591,26 Madeira Avenue,,Whitley Bay,,NE26 1SF,GB
+1691,Elaine,Elias,,6137909032,735 Bunchberry Way,,Ottawa,ON,K1T 0J8,CA
+1692,Gene,Wisness,,,823 N. Main St.,,Crookston,MN,56716,US
+1693,WILLIAM,SNAVELY,,,5100 W 6th St Apt H20,,Lawrence,KS,66049,US
+1694,Steven,Lord,,,null,42 Newport Ave,North Kingstown,RI,02852,US
+1695,Debra,Krol,,,1821 E. Georgia Ave.,,Phoenix,AZ,85016,US
+1696,Stephen,Watson,,,1419 West Woodlawn Avenue,,San Antonio,TX,78201-5528,US
+1697,Neil,Shapiro,,,34 Spencer Dr.,,Bethpage,NY,11714,US
+1698,Susan,Haynes,,,10032 W. Ellsworth Rd,,Ann Arbor,MI,48103,US
+1699,Emilie,Gatfield,,,N/A,410 North First Street #329,San Jose,CA,95112,US
+1700,Patrick,ONeill,,,5555 Ladybird Ln,,La Jolla,CA,92037-7721,US
+1701,Bruce,Townley,,,601 Montgomery Street Suite 315,,San Francisco,CA,94111-2672,US
+1702,Ira,Thornhill,,,2003 Fred Bacot Road,,Summit,MS,39666,US
+1703,Mark,Fletcher,,,3202 Ridge Oak Dr,,Garland,TX,75044,US
+1704,Curt,Tucker,,,2602 Oglethorpe Cir,,Brookhaven,GA,30319,US
+1705,Nathan,Brierly,,,Signum University,15113 Philip Lee Rd,Chantilly,VA,20151,US
+1706,Christopher,Libbrecht,,,33 Cornell Ave,,Hawthorne,NJ,07506,US
+1707,DENISE,TROWBRIDGE,,,Dee's Personal Card,181 25th Av. East,Bradenton,FL,34208,US
+1708,Uncle Michael,Bringmann,,,10000 Mirage Cove,,Austin,TX,78717,US
+1709,William,Fisher,,61490970261,147 Copperfield Street Geebung,,Brisbane,Queensland,4034,AU
+1710,Chris,Wolf,,,"394 Lincoln Place
+Apt C5",,Brooklyn,NY,11238-5819,US
+1711,Alberto,Candel,,,17624 Lanark St,,Northridge,CA,91325,US
+1712,Kevin,Gliner,,,222 West Ave #3004,,Austin,TX,78701,US
+1713,Dunn,Kevin,,,H&R Block,10 East Easter Avenue,Centennial,CO,80122,US
+1714,matthew,todd,,,1474 elmore road,,pemberville,OH,43450,US
+1715,Jeffrey,Bantly,,,71 South Gladstone Ave,,Aurora,IL,60506,US
+1716,Tobi,Siffert,,,4476 Utica St.,,Denver,CO,80212,US
+1717,Aliza,Dichter,,,342 Mountain Turnpike Road,,Catskill,NY,12414,US
+1718,Melinda,Whitfield,,,Whitfield Enterprises LLC,3621 Plano Rd,Bowling Green,KY,42104,US
+1719,Nathan,Daniel,,,IFS,36 Emery St,Medford,MA,02155,US
+1720,Sheryl,Knowles,,,570 PATRICK WAY,,LOS ALTOS,CA,94022,US
+1721,Diana,DePasquale,,,227 West Merry Avenue,,Bowling Green,OH,43402,US
+1722,Coelynn,McIninch,,,"108 Lowell St
+apt 1",,Waltham,MA,02453,US
+1723,Theodore James,Salwen,,,142-10 Roosevelt Ave. Apt. 319,,Flushing,NY,11354,US
+1724,Jame,Scholl,,,"6704 Menchaca Rd., Unit 40",,Austin,TX,78745,US
+1725,McCullogh,Brian,,5146946199,26 Kirkland Blvd,,Kirkland,QC,H9J 1N4,CA
+1726,Jeffrey,Paulsen,,,4985 Butler Dr,,Troy,MI,48085,US
+1727,Jacob,Blanchet,,,40 Royal Ave,,Providence,RI,02904,US
+1728,Charlotte,Tan,,,6817 Holly Park Dr. S,,Seattle,WA,98118,US
+1729,Caroline,Bunts,,,2729 Lombard Street #2,,San Francisco,CA,94123,US
+1730,Henry,Moulder,,,116 Chestnut Street,,GREENVILLE,SC,29605,US
+1731,Stef,Schwartz,,,831 E. 17th Street,,Oakland,CA,94606,US
+1732,David,Bean,,,66 East 9th Street #1708,,St. Paul,MN,55101,US
+1733,Michael,Reese,,,39555 McElroy ST,,Sandy,OR,97055,US
+1734,michel,thouati,,,1030 Creston Road,,Berkeley,CA,94708,US
+1735,Adam,Wilson,,7787727659,6680 Gamba Drive,,Richmond,BC,V7C 2G5,CA
+1736,Brandy,Lewis,,,12688 16th Street,,Chino,CA,91710,US
+1737,Steve,Seidel,,,6 Hemlock Rd,,Lansdowne,PA,19050,US
+1738,Adie,Whitaker,,,1417 Cornell Drive,,Davis,CA,95616,US
+1739,Andrew,O'Higgins,,604-899-1104,#503 238 Davie Street Bridgeview Place,,Vancouver,,V6B5X8,CA
+1740,WILLIAM,FULLER,,,PO BOX 183,,NEWCASTLE,WY,82701-0183,US
+1741,Christopher,Maksudian,,,3000 Ballard Mill Dr.,,Columbia,MO,65203,US
+1742,Cynthia,Schnautz,,,17819 NE 139th St.,,Redmond,WA,98052,US
+1743,David,Demers,,6042507155,168 Becky Way,,Salt Spring Island,BC,V8K 2X8,CA
+1744,Paul,Jenkins,,,4609 Green Creek Road,,Schuyler,VA,22969,US
+1745,Debbie,Aliya,,,1853 Woods Road,,Fenwick,MI,48834,US
+1746,Alexander,Power,,,729 Ne 9th St,,ANKENY,IA,50021,US
+1747,,Emery-Pratt,receiving@emery-pratt.com,989-723-4677,1966 W M 21,,Owosso,MI,48867-9317,US
+1748,Steve,Diez,,,2591 N. Water Circle,,Tucson,AZ,85712,US
+1749,Renee,Van Ginhoven,,,1402 Canyon Hills Dr NE,,Albuquerque,NM,87112,US
+1750,Ryan,Cox,,64211272106,"123G Johnsons Road
+RD1",,Upper Hutt,Wellington,5371,NZ
+1751,Maxwell,Heath,,,87 Clarendon Avenue,,Somerville,MA,02144,US
+1752,Dennis,May,,,8608 Oakview CT SE,,Olympia,WA,98513,US
+1753,Patrick,O'Neill,,,5555 Ladybird Ln,,LA JOLLA,CA,92037,US
+1754,Celestial,Mantra,,,1110 hardy ave,,Orlando,FL,32803,US
+1755,Joanna,Levin,,,1 University Dr Smith Hall 204,,"Orange, Ca",CA,92866,US
+1756,Kwan,Hon Luen,,,6650 NE Mt. St. Helens Ave C/O SGW-HMTG,,Portland,OR,97252,US
+1757,Robin,Udell,,,10711 Saint Margaret's Way,,Silver Spring,MD,20902,US
+1758,Louis,Opter,,,545 Guerrero St Apt. 11,,San Francisco,CA,94110,US
+1759,christian,schardt,,491623625646,"fabrikgasse 2
+artec",,lÃ¶ÃŸnitz,saxony,8294,DE
+1760,David,Schneider,,5197495310,21 Esson St,,Kitchener,ON,N2M2V1,CA
+1761,Ruth Ann,Orlansky,,,351 Pleasant St. Box 119,,Northampton,MA,01060,US
+1762,Robert,Raines,,,370 Sunrise Ave,,Harrisonburg,VA,22801,US
+1763,Gabriel,Mckee,,,New York University,6 Wilkes St,Beacon,NY,12508-2010,US
+1764,Angus,Burke,,,654 Ridge Crest Ct,,Bloomington,IN,47401,US
+1765,Roy,Ng,,,8824 Springfield,,Skokie,IL,60076-2268,US
+1766,Shirley,Rose,,204-453-3378,702-870 Cambridge Street,,Winnipeg,Manitoba,R3M 3H5,CA
+1767,Patricia,Polach,,,5301 Danbury Rd,,Bethesda,MD,20814,US
+1768,Erik,Mann,,,13072 EBENEZER CHAPEL DR,,CLARKSBURG,MD,20871,US
+1769,John,Kingdon,,9058160514,5547 Waterwind Cres,,Mississauga,Ontario,L5M 0G4,CA
+1770,Shira,Hereld,,,"150 S Independence Mall W, Apt 312",,Philadelphia,PA,19106,US
+1771,M.A.,Florin,,,Str. Vaselor #31,Sector 2,Bucharest,,021254,RO
+1772,Jim,Mladenovic,,,606 Silver Fox Court,,INDIANAPOLIS,IN,46217,US
+1773,Jeremy,Bratt,,,4206 Sheridan Street,,University Park,MD,20782,US
+1774,Diane,Bruc,,613 225 9920,29 Vanson ave.,,Ottawa,Ontario,K2E 6A9,CA
+1775,Bruce,Pedlar,,4164946947,80 Forest Manor Rd Apt 1117,,Toronto,Ontario,M2J1M6,CA
+1776,Richard,Badger,,,22 Fourth ST Apt. B,,Dover,NH,03820,US
+1777,Michelle,Winchester,,,23808 Coyote Road,,Greentop,MO,63546,US
+1778,Scott,Franzen,,,uHu-GmbH,2191/2 So. Main St. Apartment 2,Livingston,MT,59047,US
+1779,Jaime,Tamez,,,520 El Paraiso Road NW,,Los Ranchos,NM,87107,US
+1780,Christopher,Blough,,,PO BOX 871371,,VANCOUVER,WA,98687-1371,US
+1781,Jared,Harris,,,978 Cragmont Ave.,,Berkeley,CA,94708,US
+1782,Georgiy,Donde,,,4624 SE 58th Ave,,Portland,OR,97206,US
+1783,Marc,Ganzglass,,,39 Withers Street Apt 3R,,Brooklyn,NY,11211,US
+1784,Kay,House,,,44 East Glenview St,,Marion,NC,28752,US
+1785,Beatrice,Brenner,,,1268 Atkinson Ave,,Bloomfield,MI,48302,US
+1786,Eric,Swartz,,,18101 N Rim Dr,,Leander,TX,78641,US
+1787,Jason,Clarke,,,342 Ash St.,,Reading,MA,01867-3630,US
+1788,Christopher,Rowe,,,439 N UPPER ST,,LEXINGTON,KY,40508-1450,US
+1789,Joshua,Gale,,,3829 Denfeld Ave.,,Kensington,MD,20895,US
+1790,Rob,McAndrews,,,5303 Camellia Avenue,,Sacramento,CA,95819,US
+1791,Jennifer,Thurgate,,61413974281,79B King St,,Mascot,New South Wales,2020,AU
+1792,Steven,H.,,,239 West Whipp Rd.,,Dayton,OH,45459,US
+1793,Rachel,Cali,,,401 W La Veta Ave #46,,ORANGE,CA,92866,US
+1794,Claire,Arnett,,,4816 Aurora Ave. N. Unit B,,Seattle,WA,98103,US
+1795,Samantha,Boswell,,3435744750,191 Bradley Avenue,,Ottawa,Ontario,K1L 7E1,CA
+1796,Michael,Moe,,,4621 NW 32nd Place,,Oklahoma City,OK,73122,US
+1797,Chris,Markwyn,,,129 Leon Street,,Madison,WI,53714,US
+1798,Sean,Robinson,,,5314 Montague St Apt 3,,Charlotte,NC,28205,US
+1799,June,Swinski,,,5544 Bluecoat Lane,,Columbia,MD,21045,US
+1800,Drew,Shannon,,,1650 Sutton Ave,,Cincinnati,OH,45230,US
+1801,Vonya,Perham,,,"44 Trident Avenue
+Apt. 1",,Winthrop,MA,02152,US
+1802,Alice,Bentley,,,17823 McLean Rd SW,,Vashon,WA,98070,US
+1803,Al,Rossin,,,1625 Hurlbut Lane,,Sebastopol,CA,95472,US
+1804,BARB,JOHNSON,,,1115 TAYLOR ST  #2,,SAN FRANCISCO,CA,94108,US
+1805,Jeff,Baker,,,2651 N. Garland Ave,,"WICHITA, Kansas",KS,67204,US
+1806,Stuart,Moore,,,512 Clinton Street #2,,Brooklyn,NY,11231-3351,US
+1807,Patrick,Macijeski,,410-485-3031,4210 Parkwood Ave,,Baltimore,MD,21206-5613,US
+1808,Michael,Burten,,,6 Bridge street,,Millers Falls,MA,01349,US
+1809,Andreas Vermehren,Holm,,25323656,Forlaget Virkelig,"ValbygÃ¥rdsvej 57, 2TH",Valby,,2500,DK
+1810,Jeffrey,Pease,,,10556 Dabney Drive,,San Diego,CA,92126,US
+1811,John,Phillips,,,9470 Bluff Lake,,Zeeland,MI,49464,US
+1812,Lisa Trombi,Locus Publications,,,655 13th Street #100,,Oakland,CA,94612,US
+1813,Louis,Gill,,,8515 Brodie Ln Apt 2132,,Austin,TX,78745,US
+1814,Kate,Ouimette,,,28 Columbus Ave,,Holyoke,MA,01040,US
+1815,Jamie,Ayers,,,"710 Van Ness Ave
+PMB 190",,Fresno,CA,93721,US
+1816,Douglas,Muirhead,,,7850 W 95th St,,Bloomington,MN,55438,US
+1817,ROBERT,TAYLOR,,407681813,19 BERNARD ST,,SPOTSWOOD,Victoria,3015,AU
+1818,Kristina,Atanasoff,,,50 E 98TH ST APT 11L-5,,NEW YORK,NY,10029,US
+1819,KC,Bell,,,C/o Melanie Cliff 14513 Hansel Avenue,,Truckee,CA,96161,US
+1820,Adam,Smith,,,1622 Stella Lane,,Hood River,OR,97031,US
+1821,Elisabeth,Hall,,,2425 Michigan St NE,,Grand Rapids,MI,49506,US
+1822,James,Hughey,,,PO Box 812,,Bennettsville,SC,29512,US
+1823,Edd,Vick,,,1505 SW Alaska St,,Seattle,WA,98106,US
+1824,William,Clancey,,,415 Asilomar Ave,,Pacific Grove,CA,93950-3715,US
+1825,Stephen,Frug,,,129 Christopher Circle,,Ithaca,NY,14850,US
+1826,Theodore,Sweetser,,,225 S. Thurston Ave.,,Los Angeles,CA,90049-3123,US
+1827,James,J,,,10795 Wilkins Avenue,,Los Angeles,CA,90024,US
+1828,Marty,Woess,,,60 1st Ave Apt 5F,,New York,NY,10009,US
+1829,Matthew,Kelley,,,1850 Collier Way,,Tuscaloosa,AL,35405,US
+1830,Robert,Guffey,,,5650 E. Los Arcos St. Apt. 9,,Long Beach,CA,90815,US
+1831,Mark,Lewandowski,,,10712 N Milam Ln,,Casey,IL,62420,US
+1832,Bryan,Moose,,,"7733 Castleton Lane   Columbia, SC  29223",,Columbia,SC,29223,US
+1833,Brian,Siano,,,Brian Siano,4321 Larchwood Ave,Philadelphia,PA,19104,US
+1834,Alexander,Krislov,,,22333 South Woodland,,Shaker Heights,OH,44122,US
+1835,Robert,Torbensen,,,"Robert B. Torbensen
+530 Cedar Street",,San Carlos,CA,94070,US
+1836,jphn,Gillespie,,,popcorn packers,"25 eoute 31 south
+pmb 1006",pennington,NJ,08534,US
+1837,Andrew,Dickenson,,+44 7960 565638,"15 Wakedean Gardens
+Yatton",,Bristol,UK,BS49 4BL,GB
+1838,Jeannine,Deubel,,,1513 KENILWORTH AVE,,BERWYN,IL,60402,US
+1839,Diana,Slivinska,,,198 W. Prospect Ave.,,Pittsburgh,PA,15205-2129,US
+1840,Steven,Ward,,,239 West Whipp Rd.,,Dayton,OH,45459,US
+1841,Joshua,Begley,,,"632 GEORGETOWN DR
+APT C",,CASSELBERRY,FL,32707,US
+1842,Brian,Woods,,,25502 Kensington Pl,,Great Neck,NY,11020,US
+1843,Chase,Weynand,,,2304 9th Ave Apartment B,,Greeley,CO,80639,US
+1844,Timothy,Davidson,,,35 REDTAIL CT,,DILLON,CO,80435-8458,US
+1845,Norman,Albert,,,1473 7th ave,,San Francisco,CA,94122,US
+1846,Brennan,Enos,,,Sci Fi Factory,10716 North Beach Street,Fort Worth,TX,76244,US
+1847,Eric,Van,,,276 Mount Auburn St.,,Watertown,MA,02472-1963,US
+1848,Christopher Alexander,Brestrup,,90294846,Haakon Tveters vei 11c,,Oslo,,682,NO
+1849,David,Afsharirad,,,11609 N Oaks Dr,,Austin,TX,78753,US
+1850,Galen L,Fletcher,,,60 North 500 West Apt C4,,Mount Pleasant,UT,84647,US
+1851,Harmonious,Clarity,,,11727 Gatesden Drive,,TOMBALL,TX,77377,US
+1852,Samuel,Pottle,,,145 Pleasant St,,Oxford,ME,04270,US
+1853,Dennis,Hager,,,5529 Ashview Drive Apt B,,Indianapolis,IN,46237,US
+1854,Gail,Luce,,,613 Jamison St,,Fairmont,WV,26554,US
+1855,Michael,Shuman,,,8002 W Hiawatha St,,Tampa,FL,33615,US
+1856,Paul,Storm,,,2740 Big Horn Cir,,Lafayette,CO,80026,US
+1857,Eve,Zelinsky,,,"115 West Elm
+Apt 1",,New Haven,CT,06515,US
+1858,ARNOLD P.,"WILKING, JR.",,,P. O. BOX 1225,,METAIRIE,LA,70004-1225,US
+1859,Conor,Hullman,conor.squarebooks@gmail.com,,160 Courthouse Square,,Oxford,MS,38655,US
+1860,Steve,Davidson,stevedavidson.amazingstories@gmail.com,603-290-0351,4125 8th Court,,Lantana,FL,33462,US
+1861,Denise,McKnight,,,16525 SW 113th Ave,,Tigard,OR,97224,US
+1862,Kenneth,Davis,,,Retired,194 Crowder St,Barnesville,GA,30204,US
+1863,janet,hess,,,1711 john glenn rd,,dayton,OH,45420,US
+1864,Peter,Nickless,,408140887,5 Holloway Street,,Boort,VIC,3537,AU
+1865,Elizabeth,Wirth,,,4627 SE Mitchell St,,Portland,OR,97206,US
+1866,Ethan,Glasser-Camp,,,"1250 Ocean Parkway
+Apt 2K",,Brooklyn,NY,11230,US
+1867,Susan,Kelley,,,76 Wildflower Circle,,Westfield,MA,01085,US
+1868,James,Quick,,,13 Nonantum Place,,Newton,MA,02458,US
+1869,Sean,Crowley,,,202 W. 8th St.,,Georgetown,IL,61846,US
+1870,Katie,Seitz,,,407 Tulip Ave. Apt. 204,,Takoma Park,MD,20912,US
+1871,Mark,Zdziarski,,,19 Rhone Rd.,,Hopatcong,NJ,07843,US
+1872,William,Bodkin,,,15 B Mohegan Ave,,Port Washington,NY,11050,US
+1873,Brian,M Doherty,,,28400 Avenida Condesa,,CATHEDRAL CITY,CA,92234,US
+1874,Dan,Ispas,,,2000 N Linden St Apt K307,,Normal,IL,61761,US
+1875,Ralph,Maresca,,,214 maryland ave,,Rensselaer,NY,12144-3824,US
+1876,Erin,Ribka,,,2140 S Carrollton Ave,,New Orleans,LA,70118,US
+1877,Scott,Cupp,,,PO Box 1896,,Alpine,TX,79831,US
+1878,Wm.,Michael,,,420 SAINT JAMES PL NW,,Marietta,GA,30064-1400,US
+1879,Amy,Branum,,,307 Southway,,Baltimore,MD,21218-2518,US
+1880,Gustavo,Bamberger,,,5134 S. Woodlawn Ave.,,Chicago,IL,60615,US
+1881,Roger,Johnson,,,40120 Coontrap Rd,,Gonzales,LA,70737,US
+1882,Brett,Lord,,,432 Scotts Creek Trail,,Hermitage,TN,37076,US
+1883,Deb,Dumais,,,YBP Library Services,999 Maple Street 729464,Contoocook,NH,03229,US
+1884,Stephen,West,,6134064102,18 Sheahan Crescent,,Ottawa,Ontario,K2H 8M2,CA
+1885,Laurel,Elms,,,905 Old Oak Rd,,Baltimore,MD,21212,US
+1886,Michael,Booth,,,8 2nd St,,Maynard,MA,01754,US
+1887,Rachel,Holmen,,,2731 California St,,Berkeley,CA,94703,US
+1888,lee,E McDowell,,,28809 NE 112th Way,,Duvall,WA,98019,US
+1889,Michael,Orend,,,6333 Canoga Avennue Apartment 236,,Woodland Hills,CA,91367,US
+1890,Brad,Berrett,,,3082 N Canyon Rd,,Provo,UT,84604,US
+1891,Howard,Joseph,,402225558,POBox 2146 Lygon Street North,,BRUNSWICK EAST,VICTORIA,3057,AU
+1892,Daniel,Hallock,,2046881520,215-2945 Pembina Hwy,,Winnipeg,MB,R3T 3R1,CA
+1893,JOHN,VASCO JR,,,646 CONOVER RD,,DURHAM,NC,27703,US
+1894,Gregory,Kerkman,,,1408 Annie Ct.,,Sheboygan,WI,53083,US
+1895,David,Allbritton,,,"414 Garden Brook Trail Bldg. Bld 4, Apartment 0414",,Birmingham,AL,35244-1843,US
+1896,Richard,Wagner,,4915122377770,Hauptstrasse 91/1,,Leinfelden-Echterdingen,,70771,DE
+1897,Robert,Cunniff,,,35 Hillcrest Rd,,Cedar Grove,NJ,07009,US
+1898,Zeno,"Agency, LTd",berlyne@zenoagency.com,,Primrose Hill Business Centre,110 Gloucester Avenue,London,,NW1 8HX,United Kingdom
+1899,William,Varteresian,,,52 Middle Street,,Lexington,MA,02421,US
+1900,Benjamin,Yalow,,,2502 Navarro Trl,,Euless,TX,76039,US
+1901,Ignacio,Borrajo Iniesta,,34915418266,"Marques de Urquijo, 47, 4 A",,Madrid,,28008,ES
+1902,Varsha,Ganesh,,,378 Zemp Way NE,,North Bend,WA,98045,US
+1903,Richard,Hurt,,,14918 E. Black Oak St.,,Wichita,KS,67230,US
+1904,Kenneth,Faig,,,2020 Chestnut Ave Apt. 405,,Glenview,IL,60025-1651,US
+1905,Serge,Mailloux,,,1208 Monte Largo Ct. NE,,Albuquerque,NM,87123,US
+1906,Ronald,Snyder,,,1115 Tace Dr Apt-1D,,Essex,MD,21221,US
+1907,Nick,Moroney,,,246 Tilden Way,,Edgewater,MD,21037,US
+1908,Michael,Ciaraldi,,,9 Cabot Drive,,Shrewsbury,MA,01545,US
+1909,Peter,Hernandez,,,4653 Vista Buena St Unit B,,Santa Barbara,,93110,US
+1910,Shir,Goldberg,,,1007 SE 49th St,,Portland,OR,97215,US
+1911,Arin Melissa,Brenner,,,324 Salem Ave SW Apt 203,,Roanoke,VA,24016,US
+1912,Phillip,Lee,,,5106 Bridgewood Dr.,,Durham,NC,27713,US
+1913,Mary,Lee,,,2030 KENSINGTON RD,,TOLEDO,OH,43607,US
+1914,adelina,valenzuela,,,7610 Harman Road,,Copperas Cove,TX,76522,US
+1915,Alexander,Lee,,,31 Hunters Lane,,Ithaca,NY,14850,US
+1916,Bogi,Perelmutter,,,1627 W 21st St,,Lawrence,KS,66046,US
+1917,Bret,Bertholf,,,100 E 51st Ave,,Denver,CO,80216,US
+1918,Pieter,Lusse,,6591193697,27 Lorong 41 Geylang West wing #04-02,,Singapore,,387844,SG
+1919,William,Van Arsdel,,,2364 Sonoita Drive,,Sierra Vista,AZ,85635,US
+1920,Trace,Heskett,,,6672 BRENNAN AVE,,WEST HILLS,CA,91307,US
+1921,Tory,Werne,,,109 Hearthstone Drive,,Woodstock,GA,30189-5265,US
+1922,Yaakov,Smith,,,423 10th Street Drive NW,,Hickory,NC,28601,US
+1923,David,Rosenblum,,,750 Port St 1406,,Alexandria,VA,22314,US
+1924,Jivan,Hovsepyan,,,2017 Layton St,,Pasadena,CA,91104,US
+1925,KF,Griffith,,,10807 Livingston Drive,,New Port Richey,FL,34654,US
+1926,Paul,Fowler,,,1040 S Florence St,,Denver,CO,80247,US
+1927,Christine,Stepnitz,,,312 Radstock Road,,Catonsville,MD,21228,US
+1928,Laurence,Bird,,,6 Spruce Tree Ln,,Forestdale,MA,02644-1644,US
+1929,David,McLaren,,,201 Houston Ave NE,,Roanoke,VA,24012,US
+1930,Chole,Oriotis,,,216 Randolph Road,,Toronto,Ontario,M4G 3S7,CA
+1931,Sandra,McLean,,,438 Old Forge Crossing,,Devon,PA,19333,US
+1932,David,Edmonds,,,3810 Lochmoor Dr,,Lansing,MI,48911,US
+1933,Robert,,,,652 S Harper St,,Laurens,SC,29360-2864,US
+1934,David H.,Smith,,,6908 Fairfax Drive Unit 300,,Arlington,VA,22213,US
+1935,Tim,Evans,,,134 Calvin Court,,Bowling Green,KY,42104,US
+1936,Karen,Shannon,,,261 Trianon Way,,Los Altos,CA,94022,US
+1937,Patricia,Briggs,,,27111 W Kelly Rd,,Benton City,WA,99320-7623,US
+1938,Ann,Peters,,,233 Edgewood Drive,,Richland,WA,99352,US
+1939,Paul,Saarma,,7444115949,19 Bridgewater House Hooten Lane,,Leigh,Lancashire,WN7 3BF,GB
+1940,Scott,Campbell,,,3117 Leyton Lane,,Madison,WI,53713,US
+1941,Meredith,Selvoski,,,939 Alexander Spring Rd,,Carlisle,PA,17015,US
+1942,Adrienne,Gonzalez,,,2062 Aspen Glade Dr.,,Kingwood,TX,77339,US
+1943,Deanna,Zinn,,,2382 Mill Rd,,Mechanicsburg,PA,17055,US
+1944,Nick,Wright,,,1805 Eckard Ave,,Abington,PA,19001,US
+1945,Joyce,Paisley,,,2210 N Sleepy Creek Rd,,Cross Jct,VA,22625,US
+1946,Laura,Snow,,,11705 Mathis Way,,Grass Valley,CA,95949,US
+1947,Jaques,andre,,,2656 Camino Del Sol,,Fullerton,CA,92833,US
+1948,Adam,Mulligan,,,729 Clearcrest Cres,,Ottawa,ON,K4A 3E7,US
+1949,Justin,Lavoie,,,"130 Bowdoin Street
+Apt 407",,Boston,MA,02108,US
+1950,Joseph,Pushkal,,,16 Clover St,,Larchmont,NY,10538,US
+1951,KELLY,JENSEN,,,10 Auburn Way,,East Stroudsburg,PA,18302,US
+1952,Joseph,Shargal,,972549996651,Kiryat Sefer 15,,Haifa,,3467630,IL
+1953,Christina,Fanciullo,,,5509 Emerson Ave S.,,Minneapolis,MN,55419,US
+1954,Richard,Price,,,"4039 N. Long Ave.
+Unit 1",,Chicago,IL,60641,US
+1955,Richard,Imbro,,,"6655 Clark Ave.
+Unit #671",,Newark,CA,94560,US
+1956,Daniel,Cook,,,16300 107th Ave NE,,Bothell,WA,98011,US
+1957,Stephen,Mazur,,,12 Abbott Court,,Flemington,NJ,08822,US
+1958,Gary,Gentile,,,GGP,500 Lehigh Gorge Drive,Jim Thorpe,PA,18229,US
+1959,Tian,Qin,,,3320 Purdue Ave,,Dallas,TX,75225,US
+1960,Richard,Milin,,,18 East 12th Street Apt. 2B,,New York,NY,10003,US
+1961,Layla,Adelman,,,4222 McCaslin St,,Pittsburgh,PA,15217,US
+1962,Michael,Saler,,,288 Fairlawn Drive,,Berkeley,CA,94708,US
+1963,Kyle,McAbee,,,9-G Ridge Road,,Greenbelt,,20770,US
+1964,Lauren,Knoizen,,,"2501 9th rd s
+552",,Arlington,VA,22204,US
+1965,Richard,Wodtli,,,2949 Ingalls Way,,Eugene,OR,97405,US
+1966,Brian,Emrich,,,1518 Dorchester Road,,Brooklyn,NY,11226,US
+1967,John,McClelland,,,21 Eastport Court,,Lutherville,MD,21093,US
+1968,Craig,Meier,,,5624 73rd Ave No,,Brooklyn Park,MN,55429,US
+1969,Brian,Cook,,,3518 NE 70th Ave,,Portland,OR,97213,US
+1970,James,Merryman,,,4575 Gann Crossing SW,,Smyrna,GA,30082,US
+1971,Charlotte,Lopez,,,317 South Maple Avenue,,Oak Park,IL,60302,US
+1972,Saranga,Ashoka,,,4869 Willow Rd Apt 304,,Pleasanton,CA,94588,US
+1973,Nuriya,Nurgalieva,,41765877545,Allenmoosstrasse 46,,Zurich,Zurich,8057,CH
+1974,Koen,Calis,,32473798388,"Gapaardstraat, 10",,Brugge (BelgiÃ«),,8000,BE
+1975,De Waal,Beukes,,,Aramex,"4297 Express Lane, Sarasota, FL 34249 STB 10810",Sarasota,FL,34249,US
+1976,Joe,Pettit,,,Blackwood Bookhouse,1669 Ridgefield Street,Eugene,OR,97404,US
+1977,Matthew,McKenzie,,,1580 Barrington Rd,,Upper Arlington,OH,43221,US
+1978,Nikolai,Maljuzic,,,1809 Belmont Road NW  #2,,Washington,DC,20009,US
+1979,Acq,Mono,,,Texas A&M University Library,"Texas A&M University Library
+5000 TAMU",College Station,TX,77843-5000,US
+1980,NIGEL,BROWN,,+44 7809108346,2 SHERATON CLOSE ELSTREE,,BOREHAMWOOD,,WD6 3PZ,GB
+1981,Thornwell,Simons,,,Simons,43 Godbold Court,Columbia,SC,29204,US
+1982,Katherine,Prevost,,,1900 Broad Street,,Cranston,RI,02905,US
+1983,Nathan,Andrew,,,1309 Ellis Hollow Rd,,Ithaca,NY,14850,US
+1984,Richard,Bleiler,,,"Homer Babbidge Library, U-1005RI
+369 Fairfield Road, University of Connecticut",,Storrs,CT,06269,US
+1985,Jacob,Kaus,,,191 Pineview Estates Drive,,Seville,OH,44273,US
+1986,Jennifer,Leigh,,,4636 Grinding Stone Dr,,Raleigh,NC,27604,US
+1987,janis,buckingham,,,2351 Garfield Ave,,Altadena,CA,91001-2924,US
+1988,Jean,Rossner,,,8 Beekman Place,,Agawam,MA,01001,US
+1989,Zachary,Mondejar,,,2271 East 550 North,,St George,UT,84790,US
+1990,Alvaro,,,,84 Mission Ct,,Foothill Ranch,CA,92610,US
+1991,Ian,Flockhart,,,61 Gilson Road,,Littleton,MA,01460,US
+1992,Janice,Hopper,,,2512 Seneca Trail,,Duluth,GA,30096,US
+1993,Philippe,Bruneau,,19026299307,513E University Avenue,,Charlottetown,,C1A 9S3,CA
+1994,James,Golmon,,,111 Plum Orchard Road,,Southington,CT,06489,US
+1995,Pamela,Strachman,,,Pamela Joy Strachman,12 Treble Cove Rd,North Billerica,MA,01862,US
+1996,Frederic,Hugot,,+33 6 44 11 22 56,4 allee Camille Claudel,,Saint Aubin du Cormier,,35140,FR
+1997,huston,sieburth,,,310 Biscuit City Rd,,Kingston,RI,02881,US
+1998,Felicite,Waterman,,,2501 Winding Way,,Palm Harbor,FL,34683,US
+1999,Peter,Pomplun,,,1309 Billings Dr,,Bismarck,ND,58504,US
+2000,Lori,Phillips,,,68 Overlook Dr,,Groton,MA,01450,US
+2001,Glen,Jensen,,,21255 Plaza Drive,,Sedro-Woolley,WA,98284,US
+2002,Nightwing,Whitehead,,,Nightwing Whitehead,1260 Matianuck Ave.,Windsor,CT,06095,US
+2003,MaryAnne,Glazar,,,"145 MONTE CRESTA AVE
+APT 205",,OAKLAND,CA,94611-4808,US
+2004,YBP,Book,,,YBP Library Services,"999 Maple Street
+729758",Contoocook,NH,03229,US
+2005,Catherine,Book,,,2423 W. Laurel Ln,,Phoenix,AZ,85029,US
+2006,Byron,Salazar,,,800 Peachtree St NE Apt 8227,,Atlanta,GA,30308,US
+2007,Miles,Shuman,,,155 Neff Rd.,,Centre Hall,PA,16828,US
+2008,Susan,Trulli,,,52 Middle St,,Lexington,MA,02421-7723,US
+2009,Douglas,Anderson,,,11080 Mount Zion Road,,Marcellus,MI,49067,US
+2010,Raymond,Maday,,4169952453,81 Leland Avenue,,Toronto,Ontario,M8Z 2Y1,CA
+2011,Lewis,Weinstein,,,4260 Lilac Lane,,Ellicott City,MD,21042,US
+2012,Chris,Sparks,,,POB 1088,,Stockbridge,MA,01262,US
+2013,Zachary,Sarver,,,156 Dedham St,,Newton,MA,02461,US
+2014,Amy,Rummel,,,3921 N 95th St,,Omaha,NE,68134-3824,US
+2015,R.S.,Toney,,,4718 Whitacre Dr,,Morrow,OH,45152,US
+2016,Barney N Kate,Evans,,,4126 Massachusetts Avenue,,La Mesa,CA,91941,US
+2017,Eric,Coleman,,,"3833 39th Street, Des Moines, IA, USA",,Des Moines,IA,50310,US
+2018,Ian,Payne,,,1917 Carey Pl,,Oklahoma City,OK,73106,US

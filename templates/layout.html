@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        {% block title %}
+            NESFA Sales Fulfillment
+        {% endblock %}
+    </title>
+    <link rel="stylesheet" type="text/css" href="{% static 'css/style.css' %}">
+    <script src="{% static 'js/main.js' %}" defer></script>
+</head>
+<body>
+    <nav>
+        <img src="/static/media/favicon.ico" alt="NESFA Shield" />&nbsp;
+        <a href="/">
+            <span role="img" aria-label="Home" title="Home">Home</span>
+        </a> | 
+        {% if user.is_authenticated %}
+            <form class="logout" action="{% url 'users:logout' %}" method="post">
+                {% csrf_token %}
+                <button class="logout-button" aria-label="User Logout" title="Logout">Logout</button>
+            </form>
+        {% else %}
+            <a href="{% url 'users:login' %}">
+                <span role="img" aria-label="Login" title="Login">Login</span>
+            </a>
+        {% endif %}
+    </nav>
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+</body>
+</html>
